@@ -596,6 +596,11 @@ section{padding:56px 0}
 .small{font-size:14px;color:var(--muted)}
 /* guides */
 .guides{display:grid;gap:22px;margin-top:30px}
+.guide-section{grid-column:1/-1;margin:36px 0 0;text-align:center}
+.guide-section:first-child{margin-top:0}
+.guide-section .kicker{margin:0 0 6px}
+.guide-section h3{font-size:clamp(24px,4.2vw,32px);margin:0;text-align:center;color:var(--green)}
+.guide-section .pine{margin:10px auto 0}
 @media (min-width:760px){.guides{grid-template-columns:1fr 1fr}}
 .guide{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .guide img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid var(--line)}
@@ -743,6 +748,11 @@ footer p{max-width:680px;margin:8px auto}
     <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
     <p class="lede">All fifteen guides are instant PDF downloads on Gumroad. Most have a free bot template you can copy. Works with Grok Bot, with a start page for free chatbots too.</p>
     <div class="guides">
+      <header class="guide-section">
+        <p class="kicker">For your shop</p>
+        <h3>Business</h3>
+        <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+      </header>
       <article class="guide">
         <a href="https://traciwithani.gumroad.com/l/wwztcx" target="_blank" rel="noopener"><img src="assets/cover-sellers-daily-helper.jpg" alt="Cover: The Seller's Daily Helper" width="960" height="720"></a>
         <div class="body">
@@ -753,30 +763,35 @@ footer p{max-width:680px;margin:8px auto}
         </div>
       </article>
       <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener"><img src="assets/cover-family-command-center.jpg" alt="Cover: The Family Command Center" width="960" height="720"></a>
-        <div class="body">
-          <span class="for">Guide 2 · For busy families</span>
-          <h3>The Family Command Center</h3>
-          <p>Meal plans, the school calendar, chores, and bills in one place, so it doesn't all live in one person's head.</p>
-          <div class="buy"><span class="amt">$14</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener">Buy on Gumroad</a></div>
-        </div>
-      </article>
-      <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener"><img src="assets/cover-adhd-daily-helper.jpg" alt="Cover: The ADHD Daily Helper" width="960" height="720"></a>
-        <div class="body">
-          <span class="for">Guide 3 · For ADHD brains</span>
-          <h3>The ADHD Daily Helper</h3>
-          <p>A shame-free way to plan your day: brain dump in, top 3 and one tiny next step out. Planning help, not medical advice.</p>
-          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener">Buy on Gumroad</a></div>
-        </div>
-      </article>
-      <article class="guide">
         <a href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener"><img src="assets/cover-makers-back-office.jpg" alt="Cover: The Maker's Back Office" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 4 · For makers</span>
           <h3>The Maker's Back Office</h3>
           <p>Wholesale, craft fairs, pricing, and bills: the business side of making, set up so your bot does the first draft.</p>
           <div class="buy"><span class="amt">$15</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+        </div>
+      </article>
+      <article class="guide">
+        <a href="https://traciwithani.gumroad.com/l/eykuba" target="_blank" rel="noopener"><img src="assets/cover-main-street-helper.jpg" alt="Cover: The Main Street Helper" width="960" height="720" loading="lazy"></a>
+        <div class="body">
+          <span class="for">Guide 11 · For small local shops</span>
+          <h3>The Main Street Helper</h3>
+          <p>You know your customers. A private helper drafts the daily checklists, inventory reminders, and local marketing you don’t have time for — including simple Reels and TikTok shot lists — so you can stay on the floor. You stay the expert and the boss. You send every message and every post.</p>
+          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/eykuba" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+        </div>
+      </article>
+      <header class="guide-section">
+        <p class="kicker">For your household</p>
+        <h3>Home &amp; Family</h3>
+        <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+      </header>
+      <article class="guide">
+        <a href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener"><img src="assets/cover-family-command-center.jpg" alt="Cover: The Family Command Center" width="960" height="720"></a>
+        <div class="body">
+          <span class="for">Guide 2 · For busy families</span>
+          <h3>The Family Command Center</h3>
+          <p>Meal plans, the school calendar, chores, and bills in one place, so it doesn't all live in one person's head.</p>
+          <div class="buy"><span class="amt">$14</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener">Buy on Gumroad</a></div>
         </div>
       </article>
       <article class="guide">
@@ -790,13 +805,13 @@ footer p{max-width:680px;margin:8px auto}
         </div>
       </article>
       <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/uydufw" target="_blank" rel="noopener"><img src="assets/cover-paying-off-debt.jpg" alt="Cover: Paying Off Debt" width="960" height="720"></a>
+        <a href="https://traciwithani.gumroad.com/l/dqasxh" target="_blank" rel="noopener"><img src="assets/cover-caregivers-paperwork-organizer.jpg" alt="Cover: The Caregiver's Paperwork Organizer" width="960" height="720"></a>
         <div class="body">
-          <span class="for">Guide 6 · For paying off debt</span>
-          <h3>Paying Off Debt</h3>
-          <p>A calm payoff plan: list your debts, compare snowball and avalanche, and get drafts you approve. Not financial advice.</p>
-          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/uydufw" target="_blank" rel="noopener">Buy on Gumroad</a></div>
-          <a class="tpl-link" href="https://x.ai/bot/DyBIDf8Tr5aSkW9TTLiGL" target="_blank" rel="noopener">Copy the free bot template</a>
+          <span class="for">Guide 9 · For adult kids helping a parent</span>
+          <h3>The Caregiver's Paperwork Organizer</h3>
+          <p>For grown kids, nieces, nephews, and friends helping a parent: one place for meds, appointments, bills, and insurance, plus AI help that summarizes the mail and preps doctor questions. Last 4 digits only. The parent stays in charge.</p>
+          <div class="buy"><span class="amt">$14</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/dqasxh" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+          <a class="tpl-link" href="https://x.ai/bot/hyBZka-5Id3VCRrw0sTMk" target="_blank" rel="noopener">Copy the free bot template</a>
         </div>
       </article>
       <article class="guide">
@@ -810,6 +825,16 @@ footer p{max-width:680px;margin:8px auto}
         </div>
       </article>
       <article class="guide">
+        <a href="https://traciwithani.gumroad.com/l/uydufw" target="_blank" rel="noopener"><img src="assets/cover-paying-off-debt.jpg" alt="Cover: Paying Off Debt" width="960" height="720"></a>
+        <div class="body">
+          <span class="for">Guide 6 · For paying off debt</span>
+          <h3>Paying Off Debt</h3>
+          <p>A calm payoff plan: list your debts, compare snowball and avalanche, and get drafts you approve. Not financial advice.</p>
+          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/uydufw" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+          <a class="tpl-link" href="https://x.ai/bot/DyBIDf8Tr5aSkW9TTLiGL" target="_blank" rel="noopener">Copy the free bot template</a>
+        </div>
+      </article>
+      <article class="guide">
         <a href="https://traciwithani.gumroad.com/l/byjvrm" target="_blank" rel="noopener"><img src="assets/cover-pet-and-house-sitters-helper.jpg" alt="Cover: The Pet & House Sitter's Helper" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 8 · For sitters and owners</span>
@@ -817,43 +842,6 @@ footer p{max-width:680px;margin:8px auto}
           <p>A daily “How is my pup doing?” update, a house calendar and checklist, and a calm care plan for senior or sick pets. The bot drafts; you send every update.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/byjvrm" target="_blank" rel="noopener">Buy on Gumroad</a></div>
           <a class="tpl-link" href="https://x.ai/bot/b3TrDPbB1X9sH81l7Uno7" target="_blank" rel="noopener">Copy the free bot template</a>
-        </div>
-      </article>
-      <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/dqasxh" target="_blank" rel="noopener"><img src="assets/cover-caregivers-paperwork-organizer.jpg" alt="Cover: The Caregiver's Paperwork Organizer" width="960" height="720"></a>
-        <div class="body">
-          <span class="for">Guide 9 · For adult kids helping a parent</span>
-          <h3>The Caregiver's Paperwork Organizer</h3>
-          <p>For grown kids, nieces, nephews, and friends helping a parent: one place for meds, appointments, bills, and insurance, plus AI help that summarizes the mail and preps doctor questions. Last 4 digits only. The parent stays in charge.</p>
-          <div class="buy"><span class="amt">$14</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/dqasxh" target="_blank" rel="noopener">Buy on Gumroad</a></div>
-          <a class="tpl-link" href="https://x.ai/bot/hyBZka-5Id3VCRrw0sTMk" target="_blank" rel="noopener">Copy the free bot template</a>
-        </div>
-      </article>
-      <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener"><img src="assets/cover-moderation-helper.jpg" alt="Cover: The Moderation Helper" width="960" height="720" loading="lazy"></a>
-        <div class="body">
-          <span class="for">Guide 10 · For drinking less, your way</span>
-          <h3>The Moderation Helper</h3>
-          <p>Your own private, judgment-free bot for drinking less: quick drink logging, your week at a glance, patterns without judgment, and limits you set yourself. Cutting back, taking a break, or stopping: your goal, your call. Not medical advice.</p>
-          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener">Get it on Gumroad</a></div>
-        </div>
-      </article>
-      <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/eykuba" target="_blank" rel="noopener"><img src="assets/cover-main-street-helper.jpg" alt="Cover: The Main Street Helper" width="960" height="720" loading="lazy"></a>
-        <div class="body">
-          <span class="for">Guide 11 · For small local shops</span>
-          <h3>The Main Street Helper</h3>
-          <p>You know your customers. A private helper drafts the daily checklists, inventory reminders, and local marketing you don’t have time for — including simple Reels and TikTok shot lists — so you can stay on the floor. You stay the expert and the boss. You send every message and every post.</p>
-          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/eykuba" target="_blank" rel="noopener">Get it on Gumroad</a></div>
-        </div>
-      </article>
-      <article class="guide">
-        <a href="https://traciwithani.gumroad.com/l/hwdven" target="_blank" rel="noopener"><img src="assets/cover-college-student-helper.jpg" alt="Cover: The College Student Helper" width="960" height="720" loading="lazy"></a>
-        <div class="body">
-          <span class="for">Guide 12 · For college students</span>
-          <h3>The College Student Helper</h3>
-          <p>Paste each syllabus once and get one master list, a Sunday plan, study help, and paper outlines. You still go to class, write the work, and hit send.</p>
-          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/hwdven" target="_blank" rel="noopener">Get it on Gumroad</a></div>
         </div>
       </article>
       <article class="guide">
@@ -875,6 +863,15 @@ footer p{max-width:680px;margin:8px auto}
         </div>
       </article>
       <article class="guide">
+        <a href="https://traciwithani.gumroad.com/l/hwdven" target="_blank" rel="noopener"><img src="assets/cover-college-student-helper.jpg" alt="Cover: The College Student Helper" width="960" height="720" loading="lazy"></a>
+        <div class="body">
+          <span class="for">Guide 12 · For college students</span>
+          <h3>The College Student Helper</h3>
+          <p>Paste each syllabus once and get one master list, a Sunday plan, study help, and paper outlines. You still go to class, write the work, and hit send.</p>
+          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/hwdven" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+        </div>
+      </article>
+      <article class="guide">
         <a href="https://traciwithani.gumroad.com/l/umcdxc" target="_blank" rel="noopener"><img src="assets/cover-scholarship-helper.jpg" alt="Cover: The Scholarship Helper" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 15 · For parents</span>
@@ -883,6 +880,30 @@ footer p{max-width:680px;margin:8px auto}
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/umcdxc" target="_blank" rel="noopener">Get it on Gumroad</a></div>
         </div>
       </article>
+      <header class="guide-section">
+        <p class="kicker">For you</p>
+        <h3>Personal</h3>
+        <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+      </header>
+      <article class="guide">
+        <a href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener"><img src="assets/cover-adhd-daily-helper.jpg" alt="Cover: The ADHD Daily Helper" width="960" height="720"></a>
+        <div class="body">
+          <span class="for">Guide 3 · For ADHD brains</span>
+          <h3>The ADHD Daily Helper</h3>
+          <p>A shame-free way to plan your day: brain dump in, top 3 and one tiny next step out. Planning help, not medical advice.</p>
+          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+        </div>
+      </article>
+      <article class="guide">
+        <a href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener"><img src="assets/cover-moderation-helper.jpg" alt="Cover: The Moderation Helper" width="960" height="720" loading="lazy"></a>
+        <div class="body">
+          <span class="for">Guide 10 · For drinking less, your way</span>
+          <h3>The Moderation Helper</h3>
+          <p>Your own private, judgment-free bot for drinking less: quick drink logging, your week at a glance, patterns without judgment, and limits you set yourself. Cutting back, taking a break, or stopping: your goal, your call. Not medical advice.</p>
+          <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+        </div>
+      </article>
+      <!-- Tongue-in-Cheek section reserved for the funny guides once they're listed. Art Business will go under Business; Hello, Helper under Personal. -->
     </div>
     <div class="bundles">
       <a class="bundle" href="https://traciwithani.gumroad.com/l/ofebvq" target="_blank" rel="noopener"><span><b>The Maker Bundle</b>Seller's Daily Helper + Maker's Back Office</span><span class="p">$25</span></a>
