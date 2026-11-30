@@ -601,6 +601,27 @@ section{padding:56px 0}
 .guide-section .kicker{margin:0 0 6px}
 .guide-section h3{font-size:clamp(24px,4.2vw,32px);margin:0;text-align:center;color:var(--green)}
 .guide-section .pine{margin:10px auto 0}
+.hook{max-width:680px;margin:22px auto 0;font-family:var(--serif);font-style:italic;font-weight:700;font-size:22px;line-height:1.35;color:var(--green);text-align:center}
+.hook span{display:block;margin-top:8px;font-family:var(--sans);font-style:normal;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-text)}
+.try{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.try summary{cursor:pointer;font-weight:800;color:var(--green);font-size:15px;list-style:none}
+.try summary::-webkit-details-marker{display:none}
+.try summary:after{content:"+";float:right;color:var(--orange-text)}
+.try[open] summary:after{content:"–"}
+.diy{display:grid;gap:10px;margin:12px 0 14px}
+@media (min-width:760px){.guide .diy{grid-template-columns:1fr 1fr}}
+.diy div{background:var(--sage);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.diy h4{font-family:var(--serif);font-size:18px;margin:0 0 6px;color:var(--green)}
+.diy p{margin:0;font-size:14px;line-height:1.45}
+.prompts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.prompts li{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px}
+.plabel{margin:0 0 6px;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-text)}
+pre.prompt{margin:0 0 8px;white-space:pre-wrap;word-break:break-word;font-family:var(--sans);font-size:13px;line-height:1.45;color:var(--ink);background:#fff;border-radius:8px;padding:10px}
+.copy-prompt{appearance:none;-webkit-appearance:none;border:2px solid var(--green);background:var(--green);color:var(--cream);font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.copy-prompt:hover{background:var(--green-mid);border-color:var(--green-mid)}
+.copy-prompt[data-copied="true"]{background:var(--green-mid)}
+.try-note{margin:12px 0 0;font-size:13px;color:var(--muted);line-height:1.4}
+
 @media (min-width:760px){.guides{grid-template-columns:1fr 1fr}}
 .guide{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .guide img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid var(--line)}
@@ -662,6 +683,7 @@ footer p{max-width:680px;margin:8px auto}
     <a class="brand" href="#top"><img src="assets/monogram-fgb.png" alt="" width="38" height="38">Field Guide to Bots</a>
     <nav aria-label="Sections">
       <a href="/start-here/">Start here</a>
+      <a href="/start/">Start in 60 seconds</a>
       <a href="#guides">Guides</a>
       <a href="/blog/">Blog</a>
       <a href="/templates/">Bot templates</a>
@@ -695,6 +717,7 @@ footer p{max-width:680px;margin:8px auto}
     <p class="promise">Plain-English guides to setting up an AI helper bot that handles the busywork. You stay in charge.</p>
     <p class="sub">Never set up a bot before? Start with the free guide. Already know what you want? Jump straight to the guides and templates.</p>
     <div class="ctas">
+      <a class="btn btn-green" href="/start/">Start in 60 seconds</a>
       <a class="btn btn-green" href="/start-here/">New to bots? Start here</a>
       <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Get the free starter guide</a>
       <a class="btn btn-ghost" href="#guides">See the 15 guides</a>
@@ -747,37 +770,158 @@ footer p{max-width:680px;margin:8px auto}
     <h2>Pick your field guide</h2>
     <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
     <p class="lede">All fifteen guides are instant PDF downloads on Gumroad. Most have a free bot template you can copy. Works with Grok Bot, with a start page for free chatbots too.</p>
+    <p class="hook">“It took me a while to get comfortable working with my bot. This guide is the shortcut I wish I’d had.” <span>Traci Anderson</span></p>
     <div class="guides">
       <header class="guide-section">
         <p class="kicker">For your shop</p>
         <h3>Business</h3>
         <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
       </header>
-      <article class="guide">
+      <article class="guide" id="guide-sellers-daily-helper">
         <a href="https://traciwithani.gumroad.com/l/wwztcx" target="_blank" rel="noopener"><img src="assets/cover-sellers-daily-helper.jpg" alt="Cover: The Seller's Daily Helper" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 1 · For shop owners</span>
           <h3>The Seller's Daily Helper</h3>
           <p>For Etsy and print-on-demand shops: listing kits, pins, social drafts, and shop stats, drafted for you to check.</p>
           <div class="buy"><span class="amt">$15</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/wwztcx" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+          <details class="try" id="try-sellers-daily-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $15</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Listing kit</p>
+              <pre class="prompt">Write an Etsy listing kit for this product.
+
+Product type: [poster / canvas / printable / digital download / POD product / other]
+Subject: [what it is]
+Style: [brief style]
+Buyer: [who it is for]
+Sizes or file details: [list]
+Price: [list, or “suggest a range and I will decide”]
+AI-assisted?: [yes / no / mixed — explain]
+Anything I must mention: [what is included, what is not]
+
+Give me: one title (140 characters or fewer, no all caps, no emoji); exactly 13 tags (each 20 characters or fewer); and a plain-language description. If I said the work is AI-assisted, include the current Etsy AI disclosure and never call it handmade. If you are not sure, ask me. Show me the draft and wait for my okay before anything goes live.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">This week&#x27;s social batch</p>
+              <pre class="prompt">Draft this week’s social batch for my shop.
+
+Channels: [Facebook / Instagram / X — only the ones I use]
+Number of posts: [for example, 4]
+What I can talk about this week: [new listing, process, deadline, seasonal note]
+Voice: plain, friendly, specific. No hype.
+
+For each post give me the caption, which channel it is for, and what image to use. No hashtag walls, no sales claims or reviews I did not give you, and no customer names. Wait for my approval. I will post everything myself.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Review my listing photos</p>
+              <pre class="prompt">Review the listing photos I am sharing.
+
+Tell me, in a short list:
+1. Which photo should be first, and why.
+2. Which photos are duplicates or near-duplicates I should remove.
+3. Which photos crop or cut off the art — flag these rather than “fixing” them with a tighter crop.
+4. What is missing (for example, a straight-on room shot or a full product shot).
+
+If this is wall art, keep it at true scale, centered, and never cropped at the edges. Show me your plan and wait for my okay before any live listing is changed.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-makers-back-office">
         <a href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener"><img src="assets/cover-makers-back-office.jpg" alt="Cover: The Maker's Back Office" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 4 · For makers</span>
           <h3>The Maker's Back Office</h3>
           <p>Wholesale, craft fairs, pricing, and bills: the business side of making, set up so your bot does the first draft.</p>
           <div class="buy"><span class="amt">$15</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+          <details class="try" id="try-makers-back-office">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $15</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my back-office helper</p>
+              <pre class="prompt">You&#x27;re the back-office helper for my small art and craft business. I make [products] and sell on [platforms, markets, wholesale]. Wholesale terms: [minimum, payment terms, lead time]. My voice in 3 words: [ ].
+
+Draft only: I send, post, upload, and pay everything myself. Never ask for passwords, card or bank numbers, EIN, or SSN. No tax or legal advice. Keep answers short.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Price check</p>
+              <pre class="prompt">Price check for [product]: materials $[x], printing $[x], packaging $[x], [x] minutes of my time at $[x]/hour, platform fees about [x]% plus $[x]. Show total cost, profit at my price $[x], a suggested retail price, and wholesale at about half retail. Flag if wholesale loses money. I&#x27;ll decide the price. No tax advice.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Wholesale intro email</p>
+              <pre class="prompt">Draft a short wholesale intro email for [shop / gallery / buyer]. I make [products]. My minimum is [x], payment terms are [x], and lead time is [x]. Plain and specific, in my voice. I&#x27;ll review and send it myself. No tax or legal advice, and don&#x27;t invent terms I didn&#x27;t give you.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-main-street-helper">
         <a href="https://traciwithani.gumroad.com/l/eykuba" target="_blank" rel="noopener"><img src="assets/cover-main-street-helper.jpg" alt="Cover: The Main Street Helper" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 11 · For small local shops</span>
           <h3>The Main Street Helper</h3>
           <p>You know your customers. A private helper drafts the daily checklists, inventory reminders, and local marketing you don’t have time for — including simple Reels and TikTok shot lists — so you can stay on the floor. You stay the expert and the boss. You send every message and every post.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/eykuba" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+          <details class="try" id="try-main-street-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my shop helper</p>
+              <pre class="prompt">You help me run my small local [shop / salon / cafe / service counter]: checklists, inventory reminders, sales notes, staff-schedule drafts, vendor emails, local marketing drafts, review replies, and bookkeeping prep. I am the expert and the boss. I send every email, text, and post.
+
+Never post, never email, never text staff, never place a supplier order, never log into an account, and never pay or file anything for me. Never ask for customer card data, employee Social Security numbers, bank-account numbers, or passwords. Keep answers short and practical.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Open and close checklist</p>
+              <pre class="prompt">Draft an open and close checklist for my [type of shop]. We&#x27;re usually open [hours]. We have [staff / just me]. Keep it practical, not a chain-store binder. Use only what I told you, and list anything you need to ask me under “Ask me.” I&#x27;ll edit it and use it myself.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Film it in 30 seconds</p>
+              <pre class="prompt">Give me 3 simple Reel or TikTok ideas I can film in 30 seconds at my [type of shop]. For each: the shot, a short caption, and what I need on hand. I post everything myself. Don&#x27;t invent offers, hours, or reviews, and don&#x27;t claim a sound or trend will get results.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
       <header class="guide-section">
@@ -785,16 +929,48 @@ footer p{max-width:680px;margin:8px auto}
         <h3>Home &amp; Family</h3>
         <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
       </header>
-      <article class="guide">
+      <article class="guide" id="guide-family-command-center">
         <a href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener"><img src="assets/cover-family-command-center.jpg" alt="Cover: The Family Command Center" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 2 · For busy families</span>
           <h3>The Family Command Center</h3>
           <p>Meal plans, the school calendar, chores, and bills in one place, so it doesn't all live in one person's head.</p>
           <div class="buy"><span class="amt">$14</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+          <details class="try" id="try-family-command-center">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $14</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my family helper</p>
+              <pre class="prompt">You&#x27;re my family&#x27;s home helper. Household: [first names and ages]. Food rules: [allergies, dislikes, time limits]. Store: [store]. Weekly food budget: [$].
+
+Keep answers short and easy to scan. Draft only: I send, buy, and book everything myself. Never ask for passwords, card numbers, or ID numbers.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Five dinners and one grocery list</p>
+              <pre class="prompt">Plan 5 dinners for this week, max [30] minutes each, around [$120] total, with one leftovers night. Then give me one grocery list grouped by store section, skipping what we have: [list].</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Sunday week-ahead brief</p>
+              <pre class="prompt">Give me a Sunday week-ahead brief for our family. Here&#x27;s this week&#x27;s calendar: [paste who, where, and times]. List leave-by times, anything due (forms, bills, practices), and meals if I included them. Keep it short enough to put on the fridge or text. Don&#x27;t add events I didn&#x27;t mention, and don&#x27;t book or message anyone.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-mom-and-dads-ai-helper">
         <a href="https://traciwithani.gumroad.com/l/tspvkp" target="_blank" rel="noopener"><img src="assets/cover-mom-and-dads-ai-helper.jpg" alt="Cover: Mom &amp; Dad's AI Helper" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 5 · For grown kids helping a parent</span>
@@ -802,9 +978,39 @@ footer p{max-width:680px;margin:8px auto}
           <p>A kind, slow setup for Mom or Dad: explain AI in plain words, set the safety rules first, then spend one hour on free iPhone tools together.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/tspvkp" target="_blank" rel="noopener">Buy on Gumroad</a></div>
           <a class="tpl-link" href="https://x.ai/bot/NwAw5mjdiRKKyYccL7oLs" target="_blank" rel="noopener">Copy the free bot template</a>
+          <details class="try" id="try-mom-and-dads-ai-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up a helper for Mom or Dad</p>
+              <pre class="prompt">You’re my helper for supporting my [Mom / Dad], who is [age]. They have agreed to my help. Keep answers short and kind. Draft only: I send and do everything myself. Never ask for their Social Security, Medicare, bank, or card numbers, or any passwords.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Does this text look like a scam?</p>
+              <pre class="prompt">[Mom / Dad] got this text. I removed names, numbers, and links: [paste]. Does it look like a scam? List the red flags in plain words and give me a kind way to explain it to them. Don’t tell me to click anything or call any number in it.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Plan a gentle first hour</p>
+              <pre class="prompt">Help me plan a one-hour, kind first session to try a helper with my [Mom / Dad]. They&#x27;ve agreed. Safety rules first, and no accounts that need their Social Security or card numbers. Give me a simple script, what to try, and what to skip if they get tired. I&#x27;ll do the talking.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-caregivers-paperwork-organizer">
         <a href="https://traciwithani.gumroad.com/l/dqasxh" target="_blank" rel="noopener"><img src="assets/cover-caregivers-paperwork-organizer.jpg" alt="Cover: The Caregiver's Paperwork Organizer" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 9 · For adult kids helping a parent</span>
@@ -812,9 +1018,39 @@ footer p{max-width:680px;margin:8px auto}
           <p>For grown kids, nieces, nephews, and friends helping a parent: one place for meds, appointments, bills, and insurance, plus AI help that summarizes the mail and preps doctor questions. Last 4 digits only. The parent stays in charge.</p>
           <div class="buy"><span class="amt">$14</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/dqasxh" target="_blank" rel="noopener">Buy on Gumroad</a></div>
           <a class="tpl-link" href="https://x.ai/bot/hyBZka-5Id3VCRrw0sTMk" target="_blank" rel="noopener">Copy the free bot template</a>
+          <details class="try" id="try-caregivers-paperwork-organizer">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $14</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up a paperwork helper</p>
+              <pre class="prompt">I help my parent with paperwork. They have agreed to this. Rules: never store full Social Security, Medicare, bank, card, or policy numbers; if I paste one, tell me to delete it and use the last 4 only. You summarize and draft; I decide. Never give medical, legal, financial, or tax advice; tell me who to ask instead. Keep answers short.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Sort this week&#x27;s letters</p>
+              <pre class="prompt">Here are this week’s letters for my parent, with personal details removed: [paste each, numbered]. For each: who it’s from, what it is (bill, statement, notice, ad, possible scam), what action is needed and by when, and who to call to confirm. Put anything with a deadline at the top.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Prep doctor questions</p>
+              <pre class="prompt">Help me prep questions for my [Mom / Dad]&#x27;s appointment with [doctor type] on [date]. Here&#x27;s what we want to cover: [notes]. Give me plain questions only. Not medical advice. I&#x27;ll take them to the visit.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-the-bills-helper">
         <a href="https://traciwithani.gumroad.com/l/tqfnu" target="_blank" rel="noopener"><img src="assets/cover-the-bills-helper.jpg" alt="Cover: The Bills Helper" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 7 · For staying on top of bills</span>
@@ -822,9 +1058,41 @@ footer p{max-width:680px;margin:8px auto}
           <p>Due dates, subscription checks, and reminders — the bot lists what's due, and you pay everything yourself.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/tqfnu" target="_blank" rel="noopener">Buy on Gumroad</a></div>
           <a class="tpl-link" href="https://x.ai/bot/cZDUOO2nCY86vU_a15naQ" target="_blank" rel="noopener">Copy the free bot template</a>
+          <details class="try" id="try-the-bills-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my bills helper</p>
+              <pre class="prompt">You’re my bills helper. My bills: [name, usual amount, due day, autopay yes or no]. My paydays: [days].
+
+Read-only: never tell me to click a link. Never ask for account numbers or passwords. I pay everything myself. Keep it short.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Bills table for the month</p>
+              <pre class="prompt">Make one table of my bills sorted by due day, with which paycheck covers each one. Flag any week where a lot is due at once, and total the month.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Mystery charges and subscriptions</p>
+              <pre class="prompt">Here are charges I don&#x27;t recognize, or subscriptions I might not use: [list, no account numbers]. Help me sort must-keep, review, and probably cancel. Don&#x27;t tell me to click links. I&#x27;ll cancel or pay myself.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-paying-off-debt">
         <a href="https://traciwithani.gumroad.com/l/uydufw" target="_blank" rel="noopener"><img src="assets/cover-paying-off-debt.jpg" alt="Cover: Paying Off Debt" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 6 · For paying off debt</span>
@@ -832,9 +1100,41 @@ footer p{max-width:680px;margin:8px auto}
           <p>A calm payoff plan: list your debts, compare snowball and avalanche, and get drafts you approve. Not financial advice.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/uydufw" target="_blank" rel="noopener">Buy on Gumroad</a></div>
           <a class="tpl-link" href="https://x.ai/bot/DyBIDf8Tr5aSkW9TTLiGL" target="_blank" rel="noopener">Copy the free bot template</a>
+          <details class="try" id="try-paying-off-debt">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my debt payoff helper</p>
+              <pre class="prompt">You’re my debt payoff helper. My debts: [nickname, balance, APR, minimum, due day]. I can put $[extra] extra toward debt each month.
+
+Draft only: I pay and contact lenders myself. Never ask for account numbers, passwords, or my Social Security number. Show your math. Not financial advice.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Snowball vs avalanche</p>
+              <pre class="prompt">Show my debts in one table, then compare snowball (smallest balance first) and avalanche (highest APR first): payoff order, months until debt-free, and estimated interest. Ask me which one I want. Not financial advice. I&#x27;ll make every payment myself.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Draft a calm lender message</p>
+              <pre class="prompt">Draft a short, calm message I can send to [lender] about [hardship / due date / payment]. Here&#x27;s the situation: [notes]. I&#x27;ll review and send it. Not financial advice, and don&#x27;t invent account numbers or promises.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-pet-and-house-sitters-helper">
         <a href="https://traciwithani.gumroad.com/l/byjvrm" target="_blank" rel="noopener"><img src="assets/cover-pet-and-house-sitters-helper.jpg" alt="Cover: The Pet & House Sitter's Helper" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 8 · For sitters and owners</span>
@@ -842,42 +1142,198 @@ footer p{max-width:680px;margin:8px auto}
           <p>A daily “How is my pup doing?” update, a house calendar and checklist, and a calm care plan for senior or sick pets. The bot drafts; you send every update.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/byjvrm" target="_blank" rel="noopener">Buy on Gumroad</a></div>
           <a class="tpl-link" href="https://x.ai/bot/b3TrDPbB1X9sH81l7Uno7" target="_blank" rel="noopener">Copy the free bot template</a>
+          <details class="try" id="try-pet-and-house-sitters-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up a sitting helper</p>
+              <pre class="prompt">You’re my pet and house sitting assistant. Stay: [pet name], [dates], owner [first name].
+
+Rules: I’ll never paste door codes, alarm codes, or passwords; if I do, tell me to delete them. Never message anyone yourself; you draft, I send. Never give veterinary advice; tell me to follow the owner’s vet plan and call the vet. Keep everything short and easy to scan on a phone.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Day-by-day stay calendar</p>
+              <pre class="prompt">Here is the owner’s intake form for a stay from [start] to [end]: [paste]. Make a day-by-day calendar and a short daily checklist in time order. Use only what the owner wrote. List anything missing under “Ask the owner.”</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Nightly owner update</p>
+              <pre class="prompt">Draft tonight’s “how’s my pup” update for the owner. Here’s what happened today: [notes]. Warm and factual. I&#x27;ll send it. No veterinary advice.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-kids-guide-to-bots">
         <a href="https://traciwithani.gumroad.com/l/jilkm" target="_blank" rel="noopener"><img src="assets/cover-kids-guide-to-bots.jpg" alt="Cover: A Kids' Guide to Bots" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 13 · For kids 8–12 and a grown-up</span>
           <h3>A Kids' Guide to Bots</h3>
           <p>A kind first book about bots for kids about 8 to 12, meant to be read with a grown-up: what a bot is, safe fun uses, the Check It habit, and a family helper the parent runs.</p>
           <div class="buy"><span class="amt">$9</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/jilkm" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+          <details class="try" id="try-kids-guide-to-bots">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $9</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Explain what a bot is, together</p>
+              <pre class="prompt">We&#x27;re a grown-up and a kid about [age] sitting together. Explain what a bot is in plain, kind words: it guesses words, it isn&#x27;t a person, and it can be wrong. Keep it short enough to read out loud. No sign-up steps for the kid, and no asking for personal information.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">The Check It habit</p>
+              <pre class="prompt">Give us a simple “Check It” habit for when a bot answers a fact. Three short steps a kid about [age] can remember, and one example. I&#x27;ll be right here the whole time.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">A fun, safe question</p>
+              <pre class="prompt">Help us invent a fun, safe question to ask a bot, like a story starter or a silly rhyme. No personal info, no account for the kid, and no homework answers that would be cheating. The grown-up is here and will paste it.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-car-care-helper">
         <a href="https://traciwithani.gumroad.com/l/didac" target="_blank" rel="noopener"><img src="assets/cover-car-care-helper.jpg" alt="Cover: The Car Care Helper" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 14 · For every driver</span>
           <h3>The Car Care Helper</h3>
           <p>A schedule from your owner's manual, mileage and date reminders, cautious dashboard-light help, and better questions at the shop. It does not invent intervals, prices, or diagnoses.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/didac" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+          <details class="try" id="try-car-care-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my car-care helper</p>
+              <pre class="prompt">You’re my Car Care Helper. Keep answers short and use simple tables. Help me organize car care from my owner’s manual, remind me, explain warning lights cautiously, and prep for the shop.
+
+Never invent maintenance intervals or prices. Never book a shop or pay. You are not a mechanic and this is not a diagnosis. If the car feels unsafe, I will pull over when I can do it safely and get help — I will not wait on a chat. If a manual page is missing or unclear, say so.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Build the schedule from my manual</p>
+              <pre class="prompt">Help me build a maintenance list for my [year, make, model] from this owner’s manual text: [paste the service schedule]. Don’t invent intervals. If a page is missing or unclear, say so. I’ll confirm everything in the manual.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Questions for the shop</p>
+              <pre class="prompt">I’m going to the shop for [issue / service]. Give me a short list of calm questions to ask, and what to get in writing. Don’t invent prices or a diagnosis. I’ll decide.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-college-student-helper">
         <a href="https://traciwithani.gumroad.com/l/hwdven" target="_blank" rel="noopener"><img src="assets/cover-college-student-helper.jpg" alt="Cover: The College Student Helper" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 12 · For college students</span>
           <h3>The College Student Helper</h3>
           <p>Paste each syllabus once and get one master list, a Sunday plan, study help, and paper outlines. You still go to class, write the work, and hit send.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/hwdven" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+          <details class="try" id="try-college-student-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my class helper</p>
+              <pre class="prompt">You&#x27;re my college class-and-study helper. Year: [ ]. Major, if I have one: [ ]. Work or practice blocks: [ ]. ADHD-friendly mode: [yes / no].
+
+Keep answers short. You help me organize and study; I go to class, write the work, and hit send. Never write or submit assignments for me. Never invent due dates. If a syllabus is unclear, say so. Remind me to check my professor&#x27;s AI policy.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Turn a syllabus into one list</p>
+              <pre class="prompt">Here&#x27;s a syllabus: [paste]. Make one master list of due dates, exams, and readings. If something is unclear, say so — don&#x27;t invent a date. I write and submit all the work.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Sunday plan</p>
+              <pre class="prompt">Make a Sunday plan for this week. Classes and work blocks: [list]. Due this week: [list]. Block study time around work, and list reminders I can set myself for anything due in 3 days or 1 day. I still do the work.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-scholarship-helper">
         <a href="https://traciwithani.gumroad.com/l/umcdxc" target="_blank" rel="noopener"><img src="assets/cover-scholarship-helper.jpg" alt="Cover: The Scholarship Helper" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 15 · For parents</span>
           <h3>The Scholarship Helper</h3>
           <p>College scholarships, grants, and trades funding: a kid profile, weekly finds that fit, and deadline reminders. You and your kid apply. Not financial-aid advice.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/umcdxc" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+          <details class="try" id="try-scholarship-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up a scholarship helper</p>
+              <pre class="prompt">You’re my Scholarship Helper for finding college scholarships, grants, and trades funding for my kid. Keep answers short and use simple tables. Draft only: I confirm official pages, and my kid and I apply and submit. Never apply or pay. Never ask for Social Security numbers, FSA IDs, passwords, dates of birth, or tax forms. If I paste one, tell me to delete it. Never invent award amounts, deadlines, or eligibility. Official FAFSA is free only at StudentAid.gov.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Finds that may fit</p>
+              <pre class="prompt">Here&#x27;s a short profile for my kid (first name only): [state, school, GPA if we share it, major or trade, activities]. Suggest 5–8 scholarships, grants, or trades-funding leads that may fit, with official links and what we still have to confirm. Don&#x27;t invent amounts or deadlines. We&#x27;ll check each official page before we apply.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Essay outline only</p>
+              <pre class="prompt">Help my kid outline a scholarship essay. Here is the prompt from the official application: [paste the prompt, no login or ID numbers]. Here are my kid’s real notes, in their words: [paste]. Make an outline only: a possible opening, 3–5 points, and 3 short questions that would make the draft more specific. Use only what they said. Do not write the essay. My kid writes the final version.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
       <header class="guide-section">
@@ -885,22 +1341,88 @@ footer p{max-width:680px;margin:8px auto}
         <h3>Personal</h3>
         <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
       </header>
-      <article class="guide">
+      <article class="guide" id="guide-adhd-daily-helper">
         <a href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener"><img src="assets/cover-adhd-daily-helper.jpg" alt="Cover: The ADHD Daily Helper" width="960" height="720"></a>
         <div class="body">
           <span class="for">Guide 3 · For ADHD brains</span>
           <h3>The ADHD Daily Helper</h3>
           <p>A shame-free way to plan your day: brain dump in, top 3 and one tiny next step out. Planning help, not medical advice.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener">Buy on Gumroad</a></div>
+          <details class="try" id="try-adhd-daily-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up my planning helper</p>
+              <pre class="prompt">You&#x27;re my daily planning helper. I have ADHD (or think I do). Keep things short, kind, and one step at a time, and never guilt-trip me. My best hours: [morning / afternoon / night]. Fixed things: [work, pickups].
+
+Draft only: I send, buy, and book everything myself. Never ask for passwords or card numbers. This is planning help, not medical advice.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Brain dump, then a top 3</p>
+              <pre class="prompt">Brain dump time. I&#x27;ll type everything on my mind. When I say “done,” sort it into NOW (max 3, most important first), LATER (with a suggested day), and LET IT GO (a few words why). Then give me the first tiny step for NOW item 1.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">One tiny next step</p>
+              <pre class="prompt">Give me a top 3 and one tiny next step for today. Here&#x27;s what&#x27;s on my plate: [paste]. Don&#x27;t add shame, and don&#x27;t build a bigger plan than I asked for. Planning help, not medical advice.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+          </details>
         </div>
       </article>
-      <article class="guide">
+      <article class="guide" id="guide-moderation-helper">
         <a href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener"><img src="assets/cover-moderation-helper.jpg" alt="Cover: The Moderation Helper" width="960" height="720" loading="lazy"></a>
         <div class="body">
           <span class="for">Guide 10 · For drinking less, your way</span>
           <h3>The Moderation Helper</h3>
           <p>Your own private, judgment-free bot for drinking less: quick drink logging, your week at a glance, patterns without judgment, and limits you set yourself. Cutting back, taking a break, or stopping: your goal, your call. Not medical advice.</p>
           <div class="buy"><span class="amt">$12</span><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener">Get it on Gumroad</a></div>
+          <details class="try" id="try-moderation-helper">
+            <summary>Try 3 free starter prompts</summary>
+            <div class="diy" aria-label="Free option compared with the guide">
+              <div>
+                <h4>Free option</h4>
+                <p>Open any bot and just start talking. Try these 3 prompts. Expect some trial and error before it really gets you.</p>
+              </div>
+              <div>
+                <h4>The guide · $12</h4>
+                <p>Skip the weeks of trial and error: tested prompts for your exact situation, a setup that teaches the bot what you need from day one, fixes when it goes off track.</p>
+              </div>
+            </div>
+            <ol class="prompts">
+            <li>
+              <p class="plabel">Set up a no-judgment drink tracker</p>
+              <pre class="prompt">These are standing rules for my drink-tracking helper.
+Never judge, label, or lecture me. My numbers are information, not a grade. Don&#x27;t assume I want to quit; my goal is mine to choose and change. Draft only: I decide what I drink. This is not medical advice. If I ever mention wanting to hurt myself or being in danger, remind me I can call or text 988, or 911 in an emergency.
+
+My optional goal, for now: [cut back / take a break / keep count only / other]. I can change this anytime.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">Log a drink</p>
+              <pre class="prompt">Log this: [2 glasses of wine at home, about 8 PM, feeling stressed]. Count it in standard drinks, add it to today and this week, and show me today&#x27;s total. Don&#x27;t comment unless I ask. If I leave out the time, mood, or place, that&#x27;s fine.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            <li>
+              <p class="plabel">My week at a glance</p>
+              <pre class="prompt">Show my week at a glance from these logs: [paste, including any zero days]. Give me drinks per day, drink-free days, and the week&#x27;s total in a simple table. No judgment and no lecture. If I set a limit of [x], just show how the week compares. Not medical advice.</pre>
+              <button type="button" class="copy-prompt">Copy</button>
+            </li>
+            </ol>
+            <p class="try-note">The bot is support, not a doctor. If you drink heavily or every day, talk to a doctor before cutting back a lot or stopping. In an emergency, call 911. If you’re in crisis, call or text 988.</p>
+          </details>
         </div>
       </article>
       <!-- Tongue-in-Cheek section reserved for the funny guides once they're listed. Art Business will go under Business; Hello, Helper under Personal. -->
@@ -1035,6 +1557,7 @@ footer p{max-width:680px;margin:8px auto}
       <a href="/blog/">Blog</a>
       <a href="/templates/">Templates</a>
       <a href="/tools/">Tools</a>
+      <a href="/start/">Start in 60 seconds</a>
       <a href="/free/">Free prompts</a>
 
       <a href="https://happyplaceinkandart.etsy.com" target="_blank" rel="noopener">Happy Place Ink art shop on Etsy</a>
@@ -1048,6 +1571,7 @@ footer p{max-width:680px;margin:8px auto}
 </footer>
 
 <script src="/assets/share.js" defer></script>
+<script src="/assets/copy-prompt.js" defer></script>
 <script data-goatcounter="https://fieldguidetobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
