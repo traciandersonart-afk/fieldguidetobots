@@ -1,0 +1,39 @@
+/* Free-app-first notes, comparison table, badges, FAQ, peek placeholder.
+   Existing page paths and #anchors are unchanged. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero-also,.pay-note{margin:16px auto 0;max-width:680px;text-align:center;font-size:17px;line-height:1.45}
+.hero .sub{max-width:680px}
+.hero-also a,.pay-note a,.compare-table a,.faq a{font-weight:800}
+.newhere{max-width:760px;margin:22px 20px 0;text-align:left;background:#fff;border:2px solid var(--line,#DCD3B8);border-radius:18px;padding:18px 20px 6px}
+@media (min-width:820px){.newhere{margin-left:auto;margin-right:auto}}
+.newhere h2,.inside-block h2{text-align:left;font-size:clamp(26px,4vw,34px);margin:0 0 10px}
+.newhere p{margin:0 0 12px}
+.free-path{margin:14px 0 0;font-size:17px}
+span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:12px;background:var(--sage,#EEF0E2);color:var(--green,#173E2B);font-weight:800;font-size:14px;letter-spacing:0;text-transform:none;line-height:1.35}
+.compare-scroll{overflow-x:auto;margin-top:18px;-webkit-overflow-scrolling:touch}
+.compare-table{width:100%;min-width:640px;border-collapse:collapse;background:#fff;border:2px solid var(--line,#DCD3B8);font-size:16px;line-height:1.45}
+.compare-table caption{caption-side:bottom;text-align:left;padding:10px 2px 0;color:var(--muted,#5A6A60);font-size:14px}
+.compare-table th,.compare-table td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line,#DCD3B8);hyphens:manual}
+.compare-table thead th{background:var(--green,#173E2B);color:var(--cream,#FEF7E5);font-size:16px}
+.compare-table tbody th{width:22%;color:var(--green,#173E2B);font-weight:800}
+.compare-table tr:last-child th,.compare-table tr:last-child td{border-bottom:0}
+.compare-wrap .btn{margin-top:18px}
+.inside{margin:8px 0 0;padding-left:1.2em;max-width:760px}
+.inside li{margin:0 0 8px}
+.inside-block .lede{text-align:left;margin-left:0}
+.peek-grid{display:grid;gap:12px}
+@media (min-width:700px){.peek-grid{grid-template-columns:repeat(3,1fr)}}
+.faq{max-width:760px;margin:22px auto 0;display:grid;gap:12px;text-align:left}
+.faq details{background:#fff;border:2px solid var(--line,#DCD3B8);border-radius:14px;padding:4px 18px}
+.faq summary{cursor:pointer;font-family:var(--serif,Georgia,serif);font-weight:900;color:var(--green,#173E2B);font-size:22px;padding:14px 8px 14px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--orange-text,#A9581B);font-family:var(--sans,sans-serif);font-weight:800}
+.faq details[open] summary:after{content:"\2013"}
+.faq details p{margin:0 0 16px}
+.soon-line{font-weight:800;color:var(--orange-text,#A9581B);margin:14px 0 0}
+/* Seller flag: chat-support-yes|no and template-live|soon. Hidden lines stay in the HTML so one class flips the wording. */
+.if-chat-no{display:none}
+.chat-support-no .if-chat-no{display:revert}
+.chat-support-no .if-chat-yes{display:none}
+.template-soon .if-template-live{display:none}
+.template-live .if-template-soon{display:none}

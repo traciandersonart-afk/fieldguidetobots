@@ -218,15 +218,17 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .compare-paid{border-color:var(--green,#173E2B);box-shadow:0 0 0 3px var(--cream,#FEF7E5),0 0 0 5px var(--orange,#D9893B)}
 .compare-paid .btn{margin-top:18px;align-self:stretch;max-width:none;width:100%;box-sizing:border-box}
 </style>
+<link rel="stylesheet" href="/css/beginner.css">
 </head>
-<body>
+<!-- Flags: chat-support-yes template-live. Do not rename this page URL. -->
+<body class="chat-support-yes template-live">
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/monogram-fgb.png" alt="" width="38" height="38">Field Guide to Bots</a>
     <nav aria-label="Site">
       <a href="/">Home</a>
       <a href="/#guides">Guides</a>
-      <a href="/templates/" aria-current="page">Templates</a>
+      <a href="/templates/" aria-current="page">One-click templates</a>
       <a href="/tools/">Tools</a>
       <a href="/free/">Free guide</a>
     </nav>
@@ -242,14 +244,16 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="crumbs"><a href="/">Home</a> · <a href="/templates/">Templates</a> · Maker&#x27;s Back Office</p>
+      <p class="crumbs"><a href="/">Home</a> · <a href="/templates/">One-click templates</a> · Maker&#x27;s Back Office</p>
       <p class="kicker">Makers</p>
       <h1>Maker&#x27;s Back Office</h1>
       <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
       <p class="promise">A back-office assistant for a small art or craft business: morning briefs, wholesale drafts, market prep, and pricing math. You send, apply, and publish everything yourself.</p>
+      <span class="chat-badge">Paste prompts into the free ChatGPT, Gemini, or Claude app. No paid plan needed.</span>
       <div class="actions">
-        <a class="btn btn-orange" href="https://x.ai/bot/YfwNVHxoD3hIPiygxglw3" target="_blank" rel="noopener">Copy this template</a><a class="btn btn-green" href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener">Get the guide · $15</a><a class="btn btn-ghost" href="/tools/etsy-title-tag-checker/">Check an Etsy title and tags</a>
+        <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener">Get the guide · $15</a><a class="btn btn-green" href="https://x.ai/bot/YfwNVHxoD3hIPiygxglw3" target="_blank" rel="noopener">One-click template (optional)</a><a class="btn btn-ghost" href="/tools/etsy-title-tag-checker/">Check an Etsy title and tags</a>
       </div>
+      <p class="free-path">Use it with the free ChatGPT, Gemini, or Claude app you already have. Copy a prompt and paste it in. No paid plan needed. The one-click template is optional and needs a paid Grok Bot plan.</p>
       
       
       <div class="share-bar" data-share></div>
@@ -272,43 +276,85 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
       </div>
     </div>
   </section>
-<section class="sageband" aria-label="Free vs the guide">
+<section class="sageband" aria-label="The guide and the optional template">
   <div class="wrap">
     <div class="compare-wrap" id="free-vs-guide">
-      <h2>Free vs the guide</h2>
-      <p class="lede">You can get a lot done with the free stuff. The guide is there when you want the full, tested setup.</p>
-      <div class="compare-grid">
-        <div class="compare-col">
-          <h3>Free</h3>
-          <ul>
-            <li>A free bot template you can copy (when one is posted for that guide)</li>
-            <li>Free starter prompts you can paste into any bot</li>
-            <li>Free tools on this site</li>
-            <li>The blog, with plain-English how-tos</li>
-          </ul>
-        </div>
-        <div class="compare-col compare-paid">
-          <h3>The paid guide · $15</h3>
-          <ul>
-            <li>Tested prompts for your exact situation</li>
-            <li>Step-by-step setup that teaches the bot from day one</li>
-            <li>What to do when it goes off track</li>
-            <li>A morning brief: orders or messages that need you, wholesale follow-ups, market deadlines, and bills this week</li>
-            <li>Shop ideas that might fit your work, plus short pitch emails (it contacts no one)</li>
-            <li>Craft fair lists in your range, with fees and deadlines, plus inventory and packing help</li>
-            <li>Pricing checks from materials, time, fees, and shipping, including a wholesale price</li>
-          </ul>
-          <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener">Get the guide · $15</a>
-        </div>
+      <h2 id="manual-heading">The template is the helper. The guide is the manual.</h2>
+      <p class="lede">Use it with the free ChatGPT, Gemini, or Claude app you already have. Copy a prompt from the guide and paste it in. No paid plan needed for that. The one-click template is an optional upgrade.</p>
+      <p class="small">On a phone, slide the table sideways to see both columns.</p>
+      <div class="compare-scroll">
+        <table class="compare-table">
+          <caption>The guide compared with the optional one-click template. Not every guide has every extra.</caption>
+          <thead>
+            <tr>
+              <th scope="col"> </th>
+              <th scope="col">The guide</th>
+              <th scope="col">Optional: free one-click template</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">What it is</th>
+              <td>A PDF you keep. Step-by-step setup. What to share and what to never share. Copy-and-paste prompts for the free ChatGPT, Gemini, or Claude app, or for Grok Bot. A 7-day plan where this guide has one.</td>
+              <td>One click in Grok Bot only. Optional. It needs a paid Grok Bot plan. A free Grok Bot account is not enough. <a href="https://x.ai/pricing">See current plans</a>. It can run a job on a schedule, or connect to a calendar or email you approve. It still waits for your OK. It will not copy into ChatGPT, Gemini, or Claude.</td>
+            </tr>
+            <tr>
+              <th scope="row">What you need</th>
+              <td>The free ChatGPT, Gemini, or Claude app for the paste-in prompts. No paid plan for that.</td>
+              <td>Grok Bot, on a paid plan, and only if this guide's template is posted. You can skip it.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
+      <p class="note">Not every guide has a 7-day plan. The free apps will not run a job on a schedule, and they may not remember you next time. Keep a short profile note and paste it in.</p>
+      <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/fjhyov" target="_blank" rel="noopener">Get the guide · $15</a>
+    </div>
+  </div>
+</section>
+<section class="inside-block" aria-labelledby="inside-heading">
+  <div class="wrap">
+    <h2 id="inside-heading">What's inside the guide</h2>
+    <p class="lede">Page count and chapters from the current PDF.</p>
+    <ul class="inside">
+      <li>18-page PDF you keep.</li>
+      <li>A 15-minute setup and a getting-started chat.</li>
+      <li>A morning shop brief.</li>
+      <li>Wholesale pitches and follow-ups. You send them.</li>
+      <li>Craft fair and market prep.</li>
+      <li>Pricing and profit checks.</li>
+      <li>Upload tracking.</li>
+      <li>Bills, receipts, and a folder for tax time.</li>
+      <li>What to share and what to never share.</li>
+      <li>A 7-day plan.</li>
+      <li>Copy-and-paste prompts for the free ChatGPT, Gemini, or Claude app, or for Grok Bot.</li>
+    </ul>
+  </div>
+</section>
+<!-- PEEK INSIDE
+     No sample page images are in the repo yet, so this section stays hidden.
+     Add up to 3 images, give each a real alt, and remove the hidden attribute.
+     Suggested files:
+     /assets/peek/makers-back-office-1.jpg
+     /assets/peek/makers-back-office-2.jpg
+     /assets/peek/makers-back-office-3.jpg
+-->
+<section class="peek" id="peek-inside" hidden aria-label="Peek inside">
+  <div class="wrap">
+    <h2>Peek inside</h2>
+    <p class="lede">A few pages from the guide.</p>
+    <div class="peek-grid">
+      <!-- <img src="/assets/peek/makers-back-office-1.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <!-- <img src="/assets/peek/makers-back-office-2.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <!-- <img src="/assets/peek/makers-back-office-3.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
     </div>
   </div>
 </section>
 
+
   <section style="padding-top:0">
     <div class="wrap">
       <h2>Sample prompts</h2>
-      <p class="lede" style="margin-bottom:8px">Copy one, change the parts in [brackets], and paste it into the template — or into any chatbot.</p>
+      <p class="lede" style="margin-bottom:8px">Copy one, change the parts in [brackets], and paste it into the free ChatGPT, Gemini, or Claude app. No paid plan needed. There is no one-click button for those apps.</p>
 <figure class="prompt">
           <div class="bar"><span>Wholesale pitch draft</span><button type="button" class="btn btn-ghost btn-small copy-btn" data-copy>Copy</button></div>
           <pre><code>Draft a wholesale pitch under 120 words for [shop name] in [city]. One specific detail about why they might be a fit: [what you noticed]. I make [what you make] and sell wholesale at [terms, for example net 30, $150 minimum]. Offer a line sheet or samples. Friendly and short. I will send it myself.
@@ -358,7 +404,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     <div class="links">
       <a href="/">Home</a>
       <a href="/#guides">Guides</a>
-      <a href="/templates/">Templates</a>
+      <a href="/templates/">One-click templates</a>
       <a href="/tools/">Tools</a>
       <a href="/free/">Free guide</a>
       <a href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Free guide on Gumroad</a>

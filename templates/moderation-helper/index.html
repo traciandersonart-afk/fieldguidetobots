@@ -218,15 +218,17 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .compare-paid{border-color:var(--green,#173E2B);box-shadow:0 0 0 3px var(--cream,#FEF7E5),0 0 0 5px var(--orange,#D9893B)}
 .compare-paid .btn{margin-top:18px;align-self:stretch;max-width:none;width:100%;box-sizing:border-box}
 </style>
+<link rel="stylesheet" href="/css/beginner.css">
 </head>
-<body>
+<!-- Flags: chat-support-yes template-soon. Do not rename this page URL. -->
+<body class="chat-support-yes template-soon">
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/monogram-fgb.png" alt="" width="38" height="38">Field Guide to Bots</a>
     <nav aria-label="Site">
       <a href="/">Home</a>
       <a href="/#guides">Guides</a>
-      <a href="/templates/" aria-current="page">Templates</a>
+      <a href="/templates/" aria-current="page">One-click templates</a>
       <a href="/tools/">Tools</a>
       <a href="/free/">Free guide</a>
     </nav>
@@ -242,14 +244,16 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="crumbs"><a href="/">Home</a> · <a href="/templates/">Templates</a> · Moderation Helper</p>
+      <p class="crumbs"><a href="/">Home</a> · <a href="/templates/">One-click templates</a> · Moderation Helper</p>
       <p class="kicker">Drinking less, your way</p>
       <h1>The Moderation Helper</h1>
       <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
       <p class="promise">Your own private, judgment-free bot for drinking less: quick drink logging, your week at a glance, patterns without judgment, and limits you set yourself. Cutting back, taking a break, or stopping: your goal, your call. Not medical advice.</p>
+      <span class="chat-badge">Paste prompts into the free ChatGPT, Gemini, or Claude app. No paid plan needed. Template coming soon.</span>
       <div class="actions">
         <a class="btn btn-green" href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener">Get the guide · $12</a>
       </div>
+      <p class="free-path">Use it with the free ChatGPT, Gemini, or Claude app you already have. Copy a prompt and paste it in. No paid plan needed. Template coming soon.</p>
       
       <p class="note warn">The bot is support, not a doctor. If you drink heavily or every day, talk to a doctor before cutting back a lot or stopping. In an emergency, call 911. If you&#x27;re in crisis, call or text 988. Not medical advice.</p>
       <div class="share-bar" data-share></div>
@@ -271,42 +275,86 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
       </div>
     </div>
   </section>
-<section class="sageband" aria-label="Free vs the guide">
+<section class="sageband" aria-label="The guide and the optional template">
   <div class="wrap">
     <div class="compare-wrap" id="free-vs-guide">
-      <h2>Free vs the guide</h2>
-      <p class="lede">You can get a lot done with the free stuff. The guide is there when you want the full, tested setup.</p>
-      <div class="compare-grid">
-        <div class="compare-col">
-          <h3>Free</h3>
-          <ul>
-            <li>A free bot template you can copy (when one is posted for that guide)</li>
-            <li>Free starter prompts you can paste into any bot</li>
-            <li>Free tools on this site</li>
-            <li>The blog, with plain-English how-tos</li>
-          </ul>
-        </div>
-        <div class="compare-col compare-paid">
-          <h3>The paid guide · $12</h3>
-          <ul>
-            <li>Tested prompts for your exact situation</li>
-            <li>Step-by-step setup that teaches the bot from day one</li>
-            <li>What to do when it goes off track</li>
-            <li>A private, judgment-free helper for drinking less: quick drink logging and your week at a glance.</li>
-            <li>Patterns without judgment, and limits you set yourself.</li>
-            <li>Cutting back, taking a break, or stopping: your goal, your call. Not medical advice.</li>
-          </ul>
-          <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener">Get the guide · $12</a>
-        </div>
+      <h2 id="manual-heading">The template is the helper. The guide is the manual.</h2>
+      <p class="lede">Use it with the free ChatGPT, Gemini, or Claude app you already have. Copy a prompt from the guide and paste it in. No paid plan needed for that. The one-click template is an optional upgrade.</p>
+      <p class="small">On a phone, slide the table sideways to see both columns.</p>
+      <div class="compare-scroll">
+        <table class="compare-table">
+          <caption>The guide compared with the optional one-click template. Not every guide has every extra.</caption>
+          <thead>
+            <tr>
+              <th scope="col"> </th>
+              <th scope="col">The guide</th>
+              <th scope="col">Optional: free one-click template</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">What it is</th>
+              <td>A PDF you keep. Step-by-step setup. What to share and what to never share. Copy-and-paste prompts for the free ChatGPT, Gemini, or Claude app, or for Grok Bot. A 7-day plan where this guide has one.</td>
+              <td>Template coming soon.</td>
+            </tr>
+            <tr>
+              <th scope="row">What you need</th>
+              <td>The free ChatGPT, Gemini, or Claude app for the paste-in prompts. No paid plan for that.</td>
+              <td>Grok Bot, on a paid plan, and only if this guide's template is posted. You can skip it.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
+      <p class="note">Not every guide has a 7-day plan. The free apps will not run a job on a schedule, and they may not remember you next time. Keep a short profile note and paste it in.</p>
+      <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/rwkkuq" target="_blank" rel="noopener">Get the guide · $12</a>
+    </div>
+  </div>
+</section>
+<section class="inside-block" aria-labelledby="inside-heading">
+  <div class="wrap">
+    <h2 id="inside-heading">What's inside the guide</h2>
+    <p class="lede">Page count and chapters from the current PDF.</p>
+    <ul class="inside">
+      <li>32-page PDF you keep. Not medical advice.</li>
+      <li>Safety first, and no judgment.</li>
+      <li>A 15-minute setup and a getting-started chat.</li>
+      <li>Quick drink logging and your week at a glance.</li>
+      <li>Limits you set yourself.</li>
+      <li>A 3 a.m. talk-it-through, and a plan for hard events.</li>
+      <li>Wins, and a no-shame plan for days that go over your limit.</li>
+      <li>Where to find real people and more support.</li>
+      <li>A 7-day plan.</li>
+      <li>Copy-and-paste prompts for the free ChatGPT, Gemini, or Claude app, or for Grok Bot.</li>
+      <li>Template coming soon.</li>
+      <li>In a crisis, call or text 988.</li>
+    </ul>
+  </div>
+</section>
+<!-- PEEK INSIDE
+     No sample page images are in the repo yet, so this section stays hidden.
+     Add up to 3 images, give each a real alt, and remove the hidden attribute.
+     Suggested files:
+     /assets/peek/moderation-helper-1.jpg
+     /assets/peek/moderation-helper-2.jpg
+     /assets/peek/moderation-helper-3.jpg
+-->
+<section class="peek" id="peek-inside" hidden aria-label="Peek inside">
+  <div class="wrap">
+    <h2>Peek inside</h2>
+    <p class="lede">A few pages from the guide.</p>
+    <div class="peek-grid">
+      <!-- <img src="/assets/peek/moderation-helper-1.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <!-- <img src="/assets/peek/moderation-helper-2.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <!-- <img src="/assets/peek/moderation-helper-3.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
     </div>
   </div>
 </section>
 
+
   <section style="padding-top:0">
     <div class="wrap">
       <h2>Sample prompts</h2>
-      <p class="lede" style="margin-bottom:8px">Copy one, change the parts in [brackets], and paste it into any chatbot.</p>
+      <p class="lede" style="margin-bottom:8px">Copy one, change the parts in [brackets], and paste it into the free ChatGPT, Gemini, or Claude app. No paid plan needed. There is no one-click button for those apps.</p>
 <figure class="prompt">
           <div class="bar"><span>Set up a no-judgment drink tracker</span><button type="button" class="btn btn-ghost btn-small copy-btn" data-copy>Copy</button></div>
           <pre><code>These are standing rules for my drink-tracking helper.
@@ -364,7 +412,7 @@ My optional goal, for now: [cut back / take a break / keep count only / other]. 
     <div class="links">
       <a href="/">Home</a>
       <a href="/#guides">Guides</a>
-      <a href="/templates/">Templates</a>
+      <a href="/templates/">One-click templates</a>
       <a href="/tools/">Tools</a>
       <a href="/free/">Free guide</a>
       <a href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Free guide on Gumroad</a>
