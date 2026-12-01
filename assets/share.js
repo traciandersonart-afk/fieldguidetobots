@@ -90,7 +90,7 @@
     if (!bar.querySelector(".share-label")) {
       var lab = document.createElement("p");
       lab.className = "share-label";
-      lab.textContent = "Share this page";
+      lab.textContent = bar.getAttribute("data-share-label") || "Share this page";
       bar.appendChild(lab);
     }
     var actions = document.createElement("div");
