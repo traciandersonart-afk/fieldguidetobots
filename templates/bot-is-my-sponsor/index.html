@@ -304,24 +304,26 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     </ul>
   </div>
 </section>
-<!-- PEEK INSIDE
-     No sample page images are in the repo yet, so this section stays hidden.
-     Add up to 3 images, give each a real alt, and remove the hidden attribute.
-     Suggested files:
-     /assets/peek/bot-is-my-sponsor-1.jpg
-     /assets/peek/bot-is-my-sponsor-2.jpg
-     /assets/peek/bot-is-my-sponsor-3.jpg
--->
-<section class="peek" id="peek-inside" hidden aria-label="Peek inside">
+<section class="peek" id="peek-inside" aria-label="Peek inside">
   <div class="wrap">
     <h2>Peek inside</h2>
     <p class="lede">A few pages from the guide.</p>
     <div class="peek-grid">
-      <!-- <img src="/assets/peek/bot-is-my-sponsor-1.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
-      <!-- <img src="/assets/peek/bot-is-my-sponsor-2.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
-      <!-- <img src="/assets/peek/bot-is-my-sponsor-3.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/bot-is-my-sponsor-1.jpg" alt="A page from Bot Is My Sponsor: the contents." width="900" height="1050" loading="lazy">
+      </button>
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/bot-is-my-sponsor-2.jpg" alt="A page from Bot Is My Sponsor: daily check-ins, a day counter, and milestones." width="900" height="1050" loading="lazy">
+      </button>
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/bot-is-my-sponsor-3.jpg" alt="A page from Bot Is My Sponsor: scripts for saying no." width="900" height="1050" loading="lazy">
+      </button>
     </div>
   </div>
+  <dialog class="peek-dialog">
+    <button type="button" class="peek-close">Close</button>
+    <img alt="" width="900" height="1050">
+  </dialog>
 </section>
 
 
@@ -400,6 +402,7 @@ Keep it short, warm, plain, and honest. One question at a time.
     <p>© 2026 Happy Place Ink · fieldguidetobots.com</p>
   </div>
 </footer>
+<script src="/assets/peek.js" defer></script>
 <script src="/assets/share.js" defer></script>
 
 <script>

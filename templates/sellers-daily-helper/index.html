@@ -310,24 +310,26 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     </ul>
   </div>
 </section>
-<!-- PEEK INSIDE
-     No sample page images are in the repo yet, so this section stays hidden.
-     Add up to 3 images, give each a real alt, and remove the hidden attribute.
-     Suggested files:
-     /assets/peek/sellers-daily-helper-1.jpg
-     /assets/peek/sellers-daily-helper-2.jpg
-     /assets/peek/sellers-daily-helper-3.jpg
--->
-<section class="peek" id="peek-inside" hidden aria-label="Peek inside">
+<section class="peek" id="peek-inside" aria-label="Peek inside">
   <div class="wrap">
     <h2>Peek inside</h2>
     <p class="lede">A few pages from the guide.</p>
     <div class="peek-grid">
-      <!-- <img src="/assets/peek/sellers-daily-helper-1.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
-      <!-- <img src="/assets/peek/sellers-daily-helper-2.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
-      <!-- <img src="/assets/peek/sellers-daily-helper-3.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/sellers-daily-helper-1.jpg" alt="A page from The Seller's Daily Helper: the contents." width="900" height="1050" loading="lazy">
+      </button>
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/sellers-daily-helper-2.jpg" alt="A page from The Seller's Daily Helper: listing kits for titles, tags, and descriptions, with a sample prompt." width="900" height="1050" loading="lazy">
+      </button>
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/sellers-daily-helper-3.jpg" alt="A page from The Seller's Daily Helper: the KDP cover checklist." width="900" height="1050" loading="lazy">
+      </button>
     </div>
   </div>
+  <dialog class="peek-dialog">
+    <button type="button" class="peek-close">Close</button>
+    <img alt="" width="900" height="1050">
+  </dialog>
 </section>
 
 
@@ -390,6 +392,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     <p>© 2026 Happy Place Ink · fieldguidetobots.com</p>
   </div>
 </footer>
+<script src="/assets/peek.js" defer></script>
 <script src="/assets/share.js" defer></script>
 
 <script>

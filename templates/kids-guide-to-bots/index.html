@@ -299,24 +299,26 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     </ul>
   </div>
 </section>
-<!-- PEEK INSIDE
-     No sample page images are in the repo yet, so this section stays hidden.
-     Add up to 3 images, give each a real alt, and remove the hidden attribute.
-     Suggested files:
-     /assets/peek/kids-guide-to-bots-1.jpg
-     /assets/peek/kids-guide-to-bots-2.jpg
-     /assets/peek/kids-guide-to-bots-3.jpg
--->
-<section class="peek" id="peek-inside" hidden aria-label="Peek inside">
+<section class="peek" id="peek-inside" aria-label="Peek inside">
   <div class="wrap">
     <h2>Peek inside</h2>
     <p class="lede">A few pages from the guide.</p>
     <div class="peek-grid">
-      <!-- <img src="/assets/peek/kids-guide-to-bots-1.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
-      <!-- <img src="/assets/peek/kids-guide-to-bots-2.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
-      <!-- <img src="/assets/peek/kids-guide-to-bots-3.jpg" alt="Page from this guide: describe what is on the page" width="600" height="800"> -->
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/kids-guide-to-bots-1.jpg" alt="A page from A Kids' Guide to Bots: the contents." width="900" height="1050" loading="lazy">
+      </button>
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/kids-guide-to-bots-2.jpg" alt="A page from A Kids' Guide to Bots: how to ask a good question." width="900" height="1050" loading="lazy">
+      </button>
+      <button type="button" class="peek-open">
+        <img src="/assets/peek/kids-guide-to-bots-3.jpg" alt="A page from A Kids' Guide to Bots: Prompt Bingo, a printable activity." width="900" height="1050" loading="lazy">
+      </button>
     </div>
   </div>
+  <dialog class="peek-dialog">
+    <button type="button" class="peek-close">Close</button>
+    <img alt="" width="900" height="1050">
+  </dialog>
 </section>
 
 
@@ -389,6 +391,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     <p>© 2026 Happy Place Ink · fieldguidetobots.com</p>
   </div>
 </footer>
+<script src="/assets/peek.js" defer></script>
 <script src="/assets/share.js" defer></script>
 
 <script>
