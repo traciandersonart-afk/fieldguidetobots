@@ -72,3 +72,8 @@ span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:
 @media (min-width:821px){
   .guide-cats,#guides-grid,.guide-catalog,.guide-section{scroll-margin-top:80px}
 }
+
+
+/* Guide-page buy reason (approved Dec 5 pitch) */
+.buy-reason{max-width:680px;margin:16px auto 0;font-size:17px;line-height:1.45;color:var(--ink,#1F2B25);text-align:center}
+.hero .buy-reason{max-width:680px}

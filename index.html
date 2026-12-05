@@ -1101,9 +1101,9 @@ section{padding:56px 0}
 .hero-art{display:block;line-height:0;background:#E8F0D6}
 .hero-art img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:center bottom}
 .hero-copy{padding:24px 20px 0}
-.hero h1{font-size:clamp(34px,8.6vw,68px);margin-top:8px}
+.hero .kicker{margin:0 0 6px}.hero h1{font-size:clamp(26px,5.2vw,44px);margin-top:4px;line-height:1.15;max-width:18em;margin-left:auto;margin-right:auto}
 .hero .promise{font-family:var(--serif);font-style:italic;font-weight:900;color:var(--orange-text);font-size:clamp(21px,4.6vw,28px);margin:10px auto 0;max-width:680px;line-height:1.25}
-.hero .sub{color:var(--muted);max-width:560px;margin:14px auto 0}
+.hero .sub{color:var(--ink);max-width:680px;margin:14px auto 0;font-size:18px;line-height:1.5}
 .hero .pine{margin-top:0}
 .ctas{display:flex;flex-direction:column;flex-wrap:wrap;gap:12px;max-width:360px;margin:24px auto 0;align-items:center;justify-content:center}
 @media (min-width:700px){
@@ -1112,7 +1112,7 @@ section{padding:56px 0}
   .hero-art{position:absolute;inset:0;z-index:0}
   .hero-art img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 42%}
   .hero .btn{white-space:nowrap}
-  .hero-copy{position:relative;z-index:1;max-width:900px;width:calc(100% - 40px);box-sizing:border-box;margin:52px auto 220px;padding:32px 40px 36px;background:rgba(254,247,229,.95);border:4px solid var(--green);border-radius:18px;box-shadow:0 0 0 3px var(--cream),0 0 0 6px var(--orange),0 16px 32px rgba(31,43,37,.16)}
+  .hero-copy{position:relative;z-index:1;max-width:920px;width:calc(100% - 40px);box-sizing:border-box;margin:40px auto 160px;padding:28px 36px 32px;background:rgba(254,247,229,.95);border:4px solid var(--green);border-radius:18px;box-shadow:0 0 0 3px var(--cream),0 0 0 6px var(--orange),0 16px 32px rgba(31,43,37,.16)}
 }
 /* landscape strip above the footer */
 .scene-break{display:block;line-height:0;background:#E8F0D6}
@@ -1246,6 +1246,22 @@ footer p{max-width:680px;margin:8px auto}
 .compare-col li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--sage,#EAF2D8);color:var(--green,#173E2B);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .compare-paid{border-color:var(--green,#173E2B);box-shadow:0 0 0 3px var(--cream,#FEF7E5),0 0 0 5px var(--orange,#D9893B)}
 .compare-paid .btn{margin-top:18px;align-self:stretch;max-width:none;width:100%;box-sizing:border-box}
+
+/* Approved Dec 5 pitch sections */
+.why-not,.what-you-get,.about-blurb{padding:48px 0}
+.why-not{background:#fff;border-bottom:2px solid var(--line)}
+.why-not-copy,.about-blurb-copy{max-width:680px;margin:18px auto 0;font-size:18px;line-height:1.55}
+.why-not-copy p,.about-blurb-copy p{margin:0 0 14px}
+.why-not-copy p:last-child,.about-blurb-copy p:last-child{margin-bottom:0}
+.get-strip{display:grid;gap:16px;margin:22px auto 0;max-width:960px}
+@media (min-width:800px){.get-strip{grid-template-columns:1fr 1fr 1fr;align-items:stretch}}
+.get-card{background:#fff;border:2px solid var(--green);border-radius:18px;padding:22px 20px 24px;text-align:left}
+.get-card h3{font-size:22px;margin:0 0 10px;text-align:left;line-height:1.2}
+.get-card p{margin:0;color:var(--ink);font-size:17px;line-height:1.45}
+.about-blurb{background:var(--sage);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.about-blurb .hook{margin-top:22px}
+.about-blurb .more{text-align:center;margin:16px auto 0;font-weight:800}
+.hero .hero-also{margin-top:14px}
 </style>
 <link rel="stylesheet" href="/assets/share.css">
 
@@ -1280,13 +1296,65 @@ footer p{max-width:680px;margin:8px auto}
   </div>
   <div class="hero-copy wrap">
     <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
-    <h1>Field Guide to Bots</h1>
-    <p class="promise">Plain-English guides for an AI helper that handles the busywork. You stay in charge.</p>
-    <p class="sub">Use it with the free ChatGPT, Gemini, or Claude app you already have. Copy a prompt and paste it in. No paid plan needed for that.</p>
+    <p class="kicker">Field Guide to Bots</p>
+    <h1>You could spend an hour teaching ChatGPT your life. Or start with the words that already work.</h1>
+    <p class="sub">Plain-English guides for real weeks: ADHD mornings, family calendars, bills, hard conversations, helping Mom or Dad. They work with the free ChatGPT, Gemini, or Claude app you already have. The helper drafts. You stay in charge.</p>
     <div class="ctas">
-      <a class="btn btn-orange" href="/start-here/">Start here</a>
-      <a class="btn btn-ghost" href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Get the free starter guide</a>
+      <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Get the free starter guide</a>
+      <a class="btn btn-ghost" href="#guides">See the guides</a>
     </div>
+    <p class="hero-also">New here? <a href="/start-here/">Read Start here</a>.</p>
+  </div>
+</section>
+
+
+<section id="why-not-chatgpt" class="why-not">
+  <div class="wrap">
+    <h2>Why not just ask ChatGPT myself?</h2>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+    <div class="why-not-copy">
+      <p>You can.</p>
+      <p>A blank chat will usually give you a passable first answer. What it won’t give you is the version that already knows not to lecture an ADHD brain, not to pay a bill, not to send the text, and not to ask for a password.</p>
+      <p>That’s an hour of poking, on a day when you already have too many tabs open. Then the next chat forgets who you are, and you start over.</p>
+      <p>A Field Guide is that work, already done, for one real situation. Dinner. Bills. A message you shouldn’t send hot. An ADHD morning. Helping Mom or Dad. You copy, paste, and get the useful version first — with the safety rules baked in, so the helper waits for your OK.</p>
+      <p>The guides are $7 to $15. That’s less than an hour of fiddling, and you keep the PDF.</p>
+    </div>
+  </div>
+</section>
+
+<section id="what-you-get" class="what-you-get">
+  <div class="wrap">
+    <p class="kicker">What you get</p>
+    <h2>A guide is more than a prompt list</h2>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+    <div class="get-strip">
+      <div class="get-card">
+        <h3>Wording that’s already been through the messy drafts</h3>
+        <p>Copy, paste, done. Each guide is written for one real situation and checked so the first answer is one you can actually use — not a generic first try you have to rewrite.</p>
+      </div>
+      <div class="get-card">
+        <h3>Guardrails, so you stay in charge</h3>
+        <p>The helper drafts only. It waits for your OK before anything is sent, posted, bought, booked, or paid. It shouldn’t ask for passwords, and if it isn’t sure, it should ask you instead of guessing.</p>
+      </div>
+      <div class="get-card">
+        <h3>A plain-English manual, plus a helper pack</h3>
+        <p>About 15 minutes to set up, what to share and what to never share, a 7-day plan where the guide has one, and a ready-made helper pack you can paste into the free ChatGPT, Gemini, or Claude app you already have. Some guides also have an optional one-click template. That one runs in Grok Bot and needs a paid plan. You can skip it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why-i-made-this" class="about-blurb">
+  <div class="wrap">
+    <p class="kicker">Why I made this</p>
+    <h2>A real person, not a prompt mill</h2>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+    <div class="about-blurb-copy">
+      <p>Hi, I’m Traci. I’m an ADHD artist. I taught myself digital collage over about 15 years, and I’ve run my Etsy shop, Happy Place Ink, for 13 years — about 9,000 sales. Organization was my biggest issue. Now a small team of AI helpers, and a boss bot I named Boss Babe, keep the business side on track so I can make art.</p>
+      <p>I wrote these guides in plain English because I needed them myself. This isn’t a prompt mill. It’s the shortcut I wish I’d had.</p>
+    </div>
+    <p class="hook">“It took me a while to get comfortable working with my bot. This guide is the shortcut I wish I’d had.” <span>Traci Anderson</span></p>
+    <p class="more"><a href="/about/">Read the full story</a></p>
   </div>
 </section>
 
