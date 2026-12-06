@@ -498,6 +498,15 @@ footer p{max-width:680px;margin:8px auto}
 .about-blurb{background:var(--sage);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
 .about-blurb .hook{margin-top:22px}
 .about-blurb .more{text-align:center;margin:16px auto 0;font-weight:800}
+
+.about-blurb-inner{display:grid;gap:22px;align-items:center;max-width:780px;margin:22px auto 0}
+.about-photo{width:180px;height:180px;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 3px var(--green,#173E2B);justify-self:center;background:#fff}
+@media (min-width:700px){
+  .about-blurb-inner{grid-template-columns:200px 1fr;gap:28px;text-align:left}
+  .about-photo{width:200px;height:200px}
+  .about-blurb-inner .about-blurb-copy{margin:0;max-width:none;text-align:left}
+}
+
 .hero .hero-also{margin-top:14px}
 </style>
 <link rel="stylesheet" href="/assets/share.css">
@@ -549,9 +558,15 @@ footer p{max-width:680px;margin:8px auto}
     <p class="kicker">Hi, I'm Traci</p>
     <h2>A real person, not a prompt mill</h2>
     <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
-    <div class="about-blurb-copy">
-      <p>I'm an ADHD artist. I've run my Etsy shop, Happy Place Ink, for 13 years, 9,000+ Etsy sales, and organization was always my biggest issue. Now a small team of AI helpers, and a boss bot I named Boss Babe, keeps the business side on track so I can make art.</p>
-      <p>I wrote these guides in plain English because I needed them myself. They're the shortcut I wish I'd had.</p>
+    <div class="about-blurb-inner">
+      <picture>
+        <source type="image/webp" srcset="assets/traci-anderson.webp">
+        <img class="about-photo" src="assets/traci-anderson.jpg" alt="Traci Anderson, artist behind Happy Place Ink and Field Guide to Bots" width="600" height="600">
+      </picture>
+      <div class="about-blurb-copy">
+        <p>I'm an ADHD artist. I've run my Etsy shop, Happy Place Ink, for 13 years, 9,000+ Etsy sales, and organization was always my biggest issue. Now a small team of AI helpers, and a boss bot I named Boss Babe, keeps the business side on track so I can make art.</p>
+        <p>I wrote these guides in plain English because I needed them myself. They're the shortcut I wish I'd had.</p>
+      </div>
     </div>
     <p class="more"><a href="/about/">Read the full story</a></p>
   </div>
@@ -682,6 +697,27 @@ footer p{max-width:680px;margin:8px auto}
         <ul><li>Morning brief</li><li>Meal plan + grocery list</li><li>Brain dump sorter</li><li>Bills &amp; renewals check</li><li>Sunday week-ahead reset</li></ul>
         <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Get the free starter guide</a>
         <p class="small" style="text-align:center;margin:8px 0 0">Enter your email to download.</p>
+      </div>
+    </div>
+
+    <div class="freecard freecard-cover" style="margin-top:28px">
+      <img class="free-cover" src="assets/cover-ai-prompts-for-etsy-sellers.jpg" alt="Cover: The Etsy Seller's AI Starter, five free copy-paste prompts for your shop" width="960" height="720" loading="lazy">
+      <div>
+        <span class="tag">Free helper</span>
+        <h2>The Etsy Seller's AI Starter</h2>
+        <p class="price">Free printable · one page · no email</p>
+        <p style="margin:0">Five copy-paste prompts for listings, customer replies, a Monday shop check, and captions, for the free ChatGPT, Gemini, or Claude app. You edit and post everything yourself.</p>
+      </div>
+      <div>
+        <ul>
+          <li>Setup prompt for your shop helper</li>
+          <li>A listing draft with titles and tags</li>
+          <li>A kind customer reply</li>
+          <li>A Monday shop check</li>
+          <li>Pin and post captions</li>
+        </ul>
+        <a class="btn btn-orange" href="/blog/ai-prompts-for-etsy-sellers/">Free: Etsy Seller's AI Starter</a>
+        <p class="small" style="text-align:center;margin:8px 0 0">Or <a href="/printables/#etsy-sellers-ai-starter">download the one-page PDF</a>.</p>
       </div>
     </div>
 
