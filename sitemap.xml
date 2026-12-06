@@ -576,4 +576,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://fieldguidetobots.com/guides/</loc>
+  </url>
 </urlset>
