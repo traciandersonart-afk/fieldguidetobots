@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WKC1BT4HDM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-WKC1BT4HDM');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Ranger: Free Etsy Listing Title Helper · Field Guide to Bots</title>
+<meta name="description" content="Ask Ranger, the free Etsy listing title helper: fill in a few details about your item and get a ready-to-copy prompt that asks the free ChatGPT, Gemini or Claude for 10 Etsy titles and 13 tags. Runs in your browser, nothing sent or saved.">
+<meta name="author" content="Traci Anderson">
+<meta name="theme-color" content="#173E2B">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://fieldguidetobots.com/tools/etsy-listing-title-helper/">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Field Guide to Bots">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://fieldguidetobots.com/tools/etsy-listing-title-helper/">
+<meta property="og:title" content="Ask Ranger: Free Etsy Listing Title Helper · Field Guide to Bots">
+<meta property="og:description" content="Ask Ranger, the free Etsy listing title helper: fill in a few details about your item and get a ready-to-copy prompt that asks the free ChatGPT, Gemini or Claude for 10 Etsy titles and 13 tags. Runs in your browser, nothing sent or saved.">
+<meta property="og:image" content="https://fieldguidetobots.com/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Field Guide to Bots: independent, plain-English guides to AI helper bots">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ask Ranger: Free Etsy Listing Title Helper · Field Guide to Bots">
+<meta name="twitter:description" content="Ask Ranger, the free Etsy listing title helper: fill in a few details about your item and get a ready-to-copy prompt that asks the free ChatGPT, Gemini or Claude for 10 Etsy titles and 13 tags. Runs in your browser, nothing sent or saved.">
+<meta name="twitter:image" content="https://fieldguidetobots.com/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="Field Guide to Bots: independent, plain-English guides to AI helper bots">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Ask Ranger: Free Etsy Listing Title Helper",
+  "url": "https://fieldguidetobots.com/tools/etsy-listing-title-helper/",
+  "description": "Ask Ranger, the free Etsy listing title helper: fill in a few details about your item and get a ready-to-copy prompt that asks the free ChatGPT, Gemini or Claude for 10 Etsy titles and 13 tags. Runs in your browser, nothing sent or saved.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en-US",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Field Guide to Bots",
+    "url": "https://fieldguidetobots.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Happy Place Ink",
+    "url": "https://fieldguidetobots.com/"
+  }
+}
+</script>
+<style>
+@font-face{font-family:"Fraunces FGB";src:url(/assets/fonts/Fraunces-Display.ttf) format("truetype");font-weight:900;font-display:swap}
+@font-face{font-family:"Fraunces FGB";src:url(/assets/fonts/Fraunces-DisplayItalic.ttf) format("truetype");font-weight:900;font-style:italic;font-display:swap}
+@font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-Semibold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
+:root{--green:#173E2B;--green-mid:#2E5A43;--orange:#D2762A;--orange-text:#A9581B;--cream:#FEF7E5;--ink:#1F2B25;--muted:#5A6A60;--sage:#EAF2D8;--line:#E2DCC6;--serif:"Fraunces FGB",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:900;color:var(--green);line-height:1.1;margin:0}
+h2{font-size:clamp(28px,5.6vw,40px)}
+.kicker{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--orange-text);margin:0 0 8px}
+.lede{color:var(--muted);max-width:640px;margin:12px 0 0}
+.center .kicker,.center h1,.center h2,.center .lede,.center .pine{text-align:center;margin-left:auto;margin-right:auto}
+section{padding:48px 0}
+.pine{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto 0}
+.pine:before,.pine:after{content:"";height:3px;width:56px;background:var(--orange);border-radius:2px}
+.pine svg{width:18px;height:22px;fill:var(--green)}
+.top{background:var(--green);color:var(--cream);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px;flex-wrap:wrap;padding:8px 20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--serif);font-weight:900;font-size:18px;white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:50%;background:var(--cream)}
+.top nav{display:flex;flex-wrap:wrap;gap:10px 16px}
+.top nav a{color:var(--cream);text-decoration:none;font-weight:800;font-size:15px}
+.top nav a:hover,.top nav a:focus-visible{color:#F3B27A;outline:none}
+.top nav a[aria-current="page"]{color:#F3B27A}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:16px 0 8px}
+.socials a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:2px solid rgba(254,247,229,.4);color:var(--cream);text-decoration:none}
+.socials a:hover,.socials a:focus-visible{background:var(--green-mid);border-color:var(--cream);color:var(--cream);outline:none}
+.socials svg{width:20px;height:20px;fill:currentColor;display:block}
+.top .socials{margin:0;gap:6px;flex:none}
+.top .socials a{width:34px;height:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:3px solid var(--green);transition:transform .1s;font-family:var(--sans);cursor:pointer;background:transparent;color:var(--green)}
+.btn:active{transform:scale(.98)}
+.btn-orange{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn-orange:hover{background:#BC6520;border-color:#BC6520}
+.btn-green{background:var(--green);color:var(--cream)}
+.btn-green:hover{background:var(--green-mid);border-color:var(--green-mid)}
+.btn-ghost{background:transparent;color:var(--green)}
+.btn-ghost:hover{background:var(--sage)}
+.btn-small{min-height:40px;padding:8px 14px;font-size:15px}
+.hero{padding:28px 0 36px;border-bottom:6px solid var(--green)}
+.hero .badge{width:min(160px,40vw);margin:0 auto 8px}
+.hero h1{font-size:clamp(32px,8vw,56px);margin-top:8px}
+.hero .promise{font-family:var(--serif);font-style:italic;font-weight:900;color:var(--orange-text);font-size:clamp(20px,4.4vw,26px);margin:10px auto 0;max-width:680px;line-height:1.25}
+.hero .sub{color:var(--muted);max-width:620px;margin:14px auto 0}
+.hero.center{text-align:center}
+.ctas{display:flex;flex-direction:column;gap:12px;max-width:360px;margin:24px auto 0}
+@media (min-width:700px){.ctas{flex-direction:row;max-width:none;justify-content:center}}
+.crumbs{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 16px}
+.crumbs a{color:var(--green);text-decoration:none}
+.crumbs a:hover{text-decoration:underline}
+.cards{display:grid;gap:22px;margin-top:30px}
+@media (min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--green)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid var(--line);background:var(--sage)}
+.card .body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.card .for{font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--orange-text);text-transform:uppercase}
+.card h3{font-size:clamp(22px,3vw,27px);margin:6px 0 8px}
+.card p{margin:0 0 16px;flex:1;color:var(--ink)}
+.card .soon{display:inline-block;margin-top:8px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text)}
+.note{background:var(--sage);border-left:6px solid var(--green);border-radius:10px;padding:14px 18px;margin:22px 0 0;font-size:16px}
+.note.warn{border-left-color:var(--orange)}
+.signup-box{background:var(--cream);border:4px solid var(--green);border-radius:22px;padding:26px 22px;max-width:900px;margin:0 auto;box-shadow:0 0 0 6px var(--cream),0 0 0 8px var(--orange)}
+.signup-box h2{font-size:clamp(26px,5vw,34px);margin:6px 0 10px}
+.signup-box p{margin:0 0 16px}
+.signup-box .tag{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--orange-text)}
+.signup-box .small{font-size:15px;color:var(--muted);margin:10px 0 0}
+.freeband{background:var(--sage);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.prompt{margin:18px 0 26px;background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.prompt .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--sage);border-bottom:2px solid var(--line);padding:8px 12px}
+.prompt .bar span{font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text)}
+.prompt pre{margin:0;padding:16px 18px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;line-height:1.55;color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.tpl-meta{display:flex;flex-wrap:wrap;gap:14px 28px;margin:18px 0 0;font-size:16px}
+.tpl-meta b{color:var(--green)}
+footer{background:var(--green);color:#D9DFD3;padding:36px 0 40px;font-size:15px;text-align:center}
+footer .fgb{width:64px;height:64px;border-radius:50%;background:var(--cream);margin:0 auto 12px}
+footer a{color:var(--cream);font-weight:800}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:8px 0 18px}
+footer p{max-width:680px;margin:8px auto}
+/* forms / tools */
+label{display:block;font-weight:800;font-size:15px;margin:0 0 6px;color:var(--green)}
+input[type="text"],input[type="number"],input[type="search"],select,textarea{width:100%;font-family:var(--sans);font-size:16px;line-height:1.4;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-offset:1px;border-color:var(--orange)}
+.row{display:grid;gap:12px;margin:0 0 12px}
+@media (min-width:700px){.row.cols-4{grid-template-columns:1.3fr 1fr 0.8fr 1fr auto}.row.cols-3{grid-template-columns:1.4fr 1fr 1.1fr auto}.row.cols-2{grid-template-columns:1fr 1fr}}
+.tool-card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px}
+.debt-row,.sub-row{background:var(--sage);border-radius:14px;padding:14px;margin:0 0 12px}
+.row-actions{display:flex;align-items:end}
+.results{display:grid;gap:16px;margin-top:22px}
+@media (min-width:800px){.results{grid-template-columns:1fr 1fr}}
+.result{background:#fff;border:2px solid var(--line);border-radius:18px;padding:20px}
+.result h3{margin:0 0 10px;font-size:26px}
+.result .stat{font-family:var(--serif);font-weight:900;font-size:clamp(28px,5vw,36px);color:var(--green);margin:0}
+.result .stat-label{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.result ul{margin:12px 0 0;padding-left:1.2em}
+.winner{border-color:var(--green);box-shadow:0 0 0 3px rgba(23,62,43,.12)}
+.counts{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 14px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--sage);border-radius:999px;padding:6px 12px;font-weight:800;font-size:14px}
+.pill.over,.field-over{color:#8B2E12;background:#F8E0D2}
+.pill.ok{color:var(--green)}
+.tag-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tag-chip{background:#fff;border:2px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
+.tag-chip.over{border-color:#8B2E12;color:#8B2E12}
+.tag-chip.dup{border-color:var(--orange);color:var(--orange-text)}
+.preview-box{background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px;white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;min-height:8em}
+.menu-grid{display:grid;gap:14px}
+@media (min-width:800px){.menu-grid{grid-template-columns:1fr 1fr}}
+.menu-col{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px;min-height:160px}
+.menu-col h3{font-size:22px;margin:0 0 10px}
+.menu-col ul{list-style:none;margin:0;padding:0}
+.menu-col li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.menu-col li:last-child{border-bottom:0}
+.blank{color:var(--muted);font-style:italic}
+.totals{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px}
+.totals .stat{font-size:clamp(32px,6vw,44px)}
+@media (max-width:700px){
+  .row-actions{align-items:stretch}
+  .row-actions .btn{width:100%}
+  .top nav{width:100%;order:3;padding:2px 0 4px;gap:8px 14px}
+  .top .socials{display:none}
+}
+@media print{
+  body{background:#fff;font-size:14px}
+  .top,footer,.freeband,.no-print,.crumbs,.ctas,.actions{display:none !important}
+  .hero{border:0;padding:0 0 12px}
+  .menu-col{break-inside:avoid}
+}
+/* signup box — match /free/ draft (blog-drafts/site/css/fgb-pages.css) */
+.freecard{display:grid;gap:24px;align-items:center;background:var(--cream);border:4px solid var(--green);border-radius:22px;padding:26px 22px;max-width:900px;margin:0 auto;box-shadow:0 0 0 6px var(--cream),0 0 0 8px var(--orange)}
+@media (min-width:780px){.freecard{grid-template-columns:1.15fr 1fr;padding:34px}}
+.freecard .tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.freecard h2{text-align:left;font-size:clamp(26px,5vw,34px);margin-top:12px}
+.freecard .price{font-weight:800;color:var(--orange-text);margin:8px 0 14px}
+.freecard ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.freecard li{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600;display:flex;gap:10px;align-items:center}
+.freecard li:before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:var(--cream);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.signup{background:#fff;border:2px solid var(--line);border-radius:18px;padding:22px 20px;height:100%}
+.signup h3{font-size:24px;margin-bottom:8px}
+.signup .btn{width:100%;margin-top:14px}
+.signup .small{font-size:15px;color:var(--muted);margin:10px 0 0}
+.signup a.inline{font-weight:800}
+/* share bar */
+.share-bar{margin:22px 0 0}
+.share-bar .share-label{font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-text);margin:0 0 10px}
+.share-actions{display:flex;flex-wrap:wrap;gap:8px}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--green);font-family:var(--sans);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer}
+.share-btn:hover,.share-btn:focus-visible{border-color:var(--green);background:var(--sage);outline:none}
+.share-btn svg{flex:none;display:block}
+@media print{.share-bar{display:none !important}}
+
+</style>
+<style>
+.chk{display:flex;align-items:center;gap:10px;font-weight:700;margin:0 0 12px;color:var(--ink)}
+.chk input{width:22px;height:22px;flex:none;accent-color:var(--green)}
+.tool-steps{padding-left:1.2em}.tool-steps li{margin:0 0 8px}
+.faq h3{font-size:22px;margin:22px 0 6px}
+.field-hint{font-size:14px;color:var(--muted);margin:4px 0 0}
+</style>
+<script type="application/ld+json" data-seo="breadcrumb">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fieldguidetobots.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tools",
+      "item": "https://fieldguidetobots.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ask Ranger: Free Etsy Listing Title Helper",
+      "item": "https://fieldguidetobots.com/tools/etsy-listing-title-helper/"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/css/samples.css">
+<link rel="stylesheet" href="/css/site-nav.css">
+<style>
+/* cream preview background */
+body{background:#FBF6EC}
+.freeband{background:#F4EDE0}
+.freecard{background:#fff;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--orange)}
+.prompt .bar,.note{background:#F4EDE0}
+.ranger-hello{display:flex;align-items:flex-end;gap:14px;max-width:720px;margin:22px auto 0;text-align:left}
+.ranger-hello img{width:96px;height:auto;flex:none}
+.ranger-bubble{position:relative;background:#fff;border:2px solid var(--green);border-radius:18px;padding:14px 18px;font-size:17px}
+.ranger-bubble:before{content:"";position:absolute;left:-11px;bottom:22px;border:6px solid transparent;border-right-color:var(--green)}
+.ranger-bubble b{color:var(--green)}
+.ranger-bubble p{margin:0}
+.ranger-bubble p+p{margin-top:6px}
+.tool-layout{display:grid;gap:22px}
+@media (min-width:900px){.tool-layout{grid-template-columns:1fr 1fr;align-items:start}}
+.char-count{font-size:14px;color:var(--muted);margin:8px 0 0}
+.kit-link{text-align:center;margin:26px auto 0;max-width:720px}
+.soft-card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px 20px;max-width:760px;margin:0 auto;text-align:left}
+.starter-grid{display:grid;gap:22px;align-items:center}
+@media (min-width:780px){.starter-grid{grid-template-columns:1.15fr 1fr}}
+@media (max-width:480px){.ranger-hello img{width:76px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/monogram-fgb.png" alt="" width="38" height="38">Field Guide to Bots</a>
+    <details class="site-nav-wrap">
+      <summary class="nav-toggle">Menu</summary>
+      <nav id="site-nav" aria-label="Site"><a href="/guides/">Guides</a><a href="/printables/">Free stuff</a><a href="/blog/">Blog</a><a href="/start-ai/">New to AI? Start here</a><a href="/etsy-sellers/">Etsy sellers</a><a href="/about/">About</a></nav>
+    </details>
+  </div>
+</header>
+<main>
+  <section class="hero center">
+    <div class="wrap">
+      <p class="crumbs" style="text-align:left"><a href="/">Home</a> · <a href="/tools/">Tools</a> · Ask Ranger: Etsy listing title helper</p>
+      <p class="kicker">Free tool for Etsy sellers</p>
+      <h1>Ask Ranger: Free Etsy Listing Title Helper</h1>
+      <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
+      <p class="promise">Tell Ranger about your item. He builds the prompt. You paste it into any free AI helper.</p>
+      <div class="ranger-hello">
+        <img src="/assets/ranger.png" alt="Ranger, the little robot park ranger with a hat and walking stick" width="559" height="900">
+        <div class="ranger-bubble">
+          <p><b>Hi, I&#x27;m Ranger!</b> Staring at a blank listing title? Tell me a little about what you made, and I&#x27;ll write the ask for your AI helper.</p>
+          <p>You pick the titles and tags you like. You&#x27;re the boss of your shop.</p>
+        </div>
+      </div>
+      <p class="note" style="max-width:720px;margin-left:auto;margin-right:auto;text-align:left">Runs in your browser. What you type isn&#x27;t sent or saved, there&#x27;s no sign-up, and it works with the free ChatGPT, Gemini or Claude app.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="tool-layout">
+      <form class="tool-card" onsubmit="return false" id="tool-form">
+        <p><label for="f-item">What is it?</label>
+        <input type="text" id="f-item" placeholder="handmade ceramic mug">
+        <span class="field-hint">The plain name a shopper would search for.</span></p>
+        <p><label for="f-style">Materials, colors or style (optional)</label>
+        <input type="text" id="f-style" placeholder="stoneware, speckled cream glaze, rustic"></p>
+        <p><label for="f-who">Who is it for, or what&#x27;s the occasion? (optional)</label>
+        <input type="text" id="f-who" placeholder="coffee lovers, housewarming gift"></p>
+        <p><label for="f-keys">Must-have keywords (optional, separate with commas)</label>
+        <input type="text" id="f-keys" placeholder="coffee mug, pottery gift, farmhouse kitchen"></p>
+        <div class="row cols-2">
+          <div><label for="f-count">How many titles?</label>
+          <select id="f-count"><option value="10">10 titles</option><option value="5">5 titles</option><option value="15">15 titles</option></select></div>
+          <div><label for="f-type">Listing type</label>
+          <select id="f-type"><option value="">Not sure / either</option><option value="physical">Physical item</option><option value="digital">Digital download</option></select></div>
+        </div>
+      </form>
+      <div>
+        <p class="stat-label">Your prompt</p>
+        <div id="prompt-preview" class="preview-box" aria-live="polite"></div>
+        <p class="char-count" id="prompt-chars"></p>
+        <p class="actions"><button type="button" class="btn btn-orange" id="copy-prompt">Copy prompt</button><button type="button" class="btn btn-ghost" id="reset-form">Start over</button></p>
+      </div>
+      </div>
+
+      <h2 style="margin-top:36px">How to use it</h2>
+      <ol class="tool-steps">
+        <li>Fill in what your item is. The other boxes are optional, but a few details help.</li>
+        <li>Press <b>Copy prompt</b> and paste it into the free ChatGPT, Gemini or Claude app.</li>
+        <li>Read the titles and tags it gives you. Keep the ones that sound like your shop, and fix anything that isn&#x27;t true about your item.</li>
+        <li>Want to double-check the length? Use the free <a href="/tools/etsy-title-tag-checker/">Etsy title and tag checker</a>.</li>
+      </ol>
+      <p class="note warn" style="margin-left:0">The AI helper drafts. You decide. Only use words that honestly describe your item, and check Etsy&#x27;s current listing rules before you post.</p>
+
+      <h2 style="margin-top:36px">What the prompt asks for</h2>
+      <p>The prompt asks for titles of 140 characters or fewer, with the most important words near the front, written so a shopper can read them easily. It also asks for exactly 13 tags, each 20 characters or fewer, with no repeats, plus a short note on which title it would pick and why. It tells the helper not to invent materials, sizes or claims you didn&#x27;t give it.</p>
+    </div>
+  </section>
+  <section class="freeband">
+    <div class="wrap">
+      <aside class="freecard" id="free-etsy-starter">
+        <div style="grid-column:1/-1">
+        <div class="starter-grid">
+        <div>
+          <span class="tag">Free · start here</span>
+          <h2>Free: The Etsy Seller&#x27;s AI Starter</h2>
+          <p class="price">Free · one page</p>
+          <p style="margin:0 0 12px">Five copy-paste prompts for listings, customer replies, a Monday shop check, and captions, for the free ChatGPT, Gemini, or Claude app. You edit and post everything yourself.</p>
+          <ul><li>Setup prompt for your shop helper</li><li>A listing draft with titles and tags</li><li>A kind customer reply</li><li>A Monday shop check</li><li>Pin and post captions</li></ul>
+        </div>
+        <div class="signup">
+          <h3>Want a few more shop prompts?</h3>
+          <p>Enter your email on Gumroad and the PDF arrives in your inbox.</p>
+          <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/rvgoqrh" target="_blank" rel="noopener">Get it free on Gumroad</a>
+        </div>
+        </div>
+        </div>
+      </aside>
+      <div class="kit-link">
+        <div class="soft-card">
+          <p style="margin:0"><b>Ready for more than titles?</b> The <a href="/templates/etsy-back-office-kit/">Etsy Seller Back Office Kit</a> ($39) walks through a 7-step listing rewrite, pricing after fees, customer messages and simple shop routines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <img class="fgb" src="/assets/monogram-fgb.png" alt="FGB monogram">
+    <div class="socials" aria-label="Social media">
+      <a href="https://www.tiktok.com/@happyplaceink" target="_blank" rel="noopener" aria-label="TikTok: @happyplaceink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.76-.39 2.89 2.89 0 0 1 2.88-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.28a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.23 8.23 0 0 0 4.76 1.51V6.79a4.84 4.84 0 0 1-1-.1z"/></svg></a>
+      <a href="https://www.instagram.com/happyplaceinkandart/" target="_blank" rel="noopener" aria-label="Instagram: @happyplaceinkandart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61596710744294" target="_blank" rel="noopener" aria-label="Facebook: Field Guide to Bots"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H8.1V12h2.34V9.8c0-2.3 1.37-3.58 3.47-3.58.7 0 1.44.12 2.16.24v2.38h-1.22c-1.2 0-1.57.75-1.57 1.52V12h2.67l-.43 2.88h-2.24v7A10 10 0 0 0 22 12z"/></svg></a>
+      <a href="https://www.pinterest.com/tanderson7712/" target="_blank" rel="noopener" aria-label="Pinterest: Happy Place Ink, @tanderson7712"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.02 2C6.63 2 3 5.8 3 10.52c0 3 1.78 5.33 4.55 6.07.4.07.61-.18.61-.4 0-.2-.01-.86-.01-1.56-1.85.4-2.24-.79-2.24-.79-.3-.77-.74-1-.74-1-.6-.41.05-.4.05-.4.67.05 1.02.69 1.02.69.6 1.02 1.56.73 1.94.55.06-.43.23-.73.42-.9-1.48-.17-3.03-.74-3.03-3.28 0-.73.26-1.32.68-1.78-.07-.17-.3-.86.06-1.78 0 0 .56-.18 1.83.68a6.3 6.3 0 0 1 3.33 0c1.27-.86 1.83-.68 1.83-.68.36.92.13 1.61.07 1.78.42.46.68 1.05.68 1.78 0 2.55-1.56 3.11-3.04 3.27.24.21.45.62.45 1.25 0 .9-.01 1.63-.01 1.85 0 .22.2.48.61.4A7.02 7.02 0 0 0 21 10.52C21 5.8 16.42 2 12.02 2z"/></svg></a>
+      <a href="https://x.com/iamtraciwithani" target="_blank" rel="noopener" aria-label="X: @iamtraciwithani"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 3H21l-6.56 7.49L22.2 21h-6.08l-4.76-6.22L6.1 21H3.32l7.02-8.02L1.88 3h6.24l4.3 5.7L18.24 3zm-1.06 16.18h1.69L6.9 4.72H5.1l12.08 14.46z"/></svg></a>
+    </div>
+    <div class="links">
+<a href="/">Home</a>
+<a href="/guides/">Guides</a>
+<a href="/printables/">Free stuff</a>
+<a href="/blog/">Blog</a>
+<a href="/start-ai/">New to AI? Start here</a>
+<a href="/etsy-sellers/">Etsy sellers</a>
+<a href="/about/">About</a>
+<a href="/tools/">Tools</a>
+<a href="/templates/">Optional templates</a>
+<a href="https://happyplaceinkandart.etsy.com" target="_blank" rel="noopener">Happy Place Ink on Etsy</a>
+</div>
+    <p><b>Made with AI help.</b> These guides were written and designed with AI tools, then checked and edited by a real person at Happy Place Ink.</p>
+    <p>Field Guide to Bots is an independent series by Happy Place Ink. Results depend on you. No income or results are promised.</p>
+    <p>© 2026 Happy Place Ink · fieldguidetobots.com</p>
+  </div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  function val(id){ return (document.getElementById(id).value || "").trim(); }
+  function build(){
+    var item = val("f-item") || "[what it is, for example: handmade ceramic mug]";
+    var style = val("f-style");
+    var who = val("f-who");
+    var keys = val("f-keys");
+    var n = document.getElementById("f-count").value;
+    var type = document.getElementById("f-type").value;
+    var out = "You're helping me write Etsy listing titles and tags for my small shop. Draft only: I choose what goes in my listing and I post it myself.\n\n";
+    out += "About my item:\n- What it is: " + item + "\n";
+    if (style) out += "- Materials, colors or style: " + style + "\n";
+    if (who) out += "- Who it's for or the occasion: " + who + "\n";
+    if (keys) out += "- Must-have keywords: " + keys + "\n";
+    if (type) out += "- Listing type: " + (type === "digital" ? "digital download" : "physical item") + "\n";
+    out += "\nPlease give me:\n";
+    out += "1. " + n + " Etsy title ideas. Each title must be 140 characters or fewer. Put the words a shopper would most likely search for near the front, keep each title easy to read, and don't stuff it with repeated words. Show the character count after each title.\n";
+    out += "2. Exactly 13 Etsy tags for this item. Each tag must be 20 characters or fewer (letters, numbers and spaces only), with no duplicates. Mix broader and more specific phrases.\n";
+    out += "3. Which title you would pick and one sentence on why.\n\n";
+    out += "Rules: only describe what I told you. Don't invent materials, sizes, colors, or claims like \"bestseller\" or \"handmade\" unless I said so. If something important is missing, list it at the end as a question for me.";
+    return out;
+  }
+  var preview = document.getElementById("prompt-preview");
+  var form = document.getElementById("tool-form");
+  function render(){
+    preview.textContent = build();
+    document.getElementById("prompt-chars").textContent = "Prompt length: " + preview.textContent.length + " characters";
+  }
+  form.addEventListener("input", render);
+  form.addEventListener("change", render);
+  document.getElementById("reset-form").addEventListener("click", function(){
+    form.querySelectorAll("input[type=text]").forEach(function(el){ el.value = ""; });
+    form.querySelectorAll("select").forEach(function(el){ el.selectedIndex = 0; });
+    render();
+  });
+  document.getElementById("copy-prompt").addEventListener("click", function () {
+    var btn = this, text = preview.textContent;
+    function done(ok){ btn.textContent = ok ? "Copied!" : "Copy failed"; setTimeout(function(){ btn.textContent = "Copy prompt"; }, 2000); }
+    function fallback(){
+      var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand("copy"); } catch(e) { ok = false; }
+      document.body.removeChild(ta); done(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(function(){ done(true); }).catch(fallback); } else { fallback(); }
+  });
+  render();
+});
+</script>
+<script src="/assets/share.js" defer></script>
+<script data-goatcounter="https://fieldguidetobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
