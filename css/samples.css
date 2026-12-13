@@ -1,4 +1,4 @@
-.sample-wrap{background:var(--cream);padding:52px 0;border-bottom:2px solid var(--line)}
+.sample-wrap{background:#FBF6EC;padding:52px 0;border-bottom:2px solid var(--line)}
 .sample-wrap .wrap{max-width:1000px}
 .sample-grid{display:grid;gap:22px;margin-top:26px;grid-template-columns:1fr;align-items:start}
 @media (min-width:780px){.sample-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
