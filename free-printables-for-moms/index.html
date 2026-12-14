@@ -321,6 +321,18 @@
 .momsec-head h2{margin:12px 0 8px;font-size:clamp(1.7rem,4.6vw,2.2rem);text-align:left}
 .momsec-head p{margin:0 0 8px;max-width:720px}
 .momsec-head .softnote{font-size:.95rem;color:var(--muted,#5A6A60)}
+.fridgecard{max-width:960px;width:100%;box-sizing:border-box;margin:0 auto;background:#fff;border:2px solid var(--line,#E2DCC6);border-left:6px solid var(--mom-accent);border-radius:18px;padding:22px 18px;scroll-margin-top:90px}
+@media (min-width:700px){.fridgecard{padding:26px 28px}}
+.fridgecard h2{margin:20px 0 10px;font-size:1.5rem;text-align:left}
+.fridgecard p{margin:0 0 10px;max-width:740px}
+.fridgecard ol{margin:6px 0 16px 22px;padding:0}
+.fridgecard li{margin:5px 0}
+.fridgecard pre.fridge-text{margin:6px 0 12px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;font-family:var(--sans,'Nunito',sans-serif);font-size:16px;line-height:1.55;color:#2B2B2B;background:#FBF6EC;border:2px solid var(--line,#E2DCC6);border-radius:12px;padding:16px 18px}
+.fridgecard .copy-fridge{appearance:none;-webkit-appearance:none;border:2px solid #A94E37;background:#A94E37;color:#fff;font-family:inherit;font-weight:800;font-size:17px;border-radius:999px;padding:8px 22px;min-height:44px;cursor:pointer}
+.fridgecard .copy-fridge:hover,.fridgecard .copy-fridge:focus-visible{background:#8E3F2B;border-color:#8E3F2B}
+.fridgecard .copy-fridge[data-copied="true"]{background:#8E3F2B;border-color:#8E3F2B}
+.fridgecard .copy-note{display:inline-block;margin-left:12px;font-size:.95rem;color:var(--muted,#5A6A60)}
+.fridgecard .meta{color:var(--muted,#5A6A60);font-size:.9rem;margin:14px 0 0}
 .momnote{max-width:960px;margin:30px auto 0;background:#fff;border:2px solid var(--line,#E2DCC6);border-left:6px solid var(--mom-accent);border-radius:10px;padding:16px 20px}
 .momnote h2{font-size:1.25rem;margin:0 0 6px}
 .momnote ul{margin:8px 0 0 20px}
@@ -346,7 +358,7 @@
       <h1>Free printables to make your week a little easier</h1>
       <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
       <p class="lede">Chore charts, routine cards, a meal plan, homeschool planners and sports-season sheets. Print them at home, stick them on the fridge, and let the paper do some of the remembering. No email, no sign-up, no catch.</p>
-      <nav class="topic-buttons" aria-label="Jump to a printable"><a class="topic-btn" href="#family-calendar-2027">2027 calendar</a><a class="topic-btn" href="#kids-weekly-chore-chart">Chore chart</a><a class="topic-btn" href="#reward-sticker-chart">Sticker chart</a><a class="topic-btn" href="#morning-routine-cards">Morning cards</a><a class="topic-btn" href="#bedtime-routine-cards">Bedtime cards</a><a class="topic-btn" href="#weekly-meal-plan-and-grocery-list">Meal plan</a><a class="topic-btn" href="#family-week-at-a-glance">Week planner</a><a class="topic-btn" href="#freezer-meal-planner">Freezer planner</a><a class="topic-btn" href="#whats-in-my-fridge">Fridge list</a><a class="topic-btn" href="#make-ahead-lunches-and-breakfasts">Make-ahead lunches</a><a class="topic-btn" href="#for-homeschool-moms">For homeschool moms</a><a class="topic-btn" href="#for-sports-moms">For sports moms</a></nav>
+      <nav class="topic-buttons" aria-label="Jump to a printable"><a class="topic-btn" href="#family-calendar-2027">2027 calendar</a><a class="topic-btn" href="#kids-weekly-chore-chart">Chore chart</a><a class="topic-btn" href="#reward-sticker-chart">Sticker chart</a><a class="topic-btn" href="#morning-routine-cards">Morning cards</a><a class="topic-btn" href="#bedtime-routine-cards">Bedtime cards</a><a class="topic-btn" href="#weekly-meal-plan-and-grocery-list">Meal plan</a><a class="topic-btn" href="#family-week-at-a-glance">Week planner</a><a class="topic-btn" href="#freezer-meal-planner">Freezer planner</a><a class="topic-btn" href="#whats-in-my-fridge">Fridge list</a><a class="topic-btn" href="#fridge-to-dinner">Fridge to dinner</a><a class="topic-btn" href="#make-ahead-lunches-and-breakfasts">Make-ahead lunches</a><a class="topic-btn" href="#for-homeschool-moms">For homeschool moms</a><a class="topic-btn" href="#for-sports-moms">For sports moms</a></nav>
     </div>
   </section>
   <section class="mompage">
@@ -453,6 +465,37 @@
           <p class="meta">233 KB · no email needed · type right in the PDF or print and use a pencil</p>
         </div>
       </article>
+      <section class="fridgecard" id="fridge-to-dinner" aria-labelledby="fridge-to-dinner-h">
+        <span class="mom-tag">Free copy-paste card · works with any AI helper</span>
+        <h2 id="fridge-to-dinner-h">Fridge to Dinner: let a helper figure it out</h2>
+        <p>You open the fridge. You stare. You close it, then open it again like something new moved in. Meanwhile it's 5:15 and somebody is already asking what's for dinner.</p>
+        <p>Here's a ready-made message that does the thinking for you. Free, no sign-up, and it works with any AI helper: ChatGPT, Grok, Gemini, whatever you've got.</p>
+        <ol>
+          <li>Tap <strong>Copy the message</strong> below.</li>
+          <li>Open your AI helper and paste it in.</li>
+          <li>Swap the [brackets] for what's actually in your fridge, freezer and pantry. A messy list is fine. Got the fridge sheet filled in? Type that list in.</li>
+          <li>Hit send. You get 3 dinners, a use-these-first list and a short grocery list.</li>
+        </ol>
+        <pre class="fridge-text" id="fridge-text">You're my kitchen helper. I'm a busy mom and I need dinner to be easy.
+
+Here's what I have in my fridge, freezer and pantry:
+[type everything you have. A messy list is fine.]
+
+Please do these 3 things:
+1. Give me 3 dinner ideas I can make mostly from what I listed. For each one, tell me what it is, the steps in a few short lines, and about how long it takes.
+2. Make a "Use these first" list of anything that might go bad soon, and tell me which dinner uses it up.
+3. Make a short grocery list of only what I'm missing for those dinners. Skip anything I already have.
+
+Optional lines. Fill in what fits and delete the rest:
+- Kid-friendly please. Kids' ages: [ages]
+- Picky eater who won't eat: [foods]
+- Time limit: [30] minutes or less
+- Allergies or foods to skip: [list]
+
+If you need to know something, ask me first. Don't use ingredients I didn't list, and keep the words plain.</pre>
+        <button type="button" class="copy-fridge" id="copy-fridge">Copy the message</button><span class="copy-note" id="copy-fridge-note" role="status" aria-live="polite"></span>
+        <p class="meta">Always check use-by dates and allergies yourself, and skip any idea that looks odd to you. If food looks or smells off, toss it. A bigger Fridge Helper guide, with a running fridge list and a week of lunches and breakfasts, is coming soon. Unofficial: not made or endorsed by xAI, OpenAI or Google.</p>
+      </section>
       <article class="prcard" id="make-ahead-lunches-and-breakfasts">
         <img src="/assets/printables/moms/make-ahead-lunches-and-breakfasts.webp" alt="Preview of the free printable: Make-Ahead Lunches &amp; Breakfasts" width="700" height="906" loading="lazy">
         <div>
@@ -604,6 +647,15 @@
 
   </div>
 </footer>
+<script>
+(function(){
+  var b=document.getElementById('copy-fridge'),pre=document.getElementById('fridge-text'),note=document.getElementById('copy-fridge-note');
+  if(!b||!pre)return;
+  function ok(){b.setAttribute('data-copied','true');b.textContent='Copied!';note.textContent='Now paste it into your AI helper.';setTimeout(function(){b.removeAttribute('data-copied');b.textContent='Copy the message';note.textContent='';},2400);}
+  function fallback(t){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){note.textContent='Press and hold the text to select it, then copy.';}document.body.removeChild(ta);}
+  b.addEventListener('click',function(){var t=pre.textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok).catch(function(){fallback(t);});}else{fallback(t);}});
+})();
+</script>
 <script src="/assets/share.js" defer></script>
 <script data-goatcounter="https://fieldguidetobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
