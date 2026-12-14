@@ -283,6 +283,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://fieldguidetobots.com/usage-pace-calculator/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://fieldguidetobots.com/tools/subscription-cost-adder/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
