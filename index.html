@@ -104,7 +104,7 @@
 @font-face{font-family:"Nunito FGB";src:url(assets/fonts/Nunito-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(assets/fonts/Nunito-Semibold.ttf) format("truetype");font-weight:600;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(assets/fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
-:root{--green:#1F2E4A;--green-mid:#2E4268;--orange:#B83A2E;--orange-text:#B83A2E;--cream:#FBF6EC;--ink:#1F2E4A;--muted:#55607A;--sage:#F3E7CF;--line:#E6D6B4;--navy:#1F2E4A;--red:#B83A2E;--red-dk:#962E24;--mustard:#D9A033;--panel:#F3E7CF;
+:root{--green:#1F2E4A;--green-mid:#2E4268;--orange:#B83A2E;--orange-text:#B83A2E;--cream:#FBF6EC;--ink:#1F2E4A;--muted:#55607A;--sage:#F3E7CF;--line:#E6D6B4;
 --serif:"Fraunces FGB",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -128,8 +128,8 @@ section{padding:56px 0}
 .brand img{width:38px;height:38px;border-radius:50%;background:var(--cream)}
 .top nav{display:flex;gap:18px}
 .top nav a{color:var(--cream);text-decoration:none;font-weight:800;font-size:15px}
-.top nav a:hover{color:#F3B27A}
-.top nav a[aria-current="page"]{color:#F3B27A}
+.top nav a:hover{color:#D9A033}
+.top nav a[aria-current="page"]{color:#D9A033}
 @media (max-width:720px){.top nav{gap:12px}.top nav a{font-size:14px}}
 @media (max-width:640px){.top nav{display:flex;width:100%;flex-wrap:wrap;gap:8px 14px}.top nav a{font-size:15px}}
 /* social icons */
@@ -173,7 +173,7 @@ section{padding:56px 0}
 @media (min-width:700px){.scene-break img{height:128px}}
 /* quick jump */
 .quick{background:var(--green);color:var(--cream);padding:22px 0}
-.quick p{margin:0 0 12px;text-align:center;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:#F3B27A}
+.quick p{margin:0 0 12px;text-align:center;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:#D9A033}
 .quick ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:760px;margin:0 auto}
 @media (min-width:700px){.quick ul{grid-template-columns:repeat(3,1fr)}}
 .quick a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:8px 10px;border:2px solid rgba(254,247,229,.35);border-radius:14px;color:var(--cream);text-decoration:none;font-weight:800;font-size:16px;line-height:1.2}
@@ -256,7 +256,7 @@ pre.prompt{margin:0 0 8px;white-space:pre-wrap;word-break:break-word;overflow-wr
 /* templates */
 .tpl-wrap{background:var(--green);color:var(--cream)}
 .tpl-wrap h2,.tpl-wrap h3{color:var(--cream)}
-.tpl-wrap .kicker{color:#F3B27A}
+.tpl-wrap .kicker{color:#D9A033}
 .tpl-wrap .lede{color:#E6D6B4}
 .tpls{display:grid;gap:14px;margin-top:28px}
 @media (min-width:760px){.tpls{grid-template-columns:1fr 1fr}}
@@ -266,7 +266,7 @@ pre.prompt{margin:0 0 8px;white-space:pre-wrap;word-break:break-word;overflow-wr
 .tpl h3{font-size:21px}
 .tpl .what{font-size:15px;color:#E6D6B4;margin-top:2px}
 .tpl .btn{margin-top:10px;min-height:44px;padding:8px 18px;font-size:15px}
-.soon{display:inline-block;margin-top:8px;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:2px dashed #F3B27A;color:#F3B27A;padding:4px 10px;border-radius:999px}
+.soon{display:inline-block;margin-top:8px;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:2px dashed #D9A033;color:#D9A033;padding:4px 10px;border-radius:999px}
 .tpl-note{margin:20px auto 0;max-width:760px;text-align:center;font-size:15px;color:#E6D6B4}
 /* coming */
 .coming{background:var(--sage);border-top:2px solid var(--line)}
@@ -401,86 +401,105 @@ footer p{max-width:680px;margin:8px auto}
 .cal-btn{width:100%;font-size:19px;padding:14px 18px}
 }
 
-/* ===== The Mom Catalog rebrand ===== */
+/* ===== The Mom Catalog (v2, matched to the approved preview) ===== */
 body{background:#FBF6EC;color:#1F2E4A}
 h1,h2,h3{color:#1F2E4A}
-.mc-mast{background:#FBF6EC;border-bottom:4px double #1F2E4A}
-.mc-mast-grid{display:flex;justify-content:center;padding-top:18px;padding-bottom:14px}
-.mc-logo{display:flex;align-items:flex-end;gap:22px;text-decoration:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mc-topbar{height:5px;background:#D9A033}
+.mc-mast{background:#FBF6EC}
+.mc-mast .wrap{max-width:1080px;padding-top:26px;padding-bottom:0;text-align:center}
+.mc-logo{display:inline-flex;align-items:center;gap:34px;text-decoration:none;padding-bottom:18px}
 .mc-ranger{height:230px;width:auto;flex:none}
-.mc-words{display:flex;flex-direction:column;align-items:center;gap:10px;padding-bottom:10px}
-.mc-wordmark{width:420px;height:auto}
-.mc-tag{font-family:var(--serif);font-style:italic;font-weight:900;color:#B83A2E;font-size:21px;letter-spacing:.01em}
-.top.mc-navbar{background:#1F2E4A}
-.mc-navbar .wrap{justify-content:center}
-.mc-brand-mini{display:none}
-.top.mc-navbar nav#site-nav a:hover,.top.mc-navbar nav#site-nav a:focus-visible{background:#2E4268;color:#FBF6EC;text-decoration:underline;text-decoration-color:#D9A033;text-decoration-thickness:3px;text-underline-offset:5px}
-.mc-formerly{margin:0;text-align:center;background:#F3E7CF;border-bottom:1px solid #E6D6B4;padding:9px 16px;font-size:15px;font-weight:800;color:#1F2E4A}
+.mc-wordmark{width:380px;height:auto;flex:none}
+.mc-nav-desk{display:flex;justify-content:center;gap:34px;border-top:1px solid #E6D8BA;border-bottom:1px solid #E6D8BA;padding:16px 0}
+.mc-nav-desk a{color:#1F2E4A;text-decoration:none;font-weight:800;font-size:16px}
+.mc-nav-desk a:hover,.mc-nav-desk a:focus-visible{color:#B83A2E;text-decoration:underline;text-decoration-color:#D9A033;text-decoration-thickness:3px;text-underline-offset:6px}
+.mc-nav-mob{display:none;position:relative;padding:4px 0 14px}
+.mc-nav-mob summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;min-height:46px;padding:8px 24px;border:3px solid #1F2E4A;border-radius:999px;font-weight:800;color:#1F2E4A;font-size:17px}
+.mc-nav-mob summary::-webkit-details-marker{display:none}
+.mc-nav-mob nav{display:flex;flex-direction:column;margin:8px auto 0;max-width:300px;background:#fff;border:2px solid #1F2E4A;border-radius:16px;padding:6px}
+.mc-nav-mob nav a{color:#1F2E4A;text-decoration:none;font-weight:800;padding:12px 16px;border-radius:10px;min-height:46px}
+.mc-nav-mob nav a:hover{background:#F3E7CF}
+.mc-formerly{margin:0;text-align:center;background:#F3E7CF;border-bottom:1px solid #E6D6B4;padding:9px 16px;font-size:15px;font-weight:800;color:#1F2E4A;text-wrap:balance}
 .mc-formerly span{display:inline-block;border-left:4px solid #D9A033;border-right:4px solid #D9A033;padding:0 12px}
+.kicker{color:#B83A2E}
 .mc-hero{border-bottom:0}
-.mc-hero h1{color:#1F2E4A}
 .mc-hero .btn-orange{background:#B83A2E;border-color:#B83A2E}
 .mc-hero .btn-orange:hover{background:#962E24;border-color:#962E24}
 .mc-hero .btn-ghost{border-color:#1F2E4A;color:#1F2E4A}
-.mc-hero-art{position:relative;display:flex;flex-direction:column;align-items:center}
-.mc-bubble{position:relative;margin:0 0 16px;max-width:300px;background:#fff;border:3px solid #1F2E4A;border-radius:20px;padding:14px 18px;font-weight:800;font-size:17px;line-height:1.4;color:#1F2E4A;box-shadow:4px 4px 0 #D9A033}
-.mc-bubble:after{content:"";position:absolute;left:46%;bottom:-16px;width:24px;height:24px;background:#fff;border-right:3px solid #1F2E4A;border-bottom:3px solid #1F2E4A;transform:rotate(45deg)}
-.mc-hero-art img{max-height:380px;width:auto}
-.mc-band{background:#F3E7CF;border-top:3px solid #1F2E4A;border-bottom:3px solid #1F2E4A}
-.mc-grid{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.mc-card{background:#FBF6EC;border:2px solid #1F2E4A;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:5px 5px 0 rgba(31,46,74,.14)}
-.mc-cover img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid #1F2E4A}
-.mc-card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.mc-card h3{font-size:22px;line-height:1.15}
+.mc-hero .mf-fine{font-weight:800;color:#55607A}
+.mc-hero-art{display:flex;flex-direction:column;align-items:center}
+.mc-hero-art img{max-height:360px;width:auto}
+.mc-bubble{position:relative;margin:0 0 20px;max-width:290px;background:#fff;border:2px solid #1F2E4A;border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px;line-height:1.4;color:#1F2E4A;box-shadow:4px 4px 0 #D9A033}
+.mc-bubble:after{content:"";position:absolute;left:46%;bottom:-11px;width:18px;height:18px;background:#fff;border-right:2px solid #1F2E4A;border-bottom:2px solid #1F2E4A;transform:rotate(45deg)}
+.pine svg{fill:#1F2E4A}
+.pine:before,.pine:after{background:#D9A033}
+/* helpers band */
+.mc-band{background:#F3E7CF;border-top:2px solid #E6D6B4;border-bottom:2px solid #E6D6B4}
+.mc-grid{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mc-card{position:relative;background:#FFFDF7;border:2px solid #1F2E4A;border-top:7px solid #D9A033;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:4px 4px 0 rgba(31,46,74,.18)}
+.mc-cover{display:block;padding:14px 14px 0}
+.mc-cover img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid #E6D6B4;border-radius:10px;background:#FBF6EC}
+.mc-card-body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.mc-card h3{font-size:19px;line-height:1.2}
 .mc-card h3 a{color:#1F2E4A;text-decoration:none}
 .mc-card h3 a:hover{text-decoration:underline}
-.mc-price{align-self:flex-start;background:#B83A2E;color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:3px 12px}
-.mc-card p{margin:0;font-size:16px;line-height:1.5;color:#33405C}
-.mc-sublinks{font-size:15px !important}
-.mc-sublinks a{color:#B83A2E;font-weight:800}
-.mc-see{margin-top:auto;align-self:flex-start;font-weight:800;color:#1F2E4A;text-decoration:none;border-bottom:3px solid #D9A033;padding-bottom:1px}
-.mc-see:after{content:" \2192"}
-.mc-see:hover{color:#B83A2E}
-.mc-after{margin-top:30px}
-.mc-ranger-note{display:flex;align-items:center;gap:14px;max-width:620px;margin:22px auto 0;background:#FBF6EC;border:2px dashed #1F2E4A;border-radius:14px;padding:12px 18px;font-size:16px}
-.mc-ranger-note img{height:72px;width:auto;flex:none}
-.mc-tool-grid{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.mc-tool a{display:flex;flex-direction:column;gap:6px;height:100%;background:#fff;border:2px solid #1F2E4A;border-radius:14px;padding:16px;text-decoration:none;color:#1F2E4A}
-.mc-tool a:hover{background:#F3E7CF}
-.mc-ico{width:44px;height:44px;border-radius:50%;background:#1F2E4A;display:flex;align-items:center;justify-content:center}
-.mc-ico svg{width:24px;height:24px;fill:none;stroke:#FBF6EC;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.mc-tool-t{font-family:var(--serif);font-weight:900;font-size:19px;line-height:1.15}
-.mc-tool-b{font-size:15px;line-height:1.45;color:#33405C}
-.mc-free{margin-top:auto;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#B83A2E}
-.mc-foot-mark{width:200px;height:auto;background:#FBF6EC;border-radius:10px;padding:10px;margin:0 auto}
-@media (max-width:900px){.mc-grid{grid-template-columns:repeat(2,1fr)}.mc-tool-grid{grid-template-columns:repeat(2,1fr)}}
+.mc-price{display:inline-block;vertical-align:middle;background:#B83A2E;color:#fff;font-family:var(--sans);font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px;margin-left:4px}
+.mc-card p{margin:0;font-size:15.5px;line-height:1.5;color:#1F2E4A}
+.mc-card .mc-sublinks{font-size:14.5px;color:#55607A}
+.mc-sublinks a{color:#1F2E4A;font-weight:800}
+.mc-see{margin-top:auto;padding-top:6px;align-self:flex-start;font-weight:800;color:#B83A2E;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.mc-see:hover{color:#962E24}
+.mc-after{margin-top:32px}
+.mc-ranger-note{display:flex;align-items:center;gap:14px;max-width:600px;margin:26px auto 0;background:#FFFDF7;border:2px solid #1F2E4A;border-left:7px solid #D9A033;border-radius:8px;padding:10px 18px 10px 12px;font-size:15.5px;line-height:1.45}
+.mc-ranger-note img{height:58px;width:auto;flex:none}
+.mc-ranger-note b{color:#B83A2E}
+/* free tools */
+.mc-tools{background:#FBF6EC}
+.mc-tool-grid{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mc-tool{background:#FFFDF7;border:2px solid #E6D6B4;border-radius:14px;padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.mc-tool h3{font-size:17px;line-height:1.2}
+.mc-tool p{margin:0;font-size:14.5px;line-height:1.5}
+.mc-try{margin-top:auto;padding-top:6px;font-weight:800;color:#B83A2E;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.mc-more{text-align:center;margin:26px 0 0}
+.mc-more a:not(.btn){color:#1F2E4A;font-weight:800}
+/* catalog */
+.mc-catalog{background:#F3E7CF}
+.mc-pages{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.mc-page{position:relative;background:#FFFDF7;border:2px solid #1F2E4A;border-radius:14px;padding:22px 16px 14px;box-shadow:4px 4px 0 #D9A033}
+.mc-tab{position:absolute;top:-14px;left:-4px;background:#D9A033;border:2px solid #1F2E4A;border-radius:6px;padding:2px 12px;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#1F2E4A}
+.mc-page h3{font-size:24px;text-align:left}
+.mc-page-sub{margin:4px 0 12px;font-size:14.5px;color:#55607A;line-height:1.4;min-height:42px}
+.mc-page ul{list-style:none;margin:0;padding:0;border-top:2px dotted #D9A033}
+.mc-page li{display:flex;gap:8px;padding:9px 0;border-bottom:2px dotted #D9A033}
+.mc-page li:last-child{border-bottom:0}
+.mc-page li:before{content:"\2605";color:#1F2E4A;font-size:13px;line-height:1.7}
+.mc-page li a{color:#1F2E4A;font-weight:800;font-size:15.5px;line-height:1.35;text-decoration:underline;text-decoration-color:#D9A033;text-decoration-thickness:2px;text-underline-offset:3px}
+.mc-page li a:hover{color:#B83A2E}
+/* starters */
+.mc-starters{background:#FBF6EC;padding-top:36px;padding-bottom:36px}
+.mc-starters h2{font-size:clamp(24px,5vw,32px)}
+.mc-starter-list{list-style:none;margin:22px auto 0;padding:0;max-width:760px;display:grid;gap:14px}
+.mc-foot-mark{width:210px !important;height:auto !important;border-radius:12px !important;padding:12px;background:#FBF6EC;margin:0 auto 8px !important}
+/* calendar box */
+.cal-feature .cal-box{border-color:#1F2E4A}
+@media (max-width:1000px){.mc-grid{grid-template-columns:repeat(2,1fr)}.mc-tool-grid{grid-template-columns:repeat(2,1fr)}.mc-pages{grid-template-columns:repeat(2,1fr);gap:30px 22px}}
+@media (max-width:859px){.mc-nav-desk{display:none}.mc-nav-mob{display:block}}
 @media (max-width:640px){
- .mc-mast-grid{padding-top:12px;padding-bottom:10px}
- .mc-logo{gap:10px;align-items:center}
+ .mc-mast .wrap{padding-top:14px}
+ .mc-logo{gap:12px;padding-bottom:10px}
  .mc-ranger{height:110px}
- .mc-words{padding-bottom:0;gap:6px}
- .mc-wordmark{width:190px}
- .mc-tag{font-size:13px;text-align:center}
- .mc-navbar .wrap{justify-content:flex-end}
- .mc-brand-mini{display:block;font-size:17px}
- .mc-formerly{font-size:13.5px;padding:7px 10px}
- .mc-grid{grid-template-columns:1fr}
- .mc-tool-grid{grid-template-columns:1fr}
- .mc-hero-art img{max-height:240px}
- .mc-bubble{font-size:15px}
+ .mc-wordmark{width:176px}
+ .mc-formerly{font-size:13px;padding:7px 10px}
+ .mc-grid,.mc-tool-grid,.mc-pages{grid-template-columns:1fr}
+ .mc-hero-art img{max-height:260px}
+ .mc-bubble{font-size:14.5px}
+ .mc-card{border-top-width:6px}
 }
 
-
-.top.mc-navbar .wrap{justify-content:center}
-.mc-navbar .mc-brand-mini{display:none}
-@media (min-width:860px){.mc-navbar .site-nav-wrap{margin-left:0;flex:0 0 auto;width:auto}.mc-navbar .site-nav-wrap nav#site-nav{width:max-content}}
-@media (max-width:859px){.top.mc-navbar .wrap{justify-content:space-between}.mc-navbar .mc-brand-mini{display:flex;font-size:17px}}
-.mc-formerly{text-wrap:balance}
-@media (max-width:640px){.mc-formerly{font-size:13px}}
-
-@media (min-width:860px){.mc-navbar .site-nav-wrap::details-content{content-visibility:visible;display:contents}}
-
-footer img.fgb.mc-foot-mark{width:200px !important;height:auto !important;border-radius:10px !important;padding:12px !important;background:#FBF6EC;margin:0 auto 6px}
+:root{--orange:#B83A2E;--orange-text:#B83A2E;--kicker-c:#B83A2E;--coral:#D9A033;--coral-ink:#B83A2E;--coral-ink-hover:#962E24;--mom-accent:#D9A033;--mom-accent-ink:#B83A2E;--mom-accent-ink-hover:#962E24}
+.pine:before,.pine:after{background:#D9A033}
+@media (max-width:1000px){.mc-page-sub{min-height:0}}
 
 </style>
 <link rel="stylesheet" href="/assets/share.css">
@@ -490,11 +509,11 @@ footer img.fgb.mc-foot-mark{width:200px !important;height:auto !important;border
 <link rel="stylesheet" href="/css/site-nav.css">
 <style>
 /* Warm cream page background (Dec 13, 2026) */
-:root{--page-bg:#FBF6EC;--card-bg:#FFFFFF;--kicker-c:#A9581B;}
+:root{--page-bg:#FBF6EC;--card-bg:#FFFFFF;--kicker-c:#B83A2E;}
 body{background:var(--page-bg)}
 .hero,.hero-art,.scene-break{background:var(--page-bg)}
 .maker-front,.about-blurb,.share-band{background:var(--page-bg)}
-.shop-proof,.sageband,.mom-groups-wrap{background:#F4EDE0}
+.shop-proof,.sageband,.mom-groups-wrap{background:#F3E7CF}
 .kicker,.hero .promise{color:var(--kicker-c)}
 .freecard,.maker-front .freecard,.bundle{background:var(--card-bg)}
 .freecard{box-shadow:0 0 0 6px var(--card-bg),0 0 0 8px var(--orange)}
@@ -525,7 +544,7 @@ body{background:var(--page-bg)}
 </style>
 <style>
 /* Busy moms lane (Dec 14, 2026) */
-:root{--mom-accent:#E8846B;--mom-accent-ink:#A94E37;--mom-accent-ink-hover:#8E3F2B}
+:root{--mom-accent:#D9A033;--mom-accent-ink:#B83A2E;--mom-accent-ink-hover:#962E24}
 .busy-moms-lane{background:#FBF6EC;border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
 .busy-moms-lane .kicker{color:var(--mom-accent-ink)}
 .busy-moms-lane .pine:before,.busy-moms-lane .pine:after{background:var(--mom-accent)}
@@ -550,7 +569,7 @@ body{background:var(--page-bg)}
 </style>
 <style>
 /* Mom-first homepage (Dec 14, 2026): cream, coral accents only small */
-:root{--orange:#A94E37;--orange-text:#A94E37;--kicker-c:#A94E37;--coral:#E8846B;--coral-ink:#A94E37;--coral-ink-hover:#8E3F2B}
+:root{--orange:#B83A2E;--orange-text:#B83A2E;--kicker-c:#B83A2E;--coral:#D9A033;--coral-ink:#B83A2E;--coral-ink-hover:#962E24}
 .pine:before,.pine:after{background:var(--coral)}
 .btn-orange{background:var(--coral-ink);border-color:var(--coral-ink);color:#fff}
 .btn-orange:hover,.btn-orange:focus-visible{background:var(--coral-ink-hover);border-color:var(--coral-ink-hover)}
@@ -624,10 +643,10 @@ body{background:var(--page-bg)}
 /* kit + helper sections */
 .mf-kit{background:#FBF6EC}
 .mf-kit .kit-feature{margin-top:30px}
-.shop-proof{background:#F4EDE0}
+.shop-proof{background:#F3E7CF}
 .mf-helper{background:#FBF6EC;padding:48px 0}
 .mf-helper h2{max-width:20em;margin-left:auto;margin-right:auto}
-.about-blurb{background:#F4EDE0}
+.about-blurb{background:#F3E7CF}
 .faq details{background:#fff}
 .mf-print .btn{font-size:15px;padding:8px 6px}
 .mf-hero-art img{width:120px}
@@ -644,26 +663,20 @@ html{scroll-padding-top:76px}
 </head>
 <body>
 
+<div class="mc-topbar" aria-hidden="true"></div>
 <header class="mc-mast">
-  <div class="wrap mc-mast-grid">
-    <a class="mc-logo" href="/" aria-label="The Mom Catalog, home">
-      <img class="mc-ranger" src="assets/ranger.png" alt="Ranger, the Mom Catalog robot" width="280" height="451">
-      <span class="mc-words">
-        <img class="mc-wordmark" src="assets/mom-catalog-wordmark.svg" alt="The Mom Catalog" width="660" height="358">
-        <span class="mc-tag">Making mom life easier. With a robot.</span>
-      </span>
-    </a>
-  </div>
-</header>
-<div class="top mc-navbar">
   <div class="wrap">
-    <a class="brand mc-brand-mini" href="/">The Mom Catalog</a>
-    <details class="site-nav-wrap">
-      <summary class="nav-toggle">Menu</summary>
-      <nav id="site-nav" aria-label="Site"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
+    <a class="mc-logo" href="/" aria-label="The Mom Catalog, home">
+      <img class="mc-ranger" src="assets/ranger-girl.webp" alt="Ranger, the Mom Catalog robot" width="689" height="831">
+      <img class="mc-wordmark" src="assets/mom-catalog-wordmark.svg" alt="The Mom Catalog" width="738" height="490">
+    </a>
+    <nav class="mc-nav-desk" aria-label="Site"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
+    <details class="mc-nav-mob">
+      <summary>Menu</summary>
+      <nav aria-label="Site (menu)"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
     </details>
   </div>
-</div>
+</header>
 <p class="mc-formerly"><span>Formerly Field Guide to Bots, same Ranger, new name.</span></p>
 
 <main id="top">
@@ -671,44 +684,44 @@ html{scroll-padding-top:76px}
 <section class="mf-hero mc-hero" aria-labelledby="hero-title">
   <div class="wrap mf-hero-grid">
     <div class="mf-hero-copy">
-      <p class="kicker mf-kicker">Plain-English help for busy moms</p>
+      <p class="kicker mf-kicker">Making mom life easier. With a robot.</p>
       <h1 id="hero-title" style="text-wrap:balance">AI helpers and tools for moms.</h1>
       <p class="mf-sub">Soccer, school plays, homework, dinner, bills, and maybe a side hustle too. That&#x27;s a lot to keep in your head. Our AI helpers draft the meal plans, schedules, lists and emails, and you look them over and decide. Plain-English guides, free tools you can use today, and free printables for the fridge. No tech skills needed.</p>
       <div class="ctas mf-ctas">
         <a class="btn btn-orange" href="#ai-helpers">Meet the AI helpers</a>
         <a class="btn btn-ghost" href="/free-printables-for-moms/">Get the free printables</a>
       </div>
+      <p class="mf-fine">Less juggling, more time with your kids.</p>
       <p class="mf-fine">Free tools to try today &middot; No email needed for the printables</p>
     </div>
     <div class="mf-hero-art mc-hero-art">
       <p class="mc-bubble">Hi, I&#x27;m Ranger! Pick one helper for the thing bugging you most. I&#x27;ll draft, and you decide.</p>
-      <img src="assets/ranger-clipboard.webp" alt="" width="420" height="612" fetchpriority="high" decoding="async">
+      <img src="assets/ranger-girl.webp" alt="Ranger the robot giving a thumbs up" width="689" height="831" fetchpriority="high" decoding="async">
     </div>
   </div>
 </section>
 
 <section id="ai-helpers" class="mc-band" aria-labelledby="helpers-title">
   <div class="wrap">
-    <p class="kicker mf-kicker">The AI helpers</p>
+    <p class="kicker mf-kicker">AI helpers for moms</p>
     <h2 id="helpers-title">Meet the helpers that take jobs off your plate</h2>
-    <p class="lede">Each helper is a plain-English guide plus ready-to-paste setup for a free AI app like ChatGPT, Gemini or Claude. It drafts the boring stuff. You read it over and make the call.</p>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0l5 7h-3l4 6h-4l5 7H1l5-7H2l4-6H4z"/></svg></div>
+    <p class="lede">Each helper is a plain-English guide that sets up an AI helper for one part of mom life: the family calendar, dinner, school, bills, a parent&#x27;s paperwork, or a small shop. They work with the free ChatGPT, Gemini or Claude apps. The helper drafts. You decide.</p>
     <ul class="mc-grid">
       <li class="mc-card">
-        <a class="mc-cover" href="/templates/family-command-center/"><img src="assets/cover-family-command-center.jpg" alt="Cover of Family Command Center" width="960" height="720" loading="lazy" decoding="async"></a>
+        <a class="mc-cover" href="/templates/family-command-center/"><img src="assets/cover-family-command-center.jpg" alt="Cover of The Family Command Center" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/family-command-center/">Family Command Center</a></h3>
-          <span class="mc-price">$14</span>
-          <p>Meals, the school calendar, chores and bill reminders in one place, so it doesn&#x27;t all live in your head. You approve everything.</p>
+          <h3><a href="/templates/family-command-center/">The Family Command Center</a> <span class="mc-price">$14</span></h3>
+          <p>Meals, grocery lists, school dates, chores and bills in one place, so it doesn&#x27;t all live in your head.</p>
           
           <a class="mc-see" href="/templates/family-command-center/">See the helper</a>
         </div>
       </li>
       <li class="mc-card">
-        <a class="mc-cover" href="/templates/adhd-daily-helper/"><img src="assets/cover-adhd-daily-helper.jpg" alt="Cover of ADHD Daily Helper" width="960" height="720" loading="lazy" decoding="async"></a>
+        <a class="mc-cover" href="/templates/adhd-daily-helper/"><img src="assets/cover-adhd-daily-helper.jpg" alt="Cover of The ADHD Daily Helper" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/adhd-daily-helper/">ADHD Daily Helper</a></h3>
-          <span class="mc-price">$12</span>
-          <p>A shame-free way to plan your day: empty your brain, pick your top 3 and one tiny next step. Planning help, not medical advice.</p>
+          <h3><a href="/templates/adhd-daily-helper/">The ADHD Daily Helper</a> <span class="mc-price">$12</span></h3>
+          <p>A shame-free way to plan your day: empty your brain, pick your top 3 and one tiny next step.</p>
           
           <a class="mc-see" href="/templates/adhd-daily-helper/">See the helper</a>
         </div>
@@ -716,19 +729,17 @@ html{scroll-padding-top:76px}
       <li class="mc-card">
         <a class="mc-cover" href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener"><img src="assets/cover-bundle-homeschool.jpg" alt="Cover of The Homeschool Bundle" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener">The Homeschool Bundle</a></h3>
-          <span class="mc-price">$27</span>
-          <p>Lesson plans, weekly schedules and record-keeping help for three ages, together. Save $6. You teach, and you check everything.</p>
-          <p class="mc-sublinks">Or one at a time: <a href="/templates/homeschool-helper-elementary/">Elementary $12</a> &middot; <a href="/templates/homeschool-helper-junior-high/">Junior High $9</a> &middot; <a href="/templates/homeschool-helper-high-school/">High School $12</a></p>
+          <h3><a href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener">The Homeschool Bundle</a> <span class="mc-price">$27</span></h3>
+          <p>Elementary, Junior High and High School helpers together. Save $6. You teach, and you check everything.</p>
+          <p class="mc-sublinks">Or just one age: <a href="/templates/homeschool-helper-elementary/">Elementary</a> ($12) &middot; <a href="/templates/homeschool-helper-junior-high/">Junior High</a> ($9) &middot; <a href="/templates/homeschool-helper-high-school/">High School</a> ($12)</p>
           <a class="mc-see" href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener">See the helper</a>
         </div>
       </li>
       <li class="mc-card">
         <a class="mc-cover" href="/templates/sports-parent-weekend-helper/"><img src="assets/cover-sports-parent-weekend-helper.jpg" alt="Cover of The Sports Parent&#x27;s Weekend Helper" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/sports-parent-weekend-helper/">The Sports Parent&#x27;s Weekend Helper</a></h3>
-          <span class="mc-price">$12</span>
-          <p>Work back from kickoff to a leave-by time, then a packing list, meals, a budget and the carpool. You confirm, and you book.</p>
+          <h3><a href="/templates/sports-parent-weekend-helper/">The Sports Parent&#x27;s Weekend Helper</a> <span class="mc-price">$12</span></h3>
+          <p>Work back from kickoff to a leave-by time, then a packing list, meals, a budget and the carpool.</p>
           
           <a class="mc-see" href="/templates/sports-parent-weekend-helper/">See the helper</a>
         </div>
@@ -736,9 +747,8 @@ html{scroll-padding-top:76px}
       <li class="mc-card">
         <a class="mc-cover" href="/templates/once-a-week-or-month-cooking-for-families/"><img src="assets/cover-once-a-week-or-month-cooking-for-families.jpg" alt="Cover of Once-a-Week (or Once-a-Month) Cooking" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/once-a-week-or-month-cooking-for-families/">Once-a-Week (or Once-a-Month) Cooking</a></h3>
-          <span class="mc-price">$12</span>
-          <p>One cook session, a week of dinners, then a month of freezer meals if you want. Shopping list by store aisle included.</p>
+          <h3><a href="/templates/once-a-week-or-month-cooking-for-families/">Once-a-Week (or Once-a-Month) Cooking</a> <span class="mc-price">$12</span></h3>
+          <p>One cook session, then a week of dinners, or a month of freezer meals. It drafts the shopping list and cook-day plan.</p>
           
           <a class="mc-see" href="/templates/once-a-week-or-month-cooking-for-families/">See the helper</a>
         </div>
@@ -746,9 +756,8 @@ html{scroll-padding-top:76px}
       <li class="mc-card">
         <a class="mc-cover" href="/templates/the-bills-helper/"><img src="assets/cover-the-bills-helper.jpg" alt="Cover of The Bills Helper" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/the-bills-helper/">The Bills Helper</a></h3>
-          <span class="mc-price">$12</span>
-          <p>A due-date list, subscription tracking and reminders that line up with payday. Read-only. You pay everything yourself.</p>
+          <h3><a href="/templates/the-bills-helper/">The Bills Helper</a> <span class="mc-price">$12</span></h3>
+          <p>A due-date list, subscription tracking and reminders that match your paydays. You pay everything yourself.</p>
           
           <a class="mc-see" href="/templates/the-bills-helper/">See the helper</a>
         </div>
@@ -756,29 +765,26 @@ html{scroll-padding-top:76px}
       <li class="mc-card">
         <a class="mc-cover" href="/templates/mom-and-dads-ai-helper/"><img src="assets/cover-mom-and-dads-ai-helper.jpg" alt="Cover of Mom &amp; Dad&#x27;s AI Helper" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/mom-and-dads-ai-helper/">Mom &amp; Dad&#x27;s AI Helper</a></h3>
-          <span class="mc-price">$12</span>
-          <p>For helping your own parents: scam second opinions, appointment reminders and sibling updates. They stay in charge.</p>
+          <h3><a href="/templates/mom-and-dads-ai-helper/">Mom &amp; Dad&#x27;s AI Helper</a> <span class="mc-price">$12</span></h3>
+          <p>For helping a parent: scam second opinions, appointment reminders, sibling updates and a Who to Call sheet.</p>
           
           <a class="mc-see" href="/templates/mom-and-dads-ai-helper/">See the helper</a>
         </div>
       </li>
       <li class="mc-card">
-        <a class="mc-cover" href="/templates/caregivers-paperwork-organizer/"><img src="assets/cover-caregivers-paperwork-organizer.jpg" alt="Cover of Caregiver&#x27;s Paperwork Organizer" width="960" height="720" loading="lazy" decoding="async"></a>
+        <a class="mc-cover" href="/templates/caregivers-paperwork-organizer/"><img src="assets/cover-caregivers-paperwork-organizer.jpg" alt="Cover of The Caregiver&#x27;s Paperwork Organizer" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/caregivers-paperwork-organizer/">Caregiver&#x27;s Paperwork Organizer</a></h3>
-          <span class="mc-price">$14</span>
-          <p>Meds, appointments, bills and insurance in one place, plus help summarizing the mail and prepping doctor questions.</p>
+          <h3><a href="/templates/caregivers-paperwork-organizer/">The Caregiver&#x27;s Paperwork Organizer</a> <span class="mc-price">$14</span></h3>
+          <p>One place for a parent&#x27;s meds, appointments, bills and insurance, plus help summarizing the mail.</p>
           
           <a class="mc-see" href="/templates/caregivers-paperwork-organizer/">See the helper</a>
         </div>
       </li>
       <li class="mc-card">
-        <a class="mc-cover" href="/templates/makers-back-office/"><img src="assets/cover-makers-back-office.jpg" alt="Cover of Maker&#x27;s Back Office" width="960" height="720" loading="lazy" decoding="async"></a>
+        <a class="mc-cover" href="/templates/makers-back-office/"><img src="assets/cover-makers-back-office.jpg" alt="Cover of The Maker&#x27;s Back Office" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/makers-back-office/">Maker&#x27;s Back Office</a></h3>
-          <span class="mc-price">$15</span>
-          <p>For a small art or craft business: morning briefs, wholesale drafts, market prep and pricing math. You hit send.</p>
+          <h3><a href="/templates/makers-back-office/">The Maker&#x27;s Back Office</a> <span class="mc-price">$15</span></h3>
+          <p>For a small art or craft business: morning briefs, wholesale drafts, market prep and pricing math.</p>
           
           <a class="mc-see" href="/templates/makers-back-office/">See the helper</a>
         </div>
@@ -786,18 +792,16 @@ html{scroll-padding-top:76px}
       <li class="mc-card">
         <a class="mc-cover" href="/templates/etsy-back-office-kit/"><img src="assets/cover-etsy-back-office-kit.jpg" alt="Cover of Etsy Seller Back Office Kit" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/etsy-back-office-kit/">Etsy Seller Back Office Kit</a></h3>
-          <span class="mc-price">$39</span>
-          <p>The big one for Etsy sellers: listing rewrites, a fee and pricing calculator, 24 customer replies and a 30-day plan.</p>
+          <h3><a href="/templates/etsy-back-office-kit/">Etsy Seller Back Office Kit</a> <span class="mc-price">$39</span></h3>
+          <p>Setup prompts, listing rewrites, a fee and pricing calculator, 24 customer message templates and a 30-day plan.</p>
           
           <a class="mc-see" href="/templates/etsy-back-office-kit/">See the helper</a>
         </div>
       </li>
       <li class="mc-card">
-        <a class="mc-cover" href="/templates/sellers-daily-helper/"><img src="assets/cover-sellers-daily-helper.jpg" alt="Cover of Seller&#x27;s Daily Helper" width="960" height="720" loading="lazy" decoding="async"></a>
+        <a class="mc-cover" href="/templates/sellers-daily-helper/"><img src="assets/cover-sellers-daily-helper.jpg" alt="Cover of The Seller&#x27;s Daily Helper" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/sellers-daily-helper/">Seller&#x27;s Daily Helper</a></h3>
-          <span class="mc-price">$15</span>
+          <h3><a href="/templates/sellers-daily-helper/">The Seller&#x27;s Daily Helper</a> <span class="mc-price">$15</span></h3>
           <p>For Etsy and print-on-demand shops: listing kits, pins, social drafts and shop stats, drafted for you to check.</p>
           
           <a class="mc-see" href="/templates/sellers-daily-helper/">See the helper</a>
@@ -806,9 +810,8 @@ html{scroll-padding-top:76px}
       <li class="mc-card">
         <a class="mc-cover" href="/templates/art-business-helper/"><img src="assets/cover-art-business-helper.jpg" alt="Cover of Running an Art Business with a Bot" width="960" height="720" loading="lazy" decoding="async"></a>
         <div class="mc-card-body">
-          <h3><a href="/templates/art-business-helper/">Running an Art Business with a Bot</a></h3>
-          <span class="mc-price">$15</span>
-          <p>Where to license and sell your art, plus pitches, wholesale emails, pricing and sales tracking. You sign every contract.</p>
+          <h3><a href="/templates/art-business-helper/">Running an Art Business with a Bot</a> <span class="mc-price">$15</span></h3>
+          <p>Where to sell your art, plus pitches, wholesale emails, inventory, pricing and sales tracking. You press send.</p>
           
           <a class="mc-see" href="/templates/art-business-helper/">See the helper</a>
         </div>
@@ -818,66 +821,27 @@ html{scroll-padding-top:76px}
       <a class="btn btn-orange" href="/guides/">See all the guides</a>
       <a class="btn btn-ghost" href="/start-ai/">New to AI? Start here</a>
     </div>
-    <p class="mc-ranger-note"><img src="assets/ranger.png" alt="" width="280" height="451" loading="lazy"><span><b>Ranger&#x27;s note:</b> Not sure which one? Start with the job you keep putting off. That&#x27;s usually the one that&#x27;s worth it.</span></p>
+    <p class="mc-ranger-note"><img src="assets/ranger-girl.webp" alt="" width="689" height="831" loading="lazy"><span><b>Ranger says:</b> You don&#x27;t need every helper. Pick the one for the job that bugs you most, and let it do the first draft.</span></p>
   </div>
 </section>
 
 <section id="free-tools" class="mc-tools" aria-labelledby="tools-title">
   <div class="wrap">
-    <p class="kicker mf-kicker">Free &middot; no sign-up</p>
+    <p class="kicker mf-kicker">Free tools &middot; no sign-up</p>
     <h2 id="tools-title">Free tools you can try right now</h2>
-    <p class="lede">No account, no email, no credit card. Open one, fill it in, done.</p>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0l5 7h-3l4 6h-4l5 7H1l5-7H2l4-6H4z"/></svg></div>
+    <p class="lede">Small helpers that run in your browser. Fill in a few blanks, copy what you get, and nothing is sent or saved.</p>
     <ul class="mc-tool-grid">
-      <li class="mc-tool"><a href="/tools/prompt-builder/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z M8 8h8 M8 12h8 M8 16h5"/></svg></span>
-        <span class="mc-tool-t">Prompt builder</span>
-        <span class="mc-tool-b">Fill in the blanks for a meal plan, a brain dump, a bills check or a listing, then copy and paste.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/ai-grocery-list-generator/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h2l2 10h10l2-7H7 M9 20a1 1 0 1 0 0.01 0 M17 20a1 1 0 1 0 0.01 0"/></svg></span>
-        <span class="mc-tool-t">AI grocery list generator</span>
-        <span class="mc-tool-b">Turn a week of dinners into one grocery list, sorted by store section.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/ai-chore-chart-generator/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5z M8 9l1.5 1.5L12 8 M8 14l1.5 1.5L12 13 M14 9h3 M14 14h3"/></svg></span>
-        <span class="mc-tool-t">AI chore chart generator</span>
-        <span class="mc-tool-b">Add who lives at home, their ages and the chores. Get a fair chart drafted.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/dopamine-menu/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span>
-        <span class="mc-tool-t">Dopamine menu builder</span>
-        <span class="mc-tool-b">Sort small, kind activities by how much time you have. Print it for the hard days.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/subscription-cost-adder/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6z M9 8h6 M9 12h2 M13 12h2 M9 16h2 M13 16h2"/></svg></span>
-        <span class="mc-tool-t">Subscription cost adder</span>
-        <span class="mc-tool-b">Add up every streaming app and box. See the monthly and yearly total. Brace yourself.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/debt-snowball-vs-avalanche/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18h16 M6 18V12 M10 18V8 M14 18V10 M18 18V5"/></svg></span>
-        <span class="mc-tool-t">Debt snowball vs. avalanche</span>
-        <span class="mc-tool-b">Compare both payoff plans with your real balances and see which finishes first.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/etsy-listing-title-helper/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12l8-8h7v7l-8 8z M15 8a1 1 0 1 0 0.01 0"/></svg></span>
-        <span class="mc-tool-t">Ask Ranger&#x27;s Etsy listing title helper</span>
-        <span class="mc-tool-b">Tell Ranger about your item and get a ready-to-copy prompt for a better title.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
-      <li class="mc-tool"><a href="/tools/etsy-title-tag-checker/">
-        <span class="mc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 17a7 7 0 1 1 0.01 0 M15 15l5 5"/></svg></span>
-        <span class="mc-tool-t">Etsy title and tag checker</span>
-        <span class="mc-tool-b">Live counts for 140-character titles and 13 tags. Catch repeats before you paste.</span>
-        <span class="mc-free">Free &middot; try it now</span>
-      </a></li>
+      <li class="mc-tool"><h3>Prompt builder</h3><p>Fill in the blanks for a meal plan, brain dump, morning brief or bills check, then copy and paste.</p><a class="mc-try" href="/tools/prompt-builder/">Try it free<span class="sr"> : Prompt builder</span></a></li>
+      <li class="mc-tool"><h3>AI grocery list generator</h3><p>Turn a week of dinners into one grocery list grouped by store section.</p><a class="mc-try" href="/tools/ai-grocery-list-generator/">Try it free<span class="sr"> : AI grocery list generator</span></a></li>
+      <li class="mc-tool"><h3>AI chore chart generator</h3><p>Tell it who lives at home and their ages, and get a chore chart prompt ready to paste.</p><a class="mc-try" href="/tools/ai-chore-chart-generator/">Try it free<span class="sr"> : AI chore chart generator</span></a></li>
+      <li class="mc-tool"><h3>Dopamine menu builder</h3><p>Sort small, kind pick-me-ups by how much time they take. Print it and keep it handy.</p><a class="mc-try" href="/tools/dopamine-menu/">Try it free<span class="sr"> : Dopamine menu builder</span></a></li>
+      <li class="mc-tool"><h3>Subscription cost adder</h3><p>Add up weekly, monthly and yearly subscriptions to see what they really cost.</p><a class="mc-try" href="/tools/subscription-cost-adder/">Try it free<span class="sr"> : Subscription cost adder</span></a></li>
+      <li class="mc-tool"><h3>Debt snowball vs. avalanche</h3><p>Compare both payoff plans with your own balances and see months to payoff.</p><a class="mc-try" href="/tools/debt-snowball-vs-avalanche/">Try it free<span class="sr"> : Debt snowball vs. avalanche</span></a></li>
+      <li class="mc-tool"><h3>Ask Ranger: Etsy listing title helper</h3><p>Fill in a few details about your item and get a prompt for 10 titles and 13 tags.</p><a class="mc-try" href="/tools/etsy-listing-title-helper/">Try it free<span class="sr"> : Ask Ranger: Etsy listing title helper</span></a></li>
+      <li class="mc-tool"><h3>Etsy title and tag checker</h3><p>Live counts for 140-character titles and 20-character tags, so you catch long or repeated tags.</p><a class="mc-try" href="/tools/etsy-title-tag-checker/">Try it free<span class="sr"> : Etsy title and tag checker</span></a></li>
     </ul>
-    <p class="more" style="text-align:center;margin-top:22px"><a href="/tools/">See all the free tools</a></p>
+    <p class="mc-more"><a href="/tools/">See all the free tools</a></p>
   </div>
 </section>
 
@@ -906,6 +870,22 @@ html{scroll-padding-top:76px}
         <p class="cal-fine">No email, no sign-up. Just print it and stick it on the fridge.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="catalog" class="mc-catalog" aria-labelledby="catalog-title">
+  <div class="wrap">
+    <p class="kicker mf-kicker">Inside this catalog</p>
+    <h2 id="catalog-title">Flip through. Take what you need.</h2>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0l5 7h-3l4 6h-4l5 7H1l5-7H2l4-6H4z"/></svg></div>
+    <p class="lede">Four pages of free printables. Nobody reads a catalog front to back, so jump to the page you need.</p>
+    <div class="mc-pages">
+      <article class="mc-page"><span class="mc-tab">Page 1</span><h3>Kitchen</h3><p class="mc-page-sub">Dinner will not decide itself. Believe me, I&#x27;ve waited.</p><ul><li><a href="/free-printables-for-moms/#weekly-meal-plan-and-grocery-list">Weekly Meal Plan + Grocery List</a></li><li><a href="/free-printables-for-moms/#whats-in-my-fridge">What&#x27;s in My Fridge?</a></li><li><a href="/free-printables-for-moms/#fridge-to-dinner">Fridge to Dinner card</a></li><li><a href="/free-printables-for-moms/#freezer-meal-planner">Freezer Meal Planner</a></li><li><a href="/free-printables-for-moms/#make-ahead-lunches-and-breakfasts">Make-Ahead Lunches &amp; Breakfasts</a></li></ul></article>
+      <article class="mc-page"><span class="mc-tab">Page 2</span><h3>Kids &amp; Fun</h3><p class="mc-page-sub">Screens off, adventure on. Mostly.</p><ul><li><a href="/free-printables-for-moms/#go-do-something-fun-pack">Go Do Something Fun pack</a></li><li><a href="/free-printables-for-moms/#scavenger-hunts-by-age">Scavenger Hunts by Age</a></li><li><a href="/free-printables-for-moms/#nature-bingo">Nature Bingo</a></li><li><a href="/free-printables-for-moms/#rainy-day-activities">20 Rainy Day Activities</a></li><li><a href="/free-printables-for-moms/#easy-crafts-for-kids">Easy Crafts for Kids</a></li></ul></article>
+      <article class="mc-page"><span class="mc-tab">Page 3</span><h3>Home &amp; Planning</h3><p class="mc-page-sub">Get the chaos out of your head and onto the fridge.</p><ul><li><a href="/free-printables-for-moms/#family-calendar-2027">2027 Family Calendar</a></li><li><a href="/free-printables-for-moms/#kids-weekly-chore-chart">Kids&#x27; Weekly Chore Chart</a></li><li><a href="/free-printables-for-moms/#family-week-at-a-glance">Family Week at a Glance</a></li><li><a href="/free-printables-for-moms/#morning-routine-cards">Morning Routine Cards</a></li><li><a href="/free-printables-for-moms/#bedtime-routine-cards">Bedtime Routine Cards</a></li></ul></article>
+      <article class="mc-page"><span class="mc-tab">Page 4</span><h3>Road Trips</h3><p class="mc-page-sub">Snacks, a map and one weird little town.</p><ul><li><a href="/free-printables-for-moms/#go-do-something-fun">Weird Towns Worth the Drive</a></li><li><a href="/free-printables-for-moms/#go-do-something-fun">Road Trip Detective pages</a></li><li><a href="/free-printables-for-moms/#geocaching-starter-guide">Geocaching Starter Guide</a></li><li><a href="/free-printables-for-moms/#family-geocaching-log">Family Geocaching Log</a></li><li><a href="/free-printables-for-moms/#monthly-family-adventure">Monthly Family Adventure</a></li></ul></article>
+    </div>
+    <p class="mc-more"><a class="btn btn-ghost" href="/free-printables-for-moms/">See all the free printables</a></p>
   </div>
 </section>
 
@@ -960,88 +940,12 @@ html{scroll-padding-top:76px}
   </div>
 </section>
 
-<section id="lanes" class="mf-lanes" aria-labelledby="lanes-title">
+<section id="free-starters" class="mc-starters" aria-labelledby="starters-title">
   <div class="wrap">
-    <p class="kicker mf-kicker">Okay, where do we start?</p>
-    <h2 id="lanes-title">Pick the thing that&#x27;s bugging you most</h2>
-    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0 3 8h3l-5 7h5l-4 5h14l-4-5h5l-5-7h3z"/></svg></div>
-    <div class="mf-lane-grid">
-
-      <article class="mf-lane" id="lane-run-the-house" aria-labelledby="lane1">
-        <h3 id="lane1">Run the house</h3>
-        <p class="mf-lane-intro">Chore charts, meal plans and a calendar, so nobody has to ask you &quot;what&#x27;s for dinner?&quot; three times.</p>
-        <ul class="mf-items">
-          <li class="mf-item">
-            <img src="assets/printables/moms/busy-moms-printable-pack.webp" alt="" width="700" height="906" loading="lazy">
-            <div>
-              <h4>Free printables for busy moms <span class="mf-pill">Free</span></h4>
-              <p>Chore chart, sticker chart, routine cards, meal plan, freezer planner and more. No email.</p>
-              <a class="mf-link" href="/free-printables-for-moms/">Get the free printables</a>
-            </div>
-          </li>
-          <li class="mf-item" id="family-calendar-2027">
-            <img src="assets/printables/moms/family-calendar-2027.webp" alt="" width="700" height="906" loading="lazy">
-            <div>
-              <h4>Free 2027 family calendar <span class="mf-pill">Free</span></h4>
-              <p>A page for every month of 2027, with big boxes to write in. Print it, hang it on the fridge, stop guessing.</p>
-              <a class="mf-link" href="/printables/files/Family-Calendar-2027.pdf" download>Download the free calendar</a>
-            </div>
-          </li>
-          <li class="mf-item">
-            <img src="assets/cover-once-a-month-cooking-plan.webp" alt="" width="480" height="600" loading="lazy">
-            <div>
-              <h4>Ranger&#x27;s Once-a-Month Cooking Plan <span class="mf-pill mf-pill-soft">Coming soon &middot; $9</span></h4>
-              <p>One big prep day, then a month of dinners pulled from the freezer. Meal prep, once-a-month cooking style. Start with the free freezer planner.</p>
-              <a class="mf-link" href="/free-printables-for-moms/#freezer-meal-planner">Try the free freezer planner</a>
-            </div>
-          </li>
-          <li class="mf-item" id="mom-family-command-center">
-            <a href="/templates/family-command-center/"><img src="assets/cover-family-command-center.jpg" alt="" width="960" height="720" loading="lazy"></a>
-            <div>
-              <h4><a href="/templates/family-command-center/">The Family Command Center</a> <span class="mf-pill">$14</span></h4>
-              <p>Meals, the school calendar, chores and bills in one place, so it doesn&#x27;t all live in your head. Your head is busy enough.</p>
-              <a class="btn btn-green mf-btn" href="https://traciwithani.gumroad.com/l/mctlzy" target="_blank" rel="noopener">Buy on Gumroad</a>
-            </div>
-          </li>
-        </ul>
-      </article>
-
-      <article class="mf-lane" id="lane-make-money" aria-labelledby="lane2">
-        <h3 id="lane2">Make a little money from home</h3>
-        <p class="mf-lane-intro">Trying to bring in a little income on the side? If Etsy&#x27;s been on your mind, here&#x27;s a place to start.</p>
-        <ul class="mf-items">
-          <li class="mf-item">
-            <img src="assets/kit-cover-800.webp" alt="" width="800" height="1000" loading="lazy">
-            <div>
-              <h4>Ranger&#x27;s Etsy Shop Starter Kit <span class="mf-pill mf-pill-soft">Coming soon &middot; $19</span></h4>
-              <p>Fill-in pages for your listings, customer replies, pricing and your first week. Start with the free Etsy starter below while you wait.</p>
-              <a class="mf-link" href="#starter-kit">See what&#x27;s coming</a>
-            </div>
-          </li>
-          <li class="mf-item" id="free-etsy-starter">
-            <img src="assets/cover-ai-prompts-for-etsy-sellers.jpg" alt="" width="960" height="720" loading="lazy">
-            <div>
-              <h4>Free: The Etsy Seller&#x27;s AI Starter <span class="mf-pill">Free</span></h4>
-              <p>Five copy-and-paste helpers for listings, customer replies and your Monday shop check. You edit and post everything yourself.</p>
-              <a class="mf-link" href="https://traciwithani.gumroad.com/l/rvgoqrh" target="_blank" rel="noopener">Get it free on Gumroad</a>
-            </div>
-          </li>
-        </ul>
-      </article>
-
-      <article class="mf-lane" id="lane-sanity" aria-labelledby="lane3">
-        <h3 id="lane3">Keep your sanity</h3>
-        <p class="mf-lane-intro">For the days when your to-do list has a to-do list. No guilt trips, promise.</p>
-        <ul class="mf-items">
-          <li class="mf-item" id="mom-adhd-daily-helper">
-            <a href="/templates/adhd-daily-helper/"><img src="assets/cover-adhd-daily-helper.jpg" alt="" width="960" height="720" loading="lazy"></a>
-            <div>
-              <h4><a href="/templates/adhd-daily-helper/">The ADHD Daily Helper</a> <span class="mf-pill">$12</span></h4>
-              <p>A shame-free way to plan your day: empty your brain, pick your top 3 and one tiny next step. Planning help, not medical advice.</p>
-              <a class="btn btn-green mf-btn" href="https://traciwithani.gumroad.com/l/mgfue" target="_blank" rel="noopener">Buy on Gumroad</a>
-            </div>
-          </li>
-          <li class="mf-item" id="free-busy-mom-list">
+    <p class="kicker mf-kicker">Free on Gumroad</p>
+    <h2 id="starters-title">Two free starters to hand your helper</h2>
+    <ul class="mf-items mc-starter-list">
+      <li class="mf-item" id="free-busy-mom-list">
             <img src="assets/cover-free-ai-prompts.jpg" alt="" width="960" height="720" loading="lazy">
             <div>
               <h4>Free: 10 things to hand your helper today, for busy moms <span class="mf-pill">Free</span></h4>
@@ -1049,46 +953,15 @@ html{scroll-padding-top:76px}
               <a class="mf-link" href="https://traciwithani.gumroad.com/l/free-ai-prompts" target="_blank" rel="noopener">Get it free on Gumroad</a>
             </div>
           </li>
-        </ul>
-      </article>
-
-    </div>
-    <div class="mf-lane-grid mf-lane-grid-2">
-
-      <article class="mf-lane" id="lane-homeschool" aria-labelledby="lane4">
-        <h3 id="lane4">Homeschooling</h3>
-        <p class="mf-lane-intro">Planning help for your homeschool days, with one less thing to keep in your head. You teach, and you check everything.</p>
-        <ul class="mf-items">
-          <li class="mf-item" id="homeschool-bundle">
-            <a href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener"><img src="assets/cover-bundle-homeschool.jpg" alt="Cover of The Homeschool Bundle: Elementary, Junior High and High School helpers" width="960" height="720" loading="lazy"></a>
+      <li class="mf-item" id="free-etsy-starter">
+            <img src="assets/cover-ai-prompts-for-etsy-sellers.jpg" alt="" width="960" height="720" loading="lazy">
             <div>
-              <h4>The Homeschool Bundle <span class="mf-pill">$27</span></h4>
-              <p>Homeschool Helper Elementary, Junior High and High School together. Save $6.</p>
-              <a class="btn btn-green mf-btn" href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener">Buy on Gumroad</a>
+              <h4>Free: The Etsy Seller&#x27;s AI Starter <span class="mf-pill">Free</span></h4>
+              <p>Five copy-and-paste helpers for listings, customer replies and your Monday shop check. You edit and post everything yourself.</p>
+              <a class="mf-link" href="https://traciwithani.gumroad.com/l/rvgoqrh" target="_blank" rel="noopener">Get it free on Gumroad</a>
             </div>
           </li>
-          <!-- HOMESCHOOL_FREE_PRINTABLES: add the free homeschool printables item here when they are live -->
-        </ul>
-      </article>
-
-      <article class="mf-lane" id="lane-sports" aria-labelledby="lane5">
-        <h3 id="lane5">Sports moms</h3>
-        <p class="mf-lane-intro">For the weekends you spend in the car, at the field, and in the snack line.</p>
-        <ul class="mf-items">
-          <li class="mf-item" id="sports-parent-weekend-helper">
-            <a href="/templates/sports-parent-weekend-helper/"><img src="assets/cover-sports-parent-weekend-helper.jpg" alt="Cover: The Sports Parent&#x27;s Weekend Helper" width="960" height="720" loading="lazy"></a>
-            <div>
-              <h4><a href="/templates/sports-parent-weekend-helper/">The Sports Parent&#x27;s Weekend Helper</a> <span class="mf-pill">$12</span></h4>
-              <p>Work back from kickoff to a leave-by time, then a packing list, meals, a budget and the carpool. You confirm every detail, and you book.</p>
-              <a class="btn btn-green mf-btn" href="https://traciwithani.gumroad.com/l/jnjamq" target="_blank" rel="noopener">Buy on Gumroad</a>
-            </div>
-          </li>
-          <!-- SPORTS_FREE_PRINTABLES: add the free sports printables item here when they are live -->
-        </ul>
-      </article>
-
-    </div>
-
+    </ul>
   </div>
 </section>
 
@@ -1207,7 +1080,7 @@ html{scroll-padding-top:76px}
 
 <footer>
   <div class="wrap">
-    <img class="fgb mc-foot-mark" src="assets/mom-catalog-wordmark.svg" alt="The Mom Catalog" width="660" height="358">
+    <img class="fgb mc-foot-mark" src="assets/mom-catalog-wordmark.svg" alt="The Mom Catalog" width="738" height="490">
     <div class="socials" aria-label="Social media">
       <a href="https://www.tiktok.com/@happyplaceink" target="_blank" rel="noopener" aria-label="TikTok: @happyplaceink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.76-.39 2.89 2.89 0 0 1 2.88-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.28a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.23 8.23 0 0 0 4.76 1.51V6.79a4.84 4.84 0 0 1-1-.1z"/></svg></a>
       <a href="https://www.instagram.com/happyplaceinkandart/" target="_blank" rel="noopener" aria-label="Instagram: @happyplaceinkandart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg></a>

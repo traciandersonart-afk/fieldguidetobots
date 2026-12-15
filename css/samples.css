@@ -4,7 +4,7 @@
 @media (min-width:780px){.sample-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .sample-grid figure{margin:0}
 .sample-grid img{display:block;width:100%;height:auto;border-radius:14px;border:2px solid var(--line);background:#fff}
-.sample-grid figcaption{margin-top:8px;text-align:center;font-size:15px;color:var(--muted,#5A6A60)}
+.sample-grid figcaption{margin-top:8px;text-align:center;font-size:15px;color:var(--muted,#55607A)}
 .sample-more{text-align:center;margin:22px auto 0;max-width:680px;font-size:17px}
 .sample-more a,.etsy-link a{font-weight:800}
 .etsy-link{text-align:center;margin:18px 0 0;font-size:17px}

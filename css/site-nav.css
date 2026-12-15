@@ -1,12 +1,12 @@
 /* Shared site header, mobile menu, and topic buttons. Loaded last so it can override older header CSS. */
-.top{background:var(--green,#173E2B);color:var(--cream,#FEF7E5);position:sticky;top:0;z-index:20}
+.top{background:var(--green,#1F2E4A);color:var(--cream,#FBF6EC);position:sticky;top:0;z-index:20}
 .top .wrap{
   display:flex;align-items:center;justify-content:space-between;
   min-height:60px;height:60px;gap:12px;
   flex-wrap:nowrap;padding-top:0;padding-bottom:0;
 }
-.brand{display:flex;align-items:center;gap:10px;color:var(--cream,#FEF7E5);text-decoration:none;font-family:var(--serif,"Fraunces FGB",Georgia,serif);font-weight:900;font-size:19px;white-space:nowrap}
-.brand img{width:38px;height:38px;border-radius:50%;background:var(--cream,#FEF7E5)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--cream,#FBF6EC);text-decoration:none;font-family:var(--serif,"Fraunces FGB",Georgia,serif);font-weight:900;font-size:19px;white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:50%;background:var(--cream,#FBF6EC)}
 .top .socials{display:none !important}
 
 .site-nav-wrap{position:relative;margin-left:auto}
@@ -15,19 +15,19 @@
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   min-height:44px;min-width:44px;padding:8px 14px;border-radius:999px;
   border:2px solid rgba(254,247,229,.45);background:transparent;
-  color:var(--cream,#FEF7E5);font-weight:800;font-size:16px;font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
+  color:var(--cream,#FBF6EC);font-weight:800;font-size:16px;font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
 }
 .site-nav-wrap > summary::-webkit-details-marker{display:none}
 .site-nav-wrap > summary::marker{content:""}
 .site-nav-wrap > summary:hover,
-.site-nav-wrap > summary:focus-visible{background:var(--green-mid,#2A5A40);border-color:var(--cream,#FEF7E5);outline:none}
-.site-nav-wrap[open] > summary{background:var(--green-mid,#2A5A40);border-color:var(--cream,#FEF7E5)}
+.site-nav-wrap > summary:focus-visible{background:var(--green-mid,#2E4268);border-color:var(--cream,#FBF6EC);outline:none}
+.site-nav-wrap[open] > summary{background:var(--green-mid,#2E4268);border-color:var(--cream,#FBF6EC)}
 
 .top nav#site-nav{
   display:none;flex-direction:column;gap:0;
   position:absolute;right:0;top:calc(100% + 8px);
   min-width:min(280px,calc(100vw - 32px));
-  background:var(--green,#173E2B);
+  background:var(--green,#1F2E4A);
   border:2px solid rgba(254,247,229,.35);
   border-radius:16px;
   padding:8px;
@@ -37,14 +37,14 @@
 }
 .site-nav-wrap[open] nav#site-nav{display:flex}
 .top nav#site-nav a{
-  color:var(--cream,#FEF7E5);text-decoration:none;font-weight:800;font-size:17px;
+  color:var(--cream,#FBF6EC);text-decoration:none;font-weight:800;font-size:17px;
   display:flex;align-items:center;
   min-height:48px;padding:10px 16px;border-radius:12px;
   white-space:nowrap;
 }
 .top nav#site-nav a:hover,
-.top nav#site-nav a:focus-visible{background:var(--green-mid,#2A5A40);color:#FEF7E5;outline:none}
-.top nav#site-nav a[aria-current="page"]{color:#F3B27A}
+.top nav#site-nav a:focus-visible{background:var(--green-mid,#2E4268);color:#FBF6EC;outline:none}
+.top nav#site-nav a[aria-current="page"]{color:#D9A033}
 
 /* Desktop: always-visible row, no menu button */
 @media (min-width:860px){
@@ -73,8 +73,8 @@ a.topic-btn{
   min-height:48px;padding:12px 18px;
   border-radius:999px;
   background:#fff;
-  border:2px solid var(--green,#173E2B);
-  color:var(--green,#173E2B);
+  border:2px solid var(--green,#1F2E4A);
+  color:var(--green,#1F2E4A);
   font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
   font-weight:800;font-size:16px;line-height:1.2;
   text-decoration:none;text-align:center;
@@ -84,7 +84,7 @@ a.topic-btn{
 .topic-buttons .topic-btn:focus-visible,
 a.topic-btn:hover,
 a.topic-btn:focus-visible{
-  background:var(--green,#173E2B);color:var(--cream,#FEF7E5);outline:none;
+  background:var(--green,#1F2E4A);color:var(--cream,#FBF6EC);outline:none;
 }
 #cat-family-home,#cat-relationships,#cat-life-adhd,#cat-health,#cat-money,
 #cat-shop,#cat-town,#cat-pets,#guide-cats,#topics,
@@ -101,13 +101,13 @@ nav.guide-cats{
 nav.guide-cats a{
   display:inline-flex;align-items:center;justify-content:center;
   min-height:48px;padding:12px 18px;border-radius:999px;
-  background:#fff;border:2px solid var(--green,#173E2B);
-  color:var(--green,#173E2B)!important;
+  background:#fff;border:2px solid var(--green,#1F2E4A);
+  color:var(--green,#1F2E4A)!important;
   font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;text-align:center;
 }
 nav.guide-cats a:hover,
 nav.guide-cats a:focus-visible{
-  background:var(--green,#173E2B);color:var(--cream,#FEF7E5)!important;
+  background:var(--green,#1F2E4A);color:var(--cream,#FBF6EC)!important;
 }
 
 @media (max-width:640px){

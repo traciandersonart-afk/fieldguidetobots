@@ -3,7 +3,7 @@
 @font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-Semibold.ttf) format("truetype");font-weight:600;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
-:root{--green:#173E2B;--green-mid:#2E5A43;--orange:#D2762A;--orange-text:#A9581B;--cream:#FEF7E5;--ink:#1F2B25;--muted:#5A6A60;--sage:#F4EDE0;--line:#E2DCC6;
+:root{--green:#1F2E4A;--green-mid:#2E4268;--orange:#B83A2E;--orange-text:#B83A2E;--cream:#FBF6EC;--ink:#1F2E4A;--muted:#55607A;--sage:#F3E7CF;--line:#E6D6B4;
 --serif:"Fraunces FGB",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -26,12 +26,12 @@ section{padding:56px 0}
 .brand img{width:38px;height:38px;border-radius:50%;background:var(--cream)}
 .top nav{display:flex;gap:14px 18px;flex-wrap:wrap}
 .top nav a{color:var(--cream);text-decoration:none;font-weight:800;font-size:15px}
-.top nav a:hover,.top nav a[aria-current="page"]{color:#F3B27A}
+.top nav a:hover,.top nav a[aria-current="page"]{color:#D9A033}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:3px solid var(--green);transition:transform .1s;cursor:pointer}
 .btn:active{transform:scale(.98)}
 .btn-orange{background:var(--orange);border-color:var(--orange);color:#fff}
-.btn-orange:hover{background:#BC6520;border-color:#BC6520}
+.btn-orange:hover{background:#962E24;border-color:#962E24}
 .btn-green{background:var(--green);color:var(--cream)}
 .btn-green:hover{background:var(--green-mid);border-color:var(--green-mid)}
 .btn-ghost{background:transparent;color:var(--green)}
@@ -39,7 +39,7 @@ section{padding:56px 0}
 .note{background:var(--sage);border-left:6px solid var(--green);border-radius:10px;padding:14px 18px;margin:22px auto 0;max-width:760px;font-size:16px}
 .small{font-size:14px;color:var(--muted)}
 /* footer */
-footer{background:var(--green);color:#D9DFD3;padding:36px 0 40px;font-size:15px;text-align:center}
+footer{background:var(--green);color:#E6D6B4;padding:36px 0 40px;font-size:15px;text-align:center}
 footer .fgb{width:64px;height:64px;border-radius:50%;background:var(--cream);margin:0 auto 12px}
 footer a{color:var(--cream);font-weight:800}
 footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:8px 0 18px}
@@ -141,11 +141,11 @@ footer p{max-width:680px;margin:8px auto}
 .compare-wrap > .lede{text-align:center;max-width:680px;margin:12px auto 0}
 .compare-grid{display:grid;gap:16px;margin-top:20px}
 @media (min-width:700px){.compare-grid{grid-template-columns:1fr 1fr;align-items:stretch}}
-.compare-col{background:#fff;border:2px solid var(--line,#E2DCC6);border-radius:18px;padding:20px 22px 22px;display:flex;flex-direction:column;min-width:0}
-.compare-col h3{margin:0 0 12px;font-size:24px;text-align:left;color:var(--green,#173E2B)}
+.compare-col{background:#fff;border:2px solid var(--line,#E6D6B4);border-radius:18px;padding:20px 22px 22px;display:flex;flex-direction:column;min-width:0}
+.compare-col h3{margin:0 0 12px;font-size:24px;text-align:left;color:var(--green,#1F2E4A)}
 .compare-col ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .compare-col li{padding:0 0 0 28px;position:relative;line-height:1.45}
-.compare-col li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--sage,#F4EDE0);color:var(--green,#173E2B);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.compare-paid{border-color:var(--green,#173E2B);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--orange,#D9893B)}
+.compare-col li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--sage,#F3E7CF);color:var(--green,#1F2E4A);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.compare-paid{border-color:var(--green,#1F2E4A);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--orange,#D9A033)}
 .compare-paid .btn{margin-top:18px;align-self:stretch;max-width:none;width:100%;box-sizing:border-box}
 
