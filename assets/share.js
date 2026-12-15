@@ -1,5 +1,5 @@
 /**
- * Field Guide to Bots share bar.
+ * The Mom Catalog share bar.
  * Drop in:
  *   <link rel="stylesheet" href="/assets/share.css">
  *   <div class="share-bar"></div>

@@ -1,4 +1,4 @@
-/* Field Guide to Bots share bar. Include with /assets/share.js. No trackers. */
+/* The Mom Catalog share bar. Include with /assets/share.js. No trackers. */
 .share-bar{margin:22px 0 0}
 .share-bar .share-label{font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-text,#A9581B);margin:0 0 10px;font-family:var(--sans,Nunito,system-ui,sans-serif)}
 .share-actions{display:flex;flex-wrap:wrap;gap:8px}
