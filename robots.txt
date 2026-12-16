@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fieldguidetobots.com/sitemap.xml
+Sitemap: https://momcatalog.com/sitemap.xml
