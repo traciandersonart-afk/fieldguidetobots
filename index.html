@@ -411,7 +411,7 @@ h1,h2,h3{color:#1F2E4A}
 .mc-logo{display:inline-flex;align-items:center;gap:34px;text-decoration:none;padding-bottom:18px}
 .mc-ranger{height:230px;width:auto;flex:none}
 .mc-wordmark{width:380px;height:auto;flex:none}
-.mc-nav-desk{display:flex;justify-content:center;gap:34px;border-top:1px solid #E6D8BA;border-bottom:1px solid #E6D8BA;padding:16px 0}
+.mc-nav-desk{display:flex;justify-content:center;flex-wrap:wrap;gap:18px 28px;border-top:1px solid #E6D8BA;border-bottom:1px solid #E6D8BA;padding:16px 0}
 .mc-nav-desk a{color:#1F2E4A;text-decoration:none;font-weight:800;font-size:16px}
 .mc-nav-desk a:hover,.mc-nav-desk a:focus-visible{color:#B83A2E;text-decoration:underline;text-decoration-color:#D9A033;text-decoration-thickness:3px;text-underline-offset:6px}
 .mc-nav-mob{display:none;position:relative;padding:4px 0 14px}
@@ -485,6 +485,17 @@ h1,h2,h3{color:#1F2E4A}
 .cal-feature .cal-box{border-color:#1F2E4A}
 @media (max-width:1000px){.mc-grid{grid-template-columns:repeat(2,1fr)}.mc-tool-grid{grid-template-columns:repeat(2,1fr)}.mc-pages{grid-template-columns:repeat(2,1fr);gap:30px 22px}}
 @media (max-width:859px){.mc-nav-desk{display:none}.mc-nav-mob{display:block}}
+/* Fill-In Forms homepage showcase */
+.fillin-feature{background:#FBF6EC;padding:36px 0 28px;border-bottom:2px solid var(--line)}
+.fillin-box{display:grid;gap:24px;align-items:center;background:#fff;border:3px solid #1F2E4A;border-radius:22px;padding:24px 20px;box-shadow:0 10px 26px rgba(31,46,74,.12)}
+.fillin-copy .kicker{text-align:left;margin:0 0 8px}
+.fillin-copy h2{text-align:left;font-size:clamp(28px,5vw,40px);margin:0 0 10px}
+.fillin-copy p{margin:0 0 12px}
+.fillin-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.fillin-video{width:100%;aspect-ratio:16/9;background:#1F2E4A;border:3px solid #1F2E4A;border-radius:16px;overflow:hidden}
+.fillin-video video{width:100%;height:100%;object-fit:contain;background:#1F2E4A;display:block}
+@media (min-width:860px){.fillin-box{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);padding:30px 32px;gap:32px}}
+@media (max-width:640px){.fillin-actions .btn{width:100%}}
 @media (max-width:640px){
  .mc-mast .wrap{padding-top:14px}
  .mc-logo{gap:12px;padding-bottom:10px}
@@ -692,10 +703,10 @@ html{scroll-padding-top:76px}
       <img class="mc-ranger" src="assets/ranger-girl.webp" alt="Ranger, the Mom Catalog robot" width="689" height="831">
       <img class="mc-wordmark" src="assets/mom-catalog-wordmark.svg" alt="The Mom Catalog" width="738" height="490">
     </a>
-    <nav class="mc-nav-desk" aria-label="Site"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
+    <nav class="mc-nav-desk" aria-label="Site"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/forms/">Fill-In Forms</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
     <details class="mc-nav-mob">
       <summary>Menu</summary>
-      <nav aria-label="Site (menu)"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
+      <nav aria-label="Site (menu)"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/forms/">Fill-In Forms</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
     </details>
   </div>
 </header>
@@ -723,6 +734,28 @@ html{scroll-padding-top:76px}
   </div>
 </section>
 
+<section class="fillin-feature" aria-labelledby="fillin-title">
+  <div class="wrap">
+    <div class="fillin-box">
+      <div class="fillin-copy">
+        <p class="kicker mf-kicker">New fill-in web forms</p>
+        <h2 id="fillin-title">Fill in the blanks, click Submit, click Copy.</h2>
+        <p>Paste that one clean block straight into your AI helper. Open a form in your browser, type your answers, and skip the messy copy-paste from a PDF.</p>
+        <p>Works on your computer or phone. Your answers stay private in this browser.</p>
+        <div class="fillin-actions">
+          <a class="btn btn-orange" href="/forms/">Open the Fill-In Forms</a>
+          <a class="btn btn-ghost" href="/forms/#grocery-dinner-team">See the kits</a>
+        </div>
+      </div>
+      <div class="fillin-video">
+        <video controls playsinline preload="metadata" poster="/forms/how-to-use-fill-in-forms-web-preview.jpg" width="1920" height="1080">
+          <source src="/forms/how-to-use-fill-in-forms-web.mp4" type="video/mp4">
+          Watch the how-to on the <a href="/forms/">Fill-In Forms page</a>.
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="mc-shortcuts" aria-labelledby="shortcuts-title">
   <div class="wrap">
@@ -1063,7 +1096,7 @@ html{scroll-padding-top:76px}
           <li>A pricing and profit worksheet, a sale post planner, and About page and policies sheets</li>
           <li>A day-by-day First Week checklist</li>
         </ul>
-        <p class="kit-note">Type right into the boxes on your computer, or print it and use a pen.</p>
+        <p class="kit-note">Type right into the boxes on your computer, or print it and use a pen. Fill-in web forms are also on the <a href="/forms/#starter-kit">Fill-In Forms page</a>.</p>
         <div class="kit-buy">
           <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/diyrnt" target="_blank" rel="noopener">Get the Etsy Shop Starter Kit ($19)</a>
         </div>
@@ -1083,7 +1116,7 @@ html{scroll-padding-top:76px}
         <span class="tag">$9 &middot; Fillable PDF &middot; 8 pages</span>
         <h2>Ranger&#x27;s 3-Minute Grocery &amp; Dinner Team</h2>
         <p class="kit-intro">An 8-page fillable PDF plus copy-paste prompts for three helpers. The Meal Planner checks the fridge first, follows picky-eater and allergy rules, and stays under budget. The Grocery Cart Helper fills the cart and always stops before checkout. The 20-Minute Dinner Coach covers the night you need a fast plan. Plain-AI prompts for ChatGPT, Claude, or Gemini are included.</p>
-        <p class="kit-note">Unofficial, not affiliated with xAI or any grocery store.</p>
+        <p class="kit-note">Unofficial, not affiliated with xAI or any grocery store. Try the fill-in forms on the <a href="/forms/#grocery-dinner-team">Fill-In Forms page</a>.</p>
         <div class="kit-buy">
           <a class="btn btn-orange" href="https://traciwithani.gumroad.com/l/cjqbcj" target="_blank" rel="noopener">Get the Grocery &amp; Dinner Team ($9)</a>
         </div>
@@ -1193,6 +1226,7 @@ html{scroll-padding-top:76px}
 <a href="/start-ai/">New to AI? Start here</a>
 <a href="/about/">About</a>
 <a href="/tools/">Free tools</a>
+<a href="/forms/">Fill-In Forms</a>
 <a href="/usage-pace-calculator/">Usage pace calculator</a>
 <a href="https://happyplaceinkandart.etsy.com" target="_blank" rel="noopener">Happy Place Ink on Etsy</a>
 </div>
