@@ -57,7 +57,7 @@
     position:static;gap:4px;min-width:0;width:auto;
     border:0;border-radius:0;padding:0;box-shadow:none;background:transparent;
   }
-  .top nav#site-nav a{min-height:44px;padding:8px 12px;font-size:16px;border-radius:999px}
+  .top nav#site-nav a{min-height:44px;padding:8px 10px;font-size:15px;border-radius:999px}
 }
 
 /* Topic / category buttons — big, plain, easy to tap */
