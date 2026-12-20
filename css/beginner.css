@@ -26,11 +26,11 @@ span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:
 .peek .lede{max-width:640px;margin-left:auto;margin-right:auto}
 .peek-grid{display:grid;gap:14px;margin-top:18px}
 @media (min-width:700px){.peek-grid{grid-template-columns:repeat(3,1fr);align-items:start}}
-.peek-open{display:block;width:100%;max-width:100%;margin:0;padding:0;border:2px solid var(--line,#E6D6B4);border-radius:16px;background:#fff;cursor:zoom-in;overflow:hidden;box-shadow:0 8px 18px rgba(23,62,43,.08)}
+.peek-open{display:block;width:100%;max-width:100%;margin:0;padding:0;border:2px solid var(--line,#E6D6B4);border-radius:16px;background:#fff;cursor:zoom-in;overflow:hidden;box-shadow:0 8px 18px rgba(31,46,74,.08)}
 .peek-open img{display:block;width:100%;height:auto}
 .peek-open:focus-visible{outline:3px solid var(--orange,#B83A2E);outline-offset:3px}
-.peek-dialog{width:min(760px,calc(100vw - 28px));max-height:calc(100vh - 28px);margin:auto;border:none;border-radius:18px;padding:14px 14px 16px;background:#fff;box-shadow:0 0 0 4px var(--sage,#F3E7CF),0 18px 40px rgba(23,62,43,.28)}
-.peek-dialog::backdrop{background:rgba(23,62,43,.72)}
+.peek-dialog{width:min(760px,calc(100vw - 28px));max-height:calc(100vh - 28px);margin:auto;border:none;border-radius:18px;padding:14px 14px 16px;background:#fff;box-shadow:0 0 0 4px var(--sage,#F3E7CF),0 18px 40px rgba(31,46,74,.28)}
+.peek-dialog::backdrop{background:rgba(31,46,74,.72)}
 .peek-dialog img{display:block;width:100%;height:auto;max-height:calc(100vh - 120px);object-fit:contain;border-radius:12px;background:#fff}
 .peek-close{appearance:none;display:inline-flex;align-items:center;justify-content:center;margin:0 0 10px;min-height:44px;padding:8px 16px;border:2px solid var(--green,#1F2E4A);border-radius:999px;background:#fff;color:var(--green,#1F2E4A);font:800 16px/1 var(--sans,system-ui,sans-serif);cursor:pointer}
 .faq{max-width:760px;margin:22px auto 0;display:grid;gap:12px;text-align:left}
@@ -49,6 +49,22 @@ span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:
 .template-live .if-template-soon{display:none}
 /* Covers: drop a file at /assets/cover-<slug>.jpg (960x720). Pages already point at that name. */
 .guide-cover{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:2px solid var(--line,#E6D6B4)}
+/* Guide pages: cover beside the overview on wide screens, stacked with even gaps on phones. */
+@media (min-width:860px){
+  main .wrap:has(> div > .guide-cover){
+    display:grid;
+    grid-template-columns:minmax(240px,380px) minmax(0,1fr);
+    gap:28px 40px;
+    align-items:start;
+  }
+  main .wrap:has(> div > .guide-cover) .guide-cover{max-width:100%}
+}
+.hero .actions{gap:12px}
+@media (max-width:640px){
+  .hero .actions{flex-direction:column;align-items:stretch}
+  .hero .actions .btn{width:100%;text-align:center;white-space:normal;line-height:1.25;padding:12px 16px}
+  .share-actions{gap:8px}
+}
 .free-cover{width:100%;max-width:220px;height:auto;border-radius:14px;border:2px solid var(--line,#E6D6B4);justify-self:center}
 @media (min-width:780px){.freecard.freecard-cover{grid-template-columns:minmax(140px,200px) 1.15fr 1fr}}
 .bundle .bundle-cover{width:84px;height:63px;max-width:84px;object-fit:cover;border-radius:8px;flex:none;border:1px solid var(--line,#E6D6B4)}
