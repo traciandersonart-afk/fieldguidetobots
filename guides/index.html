@@ -1660,7 +1660,7 @@ section{padding:56px 0}
   .hero-art{position:absolute;inset:0;z-index:0}
   .hero-art img{height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 42%}
   .hero .btn{white-space:nowrap}
-  .hero-copy{position:relative;z-index:1;max-width:920px;width:calc(100% - 40px);box-sizing:border-box;margin:40px auto 160px;padding:28px 36px 32px;background:rgba(254,247,229,.95);border:4px solid var(--green);border-radius:18px;box-shadow:0 0 0 3px var(--cream),0 0 0 6px var(--orange),0 16px 32px rgba(31,43,37,.16)}
+  .hero-copy{position:relative;z-index:1;max-width:920px;width:calc(100% - 40px);box-sizing:border-box;margin:40px auto 160px;padding:28px 36px 32px;background:rgba(254,247,229,.95);border:4px solid var(--green);border-radius:18px;box-shadow:0 0 0 3px var(--cream),0 0 0 6px var(--orange),0 16px 32px rgba(31,46,74,.16)}
 }
 /* landscape strip above the footer */
 .scene-break{display:block;line-height:0;background:#FBF6EC}
@@ -1692,9 +1692,12 @@ section{padding:56px 0}
 .freecard li{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600;display:flex;gap:10px;align-items:center}
 .freecard li:before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:var(--cream);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .freecard .btn{width:100%;margin-top:18px}
+.print-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.print-thumbs a{display:block;min-width:0}
+.print-thumbs img{width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff}
 .small{font-size:14px;color:var(--muted)}
 /* guides */
-.guides{display:grid;gap:22px;margin-top:30px;grid-template-columns:minmax(0,1fr)}
+.guides{display:grid;gap:22px;margin-top:30px;grid-template-columns:minmax(0,1fr);align-items:stretch}
 @media (min-width:760px){.guides{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .guide-section{grid-column:1/-1;margin:36px 0 0;text-align:center;min-width:0}
 .guide-section:first-child{margin-top:0}
@@ -1724,14 +1727,18 @@ pre.prompt{margin:0 0 8px;white-space:pre-wrap;word-break:break-word;overflow-wr
 .copy-prompt[data-copied="true"]{background:var(--green-mid)}
 .try-note{margin:12px 0 0;font-size:13px;color:var(--muted);line-height:1.4}
 
-.guide{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0;max-width:100%}
+.guide{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0;max-width:100%;height:100%}
 .guide img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid var(--line)}
 .guide .body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1;min-width:0}
-.guide .for{font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--orange-text);text-transform:uppercase}
-.guide h3{font-size:27px;margin:6px 0 8px}
+.guide .for{font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--orange-text);text-transform:uppercase;order:1}
+.guide h3{font-size:27px;margin:6px 0 8px;order:2}
+.guide .chat-badge{order:3}
 .guide p{margin:0 0 16px}
-.guide .try{margin-top:auto}
-.guide .buy{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.guide .body>p{order:4}
+.guide .try{margin-top:14px;order:5}
+.guide .tpl-link{order:5}
+.guide .buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px;order:6}
+.guide .share-bar{order:7}
 .guide .amt{font-family:var(--serif);font-weight:900;font-size:30px;color:var(--green)}
 .guide .btn{flex:1;max-width:240px}
 .guide .tpl-link{display:block;margin-top:10px;font-size:14px;font-weight:700;text-align:right}
@@ -1763,6 +1770,9 @@ pre.prompt{margin:0 0 8px;white-space:pre-wrap;word-break:break-word;overflow-wr
 .tpl .btn{margin-top:10px;min-height:44px;padding:8px 18px;font-size:15px}
 .soon{display:inline-block;margin-top:8px;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border:2px dashed #D9A033;color:#D9A033;padding:4px 10px;border-radius:999px}
 .tpl-note{margin:20px auto 0;max-width:760px;text-align:center;font-size:15px;color:#E6D6B4}
+.tpl-wrap .btn-ghost{color:var(--cream);border-color:var(--cream)}
+.tpl-wrap .btn-ghost:hover,.tpl-wrap .btn-ghost:focus-visible{background:rgba(251,246,236,.14);color:var(--cream);border-color:var(--cream)}
+.tpl-note a{color:var(--cream);font-weight:800;text-decoration:underline;text-underline-offset:3px}
 /* coming */
 .coming{background:var(--sage);border-top:2px solid var(--line)}
 .coming .box{text-align:center;max-width:680px;margin:0 auto}
@@ -2784,7 +2794,7 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
       <div>
         <span class="tag">Free · start here</span>
         <h2>Free: 10 things to hand your AI helper today, for busy moms</h2>
-        <p class="small" style="margin:-4px 0 8px">On Gumroad: &ldquo;10 Copy-Paste AI Prompts to Run Your Day&rdquo;</p>
+        <p class="small" style="margin:10px 0 8px">On Gumroad: &ldquo;10 Copy-Paste AI Prompts to Run Your Day&rdquo;</p>
         <p class="price">Free PDF · pay what you want, $0 is fine</p>
         <p style="margin:0">Copy one, change the parts in [brackets], paste it into the free ChatGPT, Gemini, or Claude app.</p>
       </div>
@@ -2808,12 +2818,12 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
     <div class="freecard">
       <div>
         <span class="tag">Free printables</span>
-        <h2>Nine free printables, no email</h2>
+        <h2>Seven free printables, no email</h2>
         <p class="price">Free PDFs · direct download</p>
         <p style="margin:0">A cheat sheet and a safety card for talking to any AI helper, a Sunday reset, a bill pay chart, a house cleaning schedule, and cooking planners. Print them or fill them in on paper.</p>
         <a class="btn btn-orange" href="/printables/">See the free printables</a>
       </div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a href="/printables/#how-to-talk-to-any-ai-helper" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/how-to-talk-to-any-ai-helper.jpg" alt="How to Talk to Any AI Helper printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a><a href="/printables/#ai-safety-card" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/ai-safety-card.jpg" alt="A Safety Card for Any AI Helper printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a><a href="/printables/#sunday-reset" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/sunday-reset.jpg" alt="A Sunday Reset printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a><a href="/printables/#once-a-week-cooking-for-one" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/once-a-week-cooking-for-one.jpg" alt="Once-a-Week Cooking for One printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a><a href="/printables/#once-a-month-family-cooking" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/once-a-month-family-cooking.jpg" alt="Once-a-Month Cooking for Busy Families printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a><a href="/printables/#single-person-cleaning-schedule" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/single-person-cleaning-schedule.jpg" alt="A Single Person&#x27;s House Cleaning Schedule printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a><a href="/printables/#bill-pay-chart" style="flex:1 1 120px;max-width:170px"><img src="/assets/printables/bill-pay-chart.jpg" alt="Bill Pay Chart printable" loading="lazy" style="width:100%;height:auto;border-radius:8px;border:2px solid #E6D6B4;background:#fff"></a></div>
+      <div class="print-thumbs"><a href="/printables/#how-to-talk-to-any-ai-helper"><img src="/assets/printables/how-to-talk-to-any-ai-helper.jpg" alt="How to Talk to Any AI Helper printable" loading="lazy"></a><a href="/printables/#ai-safety-card"><img src="/assets/printables/ai-safety-card.jpg" alt="A Safety Card for Any AI Helper printable" loading="lazy"></a><a href="/printables/#sunday-reset"><img src="/assets/printables/sunday-reset.jpg" alt="A Sunday Reset printable" loading="lazy"></a><a href="/printables/#once-a-week-cooking-for-one"><img src="/assets/printables/once-a-week-cooking-for-one.jpg" alt="Once-a-Week Cooking for One printable" loading="lazy"></a><a href="/printables/#once-a-month-family-cooking"><img src="/assets/printables/once-a-month-family-cooking.jpg" alt="Once-a-Month Cooking for Busy Families printable" loading="lazy"></a><a href="/printables/#single-person-cleaning-schedule"><img src="/assets/printables/single-person-cleaning-schedule.jpg" alt="A Single Person&#x27;s House Cleaning Schedule printable" loading="lazy"></a><a href="/printables/#bill-pay-chart"><img src="/assets/printables/bill-pay-chart.jpg" alt="Bill Pay Chart printable" loading="lazy"></a></div>
     </div>
   </div>
 </section>

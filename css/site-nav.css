@@ -31,7 +31,7 @@
   border:2px solid rgba(254,247,229,.35);
   border-radius:16px;
   padding:8px;
-  box-shadow:0 12px 32px rgba(23,62,43,.28);
+  box-shadow:0 12px 32px rgba(31,46,74,.28);
   width:max-content;
   flex-wrap:nowrap;
 }
@@ -78,7 +78,7 @@ a.topic-btn{
   font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
   font-weight:800;font-size:16px;line-height:1.2;
   text-decoration:none;text-align:center;
-  box-shadow:0 1px 0 rgba(23,62,43,.06);
+  box-shadow:0 1px 0 rgba(31,46,74,.06);
 }
 .topic-buttons .topic-btn:hover,
 .topic-buttons .topic-btn:focus-visible,
